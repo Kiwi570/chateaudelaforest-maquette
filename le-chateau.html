@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#E9E4DA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -109,7 +109,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur chateau-tete">
     <h1 class="titre-geant" data-arrivee-page>Il était une fois un château dans le Beaujolais Vert</h1>
     <div class="chateau-tete-cote">
-      <p class="masque-ecran-bas" data-arrivee-page>Dix siècles sur la rive droite de la Trambouze, à Bourg-de-Thizy : un fief, une place forte, deux tours bâties de ses pierres, puis quarante ans de silence avant la restauration.</p>
+      <p class="chateau-tete-texte" data-arrivee-page>Dix siècles sur la rive droite de la Trambouze, à Bourg-de-Thizy : un fief, une place forte, deux tours bâties de ses pierres, puis quarante ans de silence avant la restauration.</p>
       <div class="actions" data-arrivee-page>
         <a href="/contact?sujet=mariage#demande" class="bouton" data-libelle="Contact" data-action-principale>Recevoir au château</a>
         <a href="/le-chateau#histoire" class="lien-fleche" data-libelle="Le château">Son histoire</a>
@@ -118,7 +118,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
   <div class="bandeau" data-effet="bandeau-qui-s-ouvre">
-    <figure class="media bandeau-photo" data-fx="parallaxe" data-fx-force="8" data-iris-centre style="--cadrage:52% 64%">
+    <figure class="media bandeau-photo" data-fx="parallaxe" data-fx-force="8" data-iris-centre style="--cadrage:52% 88%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/chateau-pres-mobile-640.webp 640w, /assets/images/chateau-pres-mobile-1080.webp 1080w" sizes="100vw">
     <img src="/assets/images/chateau-pres-1280.webp" srcset="/assets/images/chateau-pres-640.webp 640w, /assets/images/chateau-pres-1280.webp 1280w, /assets/images/chateau-pres-1920.webp 1920w" sizes="100vw" alt="Le domaine de Laforest dans ses prairies, vu de loin par drone" width="1280" height="548" fetchpriority="high" loading="eager" decoding="sync">
   </picture>
@@ -227,10 +227,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <path class="tr-domaine" d="M150 120 C 260 80, 420 90, 500 150 C 560 200, 560 330, 490 390 C 410 450, 250 450, 170 390 C 100 330, 90 170, 150 120 Z" pathLength="1"/>
         <path class="tr-riviere" data-effet="trambouze" d="M40 470 C 140 420, 200 380, 250 330 S 330 230, 380 200 S 520 120, 610 60" pathLength="1"/>
         <path class="tr-parc" d="M300 230 h90 v80 h-90 Z" pathLength="1"/>
-        <g class="tr-arbres"><circle cx="190" cy="170" r="16"/><circle cx="220" cy="150" r="16"/><circle cx="460" cy="190" r="16"/><circle cx="480" cy="300" r="16"/><circle cx="200" cy="360" r="16"/><circle cx="430" cy="380" r="16"/><circle cx="250" cy="410" r="16"/><circle cx="160" cy="260" r="16"/></g>
-        <g class="tr-chateau" transform="translate(345 270)"><rect x="-22" y="-14" width="44" height="28" rx="3"/><text y="-26" text-anchor="middle">Le château</text></g>
+        <g class="tr-arbres"><path d="M177 188 L190 148 L203 188 Z"/><path d="M207 168 L220 128 L233 168 Z"/><path d="M447 208 L460 168 L473 208 Z"/><path d="M467 318 L480 278 L493 318 Z"/><path d="M187 378 L200 338 L213 378 Z"/><path d="M417 398 L430 358 L443 398 Z"/><path d="M237 428 L250 388 L263 428 Z"/><path d="M147 278 L160 238 L173 278 Z"/><path d="M227 218 L240 178 L253 218 Z"/><path d="M442 348 L455 308 L468 348 Z"/></g>
+        <g class="tr-chateau" transform="translate(345 270)"><path d="M-26 14 V-6 L-14 -18 L-2 -6 V14 Z M2 14 V-4 H26 V14 Z M0 -4 L14 -16 L28 -4"/><text x="54" y="6">Le château</text></g>
+        <text class="tr-legende tr-legende--parc" x="300" y="336">Parc clos</text>
         <text class="tr-legende" x="430" y="120">40 hectares</text>
-        <text class="tr-legende tr-legende--eau" x="60" y="440">La Trambouze</text>
+        <text class="tr-legende tr-legende--eau" x="110" y="500">La Trambouze</text>
       </svg>
     </div>
   </div>

@@ -8,7 +8,7 @@ export default (c) => html`
   <div class="conteneur chateau-tete">
     <h1 class="titre-geant" data-arrivee-page>${c.t('chateau.titre')}</h1>
     <div class="chateau-tete-cote">
-      <p class="masque-ecran-bas" data-arrivee-page>${c.t('chateau.texte')}</p>
+      <p class="chateau-tete-texte" data-arrivee-page>${c.t('chateau.texte')}</p>
       <div class="actions" data-arrivee-page>
         ${c.lien('contact', { ancre: 'demande', params: 'sujet=mariage', classe: 'bouton', texte: c.t('chateau.action'), attrs: 'data-action-principale' })}
         ${c.lien('le-chateau', { ancre: 'histoire', classe: 'lien-fleche', texte: c.t('chateau.action2') })}
@@ -17,7 +17,7 @@ export default (c) => html`
     </div>
   </div>
   <div class="bandeau" data-effet="bandeau-qui-s-ouvre">
-    ${c.media({ nom: 'chateau-pres', alt: c.s('chateau.alt'), cadrage: '52% 64%', priorite: true, classe: 'bandeau-photo', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8" data-iris-centre' })}
+    ${c.media({ nom: 'chateau-pres', alt: c.s('chateau.alt'), cadrage: '52% 88%', priorite: true, classe: 'bandeau-photo', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8" data-iris-centre' })}
   </div>
 </section>
 
@@ -72,10 +72,11 @@ export default (c) => html`
         <path class="tr-domaine" d="M150 120 C 260 80, 420 90, 500 150 C 560 200, 560 330, 490 390 C 410 450, 250 450, 170 390 C 100 330, 90 170, 150 120 Z" pathLength="1"/>
         <path class="tr-riviere" data-effet="trambouze" d="M40 470 C 140 420, 200 380, 250 330 S 330 230, 380 200 S 520 120, 610 60" pathLength="1"/>
         <path class="tr-parc" d="M300 230 h90 v80 h-90 Z" pathLength="1"/>
-        <g class="tr-arbres">${brut([[190, 170], [220, 150], [460, 190], [480, 300], [200, 360], [430, 380], [250, 410], [160, 260]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="16"/>`).join(''))}</g>
-        <g class="tr-chateau" transform="translate(345 270)"><rect x="-22" y="-14" width="44" height="28" rx="3"/><text y="-26" text-anchor="middle">Le château</text></g>
+        <g class="tr-arbres">${brut([[190, 170], [220, 150], [460, 190], [480, 300], [200, 360], [430, 380], [250, 410], [160, 260], [240, 200], [455, 330]].map(([x, y]) => `<path d="M${x - 13} ${y + 18} L${x} ${y - 22} L${x + 13} ${y + 18} Z"/>`).join(''))}</g>
+        <g class="tr-chateau" transform="translate(345 270)"><path d="M-26 14 V-6 L-14 -18 L-2 -6 V14 Z M2 14 V-4 H26 V14 Z M0 -4 L14 -16 L28 -4"/><text x="54" y="6">Le château</text></g>
+        <text class="tr-legende tr-legende--parc" x="300" y="336">Parc clos</text>
         <text class="tr-legende" x="430" y="120">${c.s('chateau.emplacement.legendeDomaine')}</text>
-        <text class="tr-legende tr-legende--eau" x="60" y="440">La Trambouze</text>
+        <text class="tr-legende tr-legende--eau" x="110" y="500">La Trambouze</text>
       </svg>
     </div>
   </div>

@@ -1,16 +1,15 @@
 {
- "id": "20261203-203128-standard-cible-partiel",
- "date": "2026-12-03T20:36:03.373Z",
- "niveau": "standard",
- "pages": "/le-chateau,/contact,/carte-cadeau,/",
+ "id": "20261204-122314-complet-partiel",
+ "date": "2026-12-04T12:30:09.469Z",
+ "niveau": "complet",
+ "pages": "toutes",
  "etapes": [
-  "fichiers",
-  "parcours",
-  "mouvement"
+  "mesures",
+  "ecran"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 2,
+ "aRegarder": 8,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

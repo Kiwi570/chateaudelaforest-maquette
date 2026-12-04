@@ -3,6 +3,8 @@ import { html, brut } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'mariages-reception', fichier: 'mariages-reception', imagePartage: 'allee-fontaine-960.webp' };
 
+const PICTOS = ["<circle cx=\"16\" cy=\"18\" r=\"9\"/><path d=\"M7 18 h18 M16 9 c4 4 4 14 0 18\"/>", "<circle cx=\"16\" cy=\"15\" r=\"9\"/><path d=\"M16 24 v5 M10 29 h12\"/><path d=\"M6 6 l2 2 M26 6 l-2 2 M16 2 v2\"/>", "<circle cx=\"12\" cy=\"24\" r=\"5\"/><path d=\"M12 6 a2 2 0 1 0 .1 0 M12 10 v8 h8 l4 8\"/>", "<path d=\"M8 6 h18 v22 H8 Z M12 12 l2 2 l4 -4 M12 20 l2 2 l4 -4 M20 13 h3 M20 21 h3\"/>", "<path d=\"M4 24 V12 M4 18 h24 v6 M28 24 V18 M8 18 v-3 a2 2 0 0 1 2 -2 h6 a2 2 0 0 1 2 2 v3\"/>", "<path d=\"M5 11 h22 v15 H5 Z M12 11 V7 h8 v4 M5 17 h22\"/>"];
+
 export default (c) => html`
 <section class="mariage-ouverture" id="debut">
   <div class="mariage-ouverture-texte">
@@ -71,7 +73,7 @@ export default (c) => html`
       <p data-anime>${c.t('mariages.prevu.texte')}</p>
     </div>
     <ul class="prevu-grille" data-anime="cascade">
-      ${[1, 2, 3, 4, 5, 6].map((n) => html`<li class="prevu-carte" data-survol="incline" data-survol-force="4"><h3>${c.t(`mariages.prevu.c${n}.titre`)}</h3><p>${c.t(`mariages.prevu.c${n}.texte`)}</p></li>`)}
+      ${[1, 2, 3, 4, 5, 6].map((n) => html`<li class="prevu-carte" data-survol="incline" data-survol-force="4"><svg class="picto" viewBox="0 0 32 32" aria-hidden="true" focusable="false"${n === 1 ? brut(' data-effet="pictos-qui-se-dessinent"') : ''}>${brut(PICTOS[n - 1])}</svg><h3>${c.t(`mariages.prevu.c${n}.titre`)}</h3><p>${c.t(`mariages.prevu.c${n}.texte`)}</p>${n === 5 ? c.lien('hebergements', { ancre: 'maisons', classe: 'lien-fleche', texte: c.t('mariages.prevu.lienMaisons') }) : ''}</li>`)}
     </ul>
   </div>
 </section>

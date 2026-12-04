@@ -168,7 +168,8 @@
       "titre": "Trois maisons pour vos proches",
       "texte": "Clés en main, pour une ou deux nuits : cuisine équipée, lits faits à l'arrivée, linge fourni, parking et wifi gratuits.",
       "resa": "Réserver une maison",
-      "lien": "Les maisons en détail"
+      "lien": "Les maisons en détail",
+      "couchages": "jusqu'à {n} couchages"
     },
     "preuves": {
       "titre": "Ils nous recommandent"
@@ -306,7 +307,8 @@
       "c6": {
         "titre": "Pour les professionnels aussi",
         "texte": "Entreprises, collectivités, associations et agences : séminaires et événements."
-      }
+      },
+      "lienMaisons": "Les maisons"
     },
     "details": {
       "titre": "Des jours de fête au château",
@@ -450,7 +452,7 @@
     }
   },
   "contact": {
-    "titre": "Une date, une question, une visite ?",
+    "titre": "Une date, une question, un projet ?",
     "texte": "Mariage, événement d'entreprise, anniversaire, séjour ou carte cadeau : appelez, écrivez, ou remplissez la demande ci-dessous.",
     "versDemande": "Faire une demande en trois étapes",
     "alt": "La façade blanche du château et son perron, dans le soleil du soir",

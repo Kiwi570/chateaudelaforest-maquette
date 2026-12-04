@@ -1,17 +1,20 @@
-… fichiers
-  fait en 0 s
-… parcours:intro
-  fait en 49 s
-… parcours:menu
-  fait en 4 s
-… parcours:liens
-  fait en 87 s
-… parcours:hauteur
-  fait en 32 s
-… parcours:projet
-  fait en 14 s
-… mouvement
-  fait en 87 s
+… mesures
+  15/273
+  41/273
+  69/273
+  91/273
+  123/273
+  151/273
+  169/273
+  197/273
+  218/273
+  242/273
+  267/273
+  fait en 341 s
+… mesures:balayage
+  fait en 57 s
+… ecran
+  fait en 16 s
 
-Échecs : 0 · À regarder : 2 · Non lancé : 0
-Rapport : /home/claude/chateaudelaforest-maquette/_audit/rapport/rapport.md (passe 20261203-203128-standard-cible-partiel)
+Échecs : 0 · À regarder : 8 · Non lancé : 0
+Rapport : /home/claude/chateaudelaforest-maquette/_audit/rapport/rapport.md (passe 20261204-122314-complet-partiel)

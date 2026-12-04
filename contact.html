@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#E9E4DA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,7 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="contact-ouverture" id="debut">
   <div class="conteneur contact-ouverture-grille">
     <div>
-      <h1 class="titre-page" data-arrivee-page>Une date, une question, une visite ?</h1>
+      <h1 class="titre-page" data-arrivee-page>Une date, une question, un projet ?</h1>
       <p class="numero-geant" data-arrivee-page><a class="lien-tel" href="tel:+33678831988" data-action-principale>06 78 83 19 88</a></p>
       <p class="contact-mail" data-info-cle data-arrivee-page><a class="lien-mail" href="mailto:info@chateaudelaforest.com">info@chateaudelaforest.com</a></p>
       <p class="masque-ecran-bas" data-arrivee-page>Mariage, événement d&#39;entreprise, anniversaire, séjour ou carte cadeau : appelez, écrivez, ou remplissez la demande ci-dessous.</p>
@@ -170,10 +170,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <div class="carte-acces carte-acces--contact" data-visuel>
       <svg viewBox="0 0 900 680" aria-hidden="true" focusable="false">
+        <path class="carte-colline" d="M0 330 C 120 250, 260 300, 360 220 S 560 140, 700 190 S 860 160, 900 200 V 680 H 0 Z"/>
+        <path class="carte-colline carte-colline--2" d="M0 470 C 160 400, 300 450, 460 380 S 700 330, 900 380 V 680 H 0 Z"/>
+        <g class="carte-cedres"><path d="M90 330 l14 -40 l14 40 Z"/><path d="M118 318 l14 -40 l14 40 Z"/><path d="M250 300 l14 -40 l14 40 Z"/><path d="M600 420 l14 -40 l14 40 Z"/><path d="M628 432 l14 -40 l14 40 Z"/><path d="M760 300 l14 -40 l14 40 Z"/><path d="M330 520 l14 -40 l14 40 Z"/><path d="M180 560 l14 -40 l14 40 Z"/></g>
+        <text class="carte-region" x="150" y="650" text-anchor="middle">Beaujolais Vert</text>
         <path class="carte-riviere" d="M300 120 C 360 200, 380 230, 430 262 S 520 330, 560 420" pathLength="1"/>
         <path class="carte-route" d="M800 520 C 700 470, 560 330, 430 262" pathLength="1"/><path class="carte-route" d="M380 620 C 360 500, 400 360, 430 262" pathLength="1"/><path class="carte-route" d="M130 210 C 230 200, 330 250, 430 262" pathLength="1"/><path class="carte-route" d="M640 210 C 560 215, 490 240, 430 262" pathLength="1"/>
         <g class="carte-ville" transform="translate(800 520)"><circle r="7"/><text x="0" y="34" text-anchor="middle">Lyon</text><text class="carte-duree" x="0" y="66" text-anchor="middle">50 min</text></g><g class="carte-ville" transform="translate(380 620)"><circle r="7"/><text x="16" y="-52" text-anchor="start">Saint-Étienne</text><text class="carte-duree" x="16" y="-20" text-anchor="start">55 min</text></g><g class="carte-ville" transform="translate(130 210)"><circle r="7"/><text x="0" y="-52" text-anchor="middle">Roanne</text><text class="carte-duree" x="0" y="-20" text-anchor="middle">15 min</text></g><g class="carte-ville" transform="translate(640 210)"><circle r="7"/><text x="0" y="-52" text-anchor="middle">Lac des Sapins</text><text class="carte-duree" x="0" y="-20" text-anchor="middle">10 min</text></g>
-        <g class="carte-chateau" transform="translate(430 262)"><circle class="carte-onde" data-effet="onde-du-point" r="16"/><circle class="carte-onde carte-onde--2" r="16"/><circle r="11"/><text x="0" y="-34" text-anchor="middle">Laforest</text></g>
+        <g class="carte-chateau" transform="translate(430 262)"><circle class="carte-onde" data-effet="onde-du-point" r="16"/><circle r="9"/><image class="carte-blason" href="/assets/images/blason.png" x="-20" y="-62" width="40" height="46"/><text x="28" y="-62">Laforest</text></g>
       </svg>
     </div>
   </div>

@@ -117,6 +117,62 @@
       },
       "effetsRetires": [],
       "notes": "Moment construit en 12 min (scène épinglée, version étroite pour le téléphone). 20 effets propres dont 9 sur l'accueil. Images Grok reçues pendant la construction."
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.2",
+      "perimetre": [
+        "accueil",
+        "le-chateau",
+        "mariages-reception",
+        "hebergements",
+        "carte-cadeau",
+        "contact"
+      ],
+      "etapes": [
+        {
+          "etape": "audit complet de la v1 (validée)",
+          "budget": 40,
+          "debut": "2026-12-04T12:32:00+01:00",
+          "fin": "2026-12-04T12:58:00+01:00"
+        },
+        {
+          "etape": "revue de l'expérience et ajustements",
+          "budget": 45,
+          "debut": "2026-12-04T12:58:00+01:00",
+          "fin": "2026-12-04T13:22:00+01:00"
+        },
+        {
+          "etape": "audit standard v2 et corrections",
+          "budget": 30,
+          "debut": "2026-12-04T13:01:00+01:00",
+          "fin": "2026-12-04T13:30:00+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 1,
+      "modules": [
+        "carte-cadeau-qui-se-compose"
+      ],
+      "moment": {
+        "famille": "recomposition (transformation)",
+        "phrase": "Le visiteur fait défiler et les pierres de l'ancien château-fort se détachent au rythme de cinq dates (Xe siècle, 1325, 1498, 1700, la place forte détruite) pour bâtir deux tours et leur douve. Il comprend dix siècles du domaine en un geste. Il peut ensuite réserver une nuit dans une tour (dès 175 €) ou demander une date.",
+        "forme": "scène épinglée",
+        "minutes": 12
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "complet (v1) puis standard et relance ciblée (v2)",
+        "echecsPremierPassage": 2,
+        "passes": 3,
+        "minutesDePasses": 66,
+        "relances": 1,
+        "corrections": [
+          "ouverture du château sur téléphone : règle d'ordinateur qui écrasait la colonne unique"
+        ]
+      },
+      "effetsRetires": [],
+      "notes": "Demande de l'utilisateur : audit complet de l'expérience et ajustements pour une version optimale."
     }
   ]
 }

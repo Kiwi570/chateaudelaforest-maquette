@@ -70,10 +70,14 @@ export default (c) => html`
     </div>
     <div class="carte-acces carte-acces--contact" data-visuel>
       <svg viewBox="0 0 900 680" aria-hidden="true" focusable="false">
+        <path class="carte-colline" d="M0 330 C 120 250, 260 300, 360 220 S 560 140, 700 190 S 860 160, 900 200 V 680 H 0 Z"/>
+        <path class="carte-colline carte-colline--2" d="M0 470 C 160 400, 300 450, 460 380 S 700 330, 900 380 V 680 H 0 Z"/>
+        <g class="carte-cedres">${brut([[90, 330], [118, 318], [250, 300], [600, 420], [628, 432], [760, 300], [330, 520], [180, 560]].map(([x, y]) => `<path d="M${x} ${y} l14 -40 l14 40 Z"/>`).join(''))}</g>
+        <text class="carte-region" x="150" y="650" text-anchor="middle">Beaujolais Vert</text>
         <path class="carte-riviere" d="M300 120 C 360 200, 380 230, 430 262 S 520 330, 560 420" pathLength="1"/>
         ${c.donnees.acces.map((a) => brut(`<path class="carte-route" d="${a.trace}" pathLength="1"/>`))}
         ${c.donnees.acces.map((a) => brut(`<g class="carte-ville" transform="translate(${a.x} ${a.y})"><circle r="7"/><text x="${a.tx}" y="${a.ty}" text-anchor="${a.ancre}">${a.ville}</text><text class="carte-duree" x="${a.tx}" y="${a.ty + 32}" text-anchor="${a.ancre}">${a.duree}</text></g>`))}
-        <g class="carte-chateau" transform="translate(430 262)"><circle class="carte-onde" data-effet="onde-du-point" r="16"/><circle class="carte-onde carte-onde--2" r="16"/><circle r="11"/><text x="0" y="-34" text-anchor="middle">Laforest</text></g>
+        <g class="carte-chateau" transform="translate(430 262)"><circle class="carte-onde" data-effet="onde-du-point" r="16"/><circle r="9"/><image class="carte-blason" href="/assets/images/blason.png" x="-20" y="-62" width="40" height="46"/><text x="28" y="-62">Laforest</text></g>
       </svg>
     </div>
   </div>

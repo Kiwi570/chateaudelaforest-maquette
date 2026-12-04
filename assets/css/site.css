@@ -204,10 +204,10 @@ html.js:not(.secours) .pierres { height: 420svh; }
 .maison h3 { margin: 0 0 .2em; }
 .maison-capacite { margin: 0 0 10px; color: var(--texte-doux); }
 .maison-prix { font-size: 1.35rem; margin: 0; }
-.lits { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 12px; min-height: 14px; }
-.lits span { width: 14px; height: 14px; border-radius: 3px 3px 1px 1px; background: var(--gamay); }
-html.js:not(.secours):not([data-arrivee="retour"]) .lits span { transform: scale(0); transition: transform .45s cubic-bezier(.34, 1.56, .64, 1) calc(var(--i) * 55ms); }
-html.js:not(.secours):not([data-arrivee="retour"]) .maisons-grille.remplie .lits span { transform: none; }
+.lits { margin: 0 0 12px; min-height: 14px; }
+.lits-points > span { width: 14px; height: 14px; border-radius: 3px 3px 1px 1px; background: var(--gamay); }
+html.js:not(.secours):not([data-arrivee="retour"]) .lits-points > span { transform: scale(0); transition: transform .45s cubic-bezier(.34, 1.56, .64, 1) calc(var(--i) * 55ms); }
+html.js:not(.secours):not([data-arrivee="retour"]) .maisons-grille.remplie .lits-points > span { transform: none; }
 @media (max-width: 900px) { .maisons-grille, .maisons-tete { grid-template-columns: minmax(0, 1fr); } }
 
 /* 7. Preuves (bande cèdre). */
@@ -511,3 +511,40 @@ html.js .formulaire-etapes[data-etapes] .etape:not(.courante) { display: none; }
 @media (max-height: 620px) { .introuvable-texte { align-self: start; padding-top: calc(var(--entete-h) + 12px); } .introuvable-code { display: none; } }
 section.cadeau-ouverture.ccq { padding-top: calc(var(--entete-h) + 32px); }
 .numero-geant a { min-height: 48px; }
+
+/* ---------- v2 ---------- */
+/* Moment : relief des pierres et poussière de la chute. */
+.pierre { stroke: rgba(60, 44, 24, .55); stroke-width: 1.4; }
+.pierres-poussiere circle { fill: url(#poussiere); opacity: 0; }
+/* Couchages des maisons. */
+.lits { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.lits-points { display: flex; flex-wrap: wrap; gap: 5px; }
+.lits-legende { font-size: .9rem; color: var(--texte-doux); }
+/* Cartes dessinées : collines, cèdres, blason qui se pose. */
+.carte-colline { fill: #D3CBB8; }
+.carte-colline--2 { fill: #C8C0A9; }
+.carte-cedres path { fill: #8C9A7C; }
+.carte-region { font: italic 400 30px var(--police-titres); fill: #6B6250; }
+.carte-blason { transform-box: fill-box; transform-origin: 50% 100%; }
+.carte-chateau text { font: 400 32px var(--police-titres); fill: var(--encre); }
+/* Le château : ouverture recomposée. */
+@media (min-width: 761px) { .chateau-tete { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); } .titre-geant { font-size: clamp(2.6rem, min(6.2vw, 10.5vh), 7rem); } }
+.chateau-tete-texte { max-width: 32em; }
+.bandeau-photo { aspect-ratio: 21 / 7; }
+@media (max-width: 760px) and (max-height: 700px) { .chateau-tete-texte { display: none; } }
+@media (max-height: 500px) { .chateau-tete-texte { display: none; } }
+.tr-arbres path { fill: #7E9070; }
+.tr-chateau path { fill: var(--gamay); stroke: #5E1A24; stroke-width: 2; }
+.tr-legende--parc { font: 600 16px var(--police-texte); fill: var(--gamay); }
+/* Mariages : pictogrammes qui se dessinent. */
+.picto { width: 40px; height: 40px; margin-bottom: 12px; fill: none; stroke: var(--or); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.picto :is(path, circle) { stroke-dasharray: 120; stroke-dashoffset: var(--picto, 0); }
+html.js:not(.secours):not([data-arrivee="retour"]) .prevu-grille .picto :is(path, circle) { --picto: 120; transition: stroke-dashoffset 1.6s cubic-bezier(.65, 0, .35, 1) calc(var(--i, 0) * 120ms + .2s); }
+html.js:not(.secours):not([data-arrivee="retour"]) .prevu-grille.dessine .picto :is(path, circle) { --picto: 0; }
+.prevu-carte .lien-fleche { margin-top: 6px; }
+/* Triplex : numéros des niveaux et bulles du jacuzzi. */
+.tc-num { font: 400 22px var(--police-titres); fill: #6B5A3A; }
+.tc-niveau.allume + .tc-num { fill: var(--encre); }
+.tc-bulle { fill: #E9F5F2; opacity: var(--eau-tour, 0); }
+/* Carte cadeau sur écran bas. */
+@media (max-height: 500px) { .cadeau-ouverture .ccq__tete > p:not([class]) { display: none; } .cadeau-ouverture .titre-page { font-size: 2rem; } }

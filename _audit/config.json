@@ -1,5 +1,35 @@
 {
   "siteActuel": "www.chateaudelaforest.com",
-  "pagesTypes": ["/", "/le-chateau", "/mariages-reception", "/hebergements", "/carte-cadeau", "/contact"],
-  "effets": ["pierres-du-fort", "brume-du-matin", "portes-qui-s-ouvrent", "panier-qui-descend", "cote-douze-metres", "lits-qui-se-remplissent", "sceaux-qui-tombent", "routes-depuis-lyon", "etincelles", "bandeau-qui-s-ouvre", "frise-des-siecles", "trambouze", "arche-qui-s-ouvre", "invites-qui-prennent-place", "rangee-des-details", "vapeur-du-matin", "triplex-qui-s-allume", "carte-qui-flotte", "fil-des-etapes", "onde-du-point"]
+  "pagesTypes": [
+    "/",
+    "/le-chateau",
+    "/mariages-reception",
+    "/hebergements",
+    "/carte-cadeau",
+    "/contact"
+  ],
+  "effets": [
+    "pierres-du-fort",
+    "brume-du-matin",
+    "portes-qui-s-ouvrent",
+    "panier-qui-descend",
+    "cote-douze-metres",
+    "lits-qui-se-remplissent",
+    "sceaux-qui-tombent",
+    "routes-depuis-lyon",
+    "etincelles",
+    "bandeau-qui-s-ouvre",
+    "frise-des-siecles",
+    "trambouze",
+    "arche-qui-s-ouvre",
+    "invites-qui-prennent-place",
+    "rangee-des-details",
+    "vapeur-du-matin",
+    "triplex-qui-s-allume",
+    "carte-qui-flotte",
+    "fil-des-etapes",
+    "onde-du-point",
+    "blason-qui-se-pose",
+    "pictos-qui-se-dessinent"
+  ]
 }

@@ -1,6 +1,6 @@
 /* Château de Laforest : effets propres au client. Chaque effet porte data-effet="nom-du-plan".
    Le socle gère l'ouverture, le voile, l'en-tête, le menu, les mesures et la bibliothèque d'effets. */
-import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=1';
+import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -28,6 +28,8 @@ function pierresDuFort() {
   gsap.set(sec, { '--toits': 0, '--lumiere': 0, '--drapeau': 0, '--eau': 0 });
   const douve = $('.pierres-douve', sec);
   gsap.set(douve, { strokeDashoffset: 1 });
+  const poussiere = $$('.pierres-poussiere circle', sec);
+  gsap.set(poussiere, { transformOrigin: '50% 50%' });
   const chute = [...pierres].sort((a, b) => P.fort[a._i].y - P.fort[b._i].y);
   const montee = [...pierres].sort((a, b) => P.tours[b._i].y - P.tours[a._i].y || P.tours[a._i].x - P.tours[b._i].x);
 
@@ -35,6 +37,8 @@ function pierresDuFort() {
   tl.to(sec, { '--drapeau': 1, duration: 0.05 }, 0.15)
     .to(sec, { '--drapeau': 0, duration: 0.03 }, 0.43)
     .to(chute, { x: (i, el) => P.ruines[el._i].x, y: (i, el) => P.ruines[el._i].y, rotation: (i, el) => P.ruines[el._i].r, duration: 0.05, ease: 'power2.in', stagger: { amount: 0.08 } }, 0.44)
+    .fromTo(poussiere, { scale: 0.3, opacity: 0 }, { scale: 1.3, opacity: 0.6, duration: 0.035, stagger: 0.003, ease: 'power2.out' }, 0.47)
+    .to(poussiere, { scale: 1.9, opacity: 0, duration: 0.06, stagger: 0.003, ease: 'power1.in' }, 0.52)
     .to(montee, { x: (i, el) => P.tours[el._i].x, y: (i, el) => P.tours[el._i].y, rotation: 0, duration: 0.05, ease: 'power3.out', stagger: { amount: 0.12 } }, 0.6)
     .to(douve, { strokeDashoffset: 0, duration: 0.08 }, 0.72)
     .to(sec, { '--eau': 1, duration: 0.06 }, 0.74)
@@ -130,6 +134,8 @@ function route(carte) {
   const tl = gsap.timeline({ scrollTrigger: { trigger: carte, start: 'top 80%', end: 'bottom 65%', scrub: 0.8 } });
   tl.fromTo($$('.carte-riviere', carte), { '--riviere': 1 }, { '--riviere': 0, duration: 0.5, ease: 'none' }, 0)
     .fromTo($$('.carte-route', carte), { '--route': 1 }, { '--route': 0, duration: 0.6, stagger: 0.12, ease: 'none' }, 0.1);
+  const blason = $('.carte-blason', carte);
+  if (blason) tl.fromTo(blason, { y: -70, opacity: 0, scale: 0.6 }, { y: 0, opacity: 1, scale: 1, duration: 0.25, ease: 'bounce.out' }, 0.95);
   const onde = $('.carte-onde', carte);
   if (onde) boucle(onde, (dt, t) => { const k = (t * 0.6) % 1; onde.style.transform = `scale(${1 + k * 2.2})`; onde.style.opacity = String(1 - k); });
 }
@@ -182,6 +188,8 @@ function mariages() {
       if (gsap) gsap.to(val, { v: haute ? 150 : 75, duration: 0.8, ease: 'power2.out', onUpdate: () => { n.textContent = Math.round(val.v); } }); else n.textContent = haute ? 150 : 75;
     }));
   }
+  const pg = $('.prevu-grille');
+  aLEntree(pg && pg.closest('section'), () => pg.classList.add('dessine'), 'top 70%');
   const r = $('.details-rangee');
   if (r && gsap && ST) gsap.fromTo(r, { x: 0 }, { x: () => -Math.max(0, r.scrollWidth - window.innerWidth), ease: 'none', scrollTrigger: { trigger: r.closest('section'), start: 'top bottom', end: 'bottom top', scrub: 0.6, invalidateOnRefresh: true } });
 }
@@ -209,6 +217,8 @@ function hebergements() {
       svg.style.setProperty('--eau-tour', i === 0 ? '1' : '0');
     };
     ST.create({ trigger: sec, start: 'top 60%', end: 'bottom 70%', onUpdate: (s) => poser(s.progress), onRefresh: (s) => poser(s.progress) });
+    const bulles = $$('.tc-bulle', sec);
+    boucle(svg, (dt, t) => bulles.forEach((b, i) => { const k = (t * 0.5 + i / bulles.length) % 1; b.setAttribute('transform', `translate(${Math.sin(t * 2 + i) * 3} ${-k * 34})`); }));
     if (gsap) gsap.fromTo(svg, { '--tc-y': 30 }, { '--tc-y': -30, ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: 0.6 } });
     poser(0);
   }
@@ -222,7 +232,7 @@ async function carteCadeau() {
   if (sc && gsap && ST) gsap.fromTo(sc, { '--flotte': 24 }, { '--flotte': -24, ease: 'none', scrollTrigger: { trigger: root, start: 'top top', end: 'bottom top', scrub: 0.6 } });
   const fil = $('.etapes-cadeau');
   if (fil && gsap && ST) gsap.fromTo(fil, { '--fil-etapes': 0 }, { '--fil-etapes': 1, ease: 'none', scrollTrigger: { trigger: fil, start: 'top 80%', end: 'bottom 60%', scrub: 0.6 } });
-  try { const m = await import('./modules/carte-cadeau.js?v=1'); await m.init(root, { min: 175, max: 300 }); } catch (e) { console.error('[carte cadeau]', e); }
+  try { const m = await import('./modules/carte-cadeau.js?v=2'); await m.init(root, { min: 175, max: 300 }); } catch (e) { console.error('[carte cadeau]', e); }
 }
 
 /* ---------- Contact : la demande en trois étapes ---------- */

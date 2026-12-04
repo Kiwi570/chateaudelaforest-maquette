@@ -1,5 +1,18 @@
 # Journal des versions · Château de Laforest
 
+## v2 · 4 décembre 2026
+
+Revue complète de l'expérience (organisation, visuels, animations), après un audit complet de la v1 à 0 échec.
+
+- **Le moment de l'accueil** : les pierres ont du relief (arête claire, nuances de pierre) et un nuage de poussière se lève quand le château-fort s'écroule.
+- **Cartes dessinées** (accueil et contact) : collines du Beaujolais Vert, cèdres, nom de la région ; le blason du château se pose sur la carte quand les routes sont tracées ; l'étiquette « Laforest » ne touche plus les tracés.
+- **Le château** : ouverture recomposée (le texte de présentation reste visible à côté du titre sur un portable), bandeau plus large et recadré sur le château ; plan de l'emplacement redessiné (cèdres, bâtiment, parc clos légendé, étiquettes dégagées).
+- **Mariages et réception** : pictogrammes dorés qui se dessinent sur « Ce qui est prévu », lien direct vers les maisons pour loger les invités.
+- **Hébergements** : la coupe du triplex numérote ses niveaux et le jacuzzi de la terrasse fait des bulles quand on y arrive.
+- **Accueil, maisons** : les carrés rouges ont une légende (« jusqu'à 15 couchages »).
+- **Contact** : titre « Une date, une question, un projet ? » (le site ne propose pas de visites).
+- Numéro de version des fichiers passé à 2.
+
 ## v1 · 3 décembre 2026
 
 Première version de la maquette, direction « Les pierres du fort ».

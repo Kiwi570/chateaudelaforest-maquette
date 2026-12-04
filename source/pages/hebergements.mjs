@@ -37,8 +37,8 @@ export default (c) => html`
       <svg class="tour-coupe" viewBox="0 0 300 560" aria-hidden="true" focusable="false" data-effet="triplex-qui-s-allume">
         <path class="tc-toit" d="M40 130 L150 20 L260 130 Z"/>
         <rect class="tc-mur" x="50" y="130" width="200" height="400" rx="4"/>
-        ${[4, 3, 2, 1].map((n, i) => brut(`<rect class="tc-niveau" data-niv="${n}" x="62" y="${142 + i * 96}" width="176" height="86" rx="3"/>`))}
-        <g class="tc-eau"><ellipse cx="150" cy="186" rx="62" ry="16"/></g>
+        ${[4, 3, 2, 1].map((n, i) => brut(`<rect class="tc-niveau" data-niv="${n}" x="62" y="${142 + i * 96}" width="176" height="86" rx="3"/><text class="tc-num" x="82" y="${172 + i * 96}">${n}</text>`))}
+        <g class="tc-eau"><ellipse cx="160" cy="196" rx="58" ry="15"/>${brut([130, 148, 166, 184, 198].map((x, i) => `<circle class="tc-bulle" cx="${x}" cy="196" r="${3 + (i % 3)}"/>`).join(''))}</g>
         <rect class="tc-sol" x="0" y="530" width="300" height="30"/>
       </svg>
       <div class="triplex-photos">
