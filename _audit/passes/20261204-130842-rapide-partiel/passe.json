@@ -1,0 +1,16 @@
+{
+ "id": "20261204-130842-rapide-partiel",
+ "date": "2026-12-04T13:10:31.039Z",
+ "niveau": "rapide",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "parcours"
+ ],
+ "version": "3",
+ "echecs": 1,
+ "aRegarder": 0,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

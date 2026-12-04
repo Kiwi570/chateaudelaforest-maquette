@@ -1,5 +1,19 @@
 # Journal des versions · Château de Laforest
 
+## v3 · 4 décembre 2026
+
+Le moment de l'accueil « Les pierres demeurent », redessiné et rendu plus fluide.
+
+- **Le château-fort** est bâti en vraies assises de pierre en quinconce : courtines crénelées, deux tours avec meurtrières, porte en arc, donjon et sa bannière.
+- **La nuit** : ciel en dégradé, étoiles qui scintillent, lune qui traverse la scène au fil des dates, collines et cèdres du Liban en plans qui glissent, brume au sol.
+- **Le mouvement** : les pierres tombent avec un rebond et un nuage de poussière, puis remontent une à une avec un léger dépassement ; la douve se trace autour des tours, les toits de tuiles se posent, les portes et les fenêtres s'allument.
+- **Le texte** : chaque date se dévoile par un volet ; le rail de six traits se remplit pendant le défilement.
+- **Téléphone** : la scène tient entière au-dessus de la barre « Appeler / Demander une date », du 320 au 430 px de large.
+- **Liens vers une section** (par exemple « Toute l'histoire du château ») : l'arrivée tombe toujours sur la bonne section.
+- **Données pour les moteurs de recherche** : nom, téléphone, e-mail, adresse et description du château (il restait des valeurs d'exemple).
+- **Contact** : la mention sous le formulaire ne dit plus « à compléter » (la politique de confidentialité reste dans le pied de page).
+- Numéro de version des fichiers passé à 3.
+
 ## v2 · 4 décembre 2026
 
 Revue complète de l'expérience (organisation, visuels, animations), après un audit complet de la v1 à 0 échec.

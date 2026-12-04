@@ -97,49 +97,69 @@ html:not(.js) .battants, html.secours .battants, html[data-arrivee="retour"] .ba
 @media (max-width: 760px) { .portes { grid-template-columns: minmax(0, 1fr); } .porte { min-height: 78svh; } }
 
 /* 3. LE MOMENT : les pierres du fort (scène collante). */
-.pierres { --fond: var(--cedre); --texte: var(--pierre); background: var(--cedre); color: var(--pierre); position: relative; }
-html.js:not(.secours) .pierres { height: 420svh; }
-@media (max-width: 760px) { html.js:not(.secours) .pierres { height: 330svh; } }
-.pierres-cadre { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, .62fr) minmax(0, 1.6fr); align-items: center; gap: clamp(16px, 3vw, 48px); padding: clamp(16px, 3vh, 40px) var(--gouttiere) 0; }
-.pierres-texte { align-self: center; padding-bottom: 12vh; position: relative; z-index: 1; }
-.pierres-titre { font-size: clamp(2.2rem, min(4.4vw, 8vh), 4.4rem); margin-bottom: .45em; }
+.pierres { --fond: var(--cedre); --texte: var(--pierre); background: #1A2520; color: var(--pierre); position: relative; }
+html.js:not(.secours) .pierres { height: 440svh; }
+@media (max-width: 760px) { html.js:not(.secours) .pierres { height: 340svh; } }
+.pierres-cadre { position: sticky; top: 0; max-width: none; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, .72fr) minmax(0, 1.5fr); align-items: center; gap: clamp(28px, 4.5vw, 96px); padding: clamp(16px, 3vh, 40px) max(var(--gouttiere), calc((100vw - 1720px) / 2)) 0; }
+.pierres-cadre { isolation: isolate; }
+.pierres-cadre::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, #121A16 0%, #1C2922 62%, #2A3A30 100%); pointer-events: none; }
+.pierres-texte { align-self: center; padding-bottom: 10vh; position: relative; z-index: 1; }
+.pierres-titre { font-size: clamp(1.4rem, 1.1rem + 1vw, 2.1rem); margin-bottom: .7em; color: #DCD4C4; letter-spacing: 0; }
+.pierres-titre::before { content: ''; display: block; width: 46px; height: 2px; margin-bottom: 16px; background: var(--or-clair); }
 .pierres-etapes { list-style: none; margin: 0; padding: 0; display: grid; }
-.pierres-etape { grid-area: 1 / 1; visibility: hidden; }
-.pierres-etape.actif { visibility: visible; }
-.pierres-date { font-family: var(--police-titres); font-size: clamp(2.6rem, min(5.6vw, 10vh), 5.6rem); line-height: 1.05; margin: 0 0 .2em; color: var(--or-clair); font-variant-numeric: tabular-nums; }
-.pierres-etape p:last-child { max-width: 30em; margin: 0; font-size: clamp(1.02rem, .98rem + .3vw, 1.25rem); }
-.pierres-rail { display: flex; gap: 8px; margin: 26px 0 8px; }
-.pierres-rail span { width: 34px; height: 3px; background: #3E4F45; transition: background-color .3s; }
-.pierres-rail span.fait { background: var(--or-clair); }
+.pierres-etape { grid-area: 1 / 1; visibility: hidden; clip-path: inset(0 0 100% 0); transform: translate3d(0, 22px, 0); transition: clip-path .7s cubic-bezier(.7, 0, .2, 1), transform .7s cubic-bezier(.7, 0, .2, 1), visibility 0s .7s; }
+.pierres-etape.actif { visibility: visible; clip-path: inset(-.2em -.4em -.3em -.4em); transform: none; transition: clip-path .8s cubic-bezier(.2, .8, .2, 1) .12s, transform .8s cubic-bezier(.2, .8, .2, 1) .12s, visibility 0s; }
+.pierres-date { font-family: var(--police-titres); font-size: clamp(2.8rem, min(5.2vw, 10vh), 6rem); line-height: 1.08; margin: 0 0 .22em; color: var(--or-clair); font-variant-numeric: tabular-nums; }
+.pierres-etape p:last-child { max-width: 28em; margin: 0; font-size: clamp(1.02rem, .98rem + .3vw, 1.25rem); color: #E4DED2; }
+.pierres-rail { display: flex; gap: 8px; margin: 30px 0 8px; }
+.pierres-rail span { position: relative; width: 38px; height: 3px; background: #3A4A40; overflow: hidden; border-radius: 2px; }
+.pierres-rail i { position: absolute; inset: 0; background: var(--or-clair); transform-origin: 0 50%; transform: scaleX(var(--rempli, 0)); }
 .pierres-suite { margin: 12px 0 0; }
-.pierres-scene { align-self: stretch; display: flex; align-items: flex-end; min-height: 0; margin-bottom: -2px; }
-.pierres-dessin { width: 100%; height: 100%; max-height: 94svh; overflow: visible; }
-.pierres-eau { fill: #2C4A45; opacity: var(--eau, 0); }
-.pierres-ciel circle { fill: #E9E4DA; opacity: .55; }
-.pierres-ciel .pierres-lune { fill: #E8DDBE; opacity: .9; }
-.pierres-cedres path { fill: #2A3B31; }
+.pierres-scene { align-self: stretch; display: flex; align-items: flex-end; justify-content: center; min-height: 0; margin-bottom: -2px; position: relative; }
+.pierres-dessin { width: 100%; height: 100%; max-height: 92svh; overflow: visible; }
+.pierres-fond { display: none; }
+.pierres-ciel circle { fill: #EDE6D6; opacity: .55; }
+.pierres-lune { fill: #EDE3C6; }
+.pierres-lune-ombre { fill: #D6CBAA; opacity: .6; }
+.pierres-colline--loin { fill: #1F2C25; }
+.pierres-colline--pres { fill: #22312A; }
+.pierres-cedre { fill: #2E4136; }
+.pierres-sol { fill: #121A15; }
+.pierres-herbe { fill: none; stroke: #3B5244; stroke-width: 3; }
+.pierres-deco-fort > * { fill: #0D1410; }
+.pierres-deco-fort { opacity: var(--fort, 1); }
+.pierres-drapeau rect { fill: #8E7A58; }
+.pierres-drapeau path { fill: #A8323A; }
+.pierres-drapeau { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--drapeau, 0)); }
+.pierre { stroke: rgba(60, 44, 24, .55); stroke-width: 1.2; }
+.pierres-poussiere circle { fill: url(#poussiere); opacity: 0; }
+.pierres-eau { fill: url(#eau); opacity: var(--eau, 0); }
+.pierres-douve { fill: none; stroke: #8FC0B5; stroke-width: 3; stroke-linecap: butt; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: var(--eau, 0); }
+.pierres-reflet { stroke: #CFE7E0; stroke-width: 2; stroke-linecap: round; opacity: calc(var(--eau, 0) * .7); }
+.pierres-toit path { fill: #6A4636; stroke: #4B3126; stroke-width: 2.5; stroke-linejoin: round; }
+.pierres-toit line { stroke: #4B3126; stroke-width: 2; }
+.pierres-epi, .pierres-epi-boule { stroke: #8E7A58; fill: #8E7A58; }
+.pierres-toit { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--toits, 0)); }
+.pierres-fenetre { fill: #2A2016; }
+.pierres-halo { fill: url(#halo-fenetre); opacity: var(--lumiere, 0); }
+.pierres-deco-tours .pierres-fenetre { fill: color-mix(in srgb, #F6C866 calc(var(--lumiere, 0) * 100%), #2A2016); opacity: var(--portes, 0); }
+.pierres-porte-tour { fill: #3B2A1C; opacity: var(--portes, 0); }
+.pierres-brume { opacity: .9; }
 .pierres-etroit { display: none; }
 @media (max-width: 760px) { html.js:not(.secours) .pierres-etroit { display: inline; } html.js:not(.secours) .pierres-large { display: none; } }
-.pierres-sol { fill: #16201A; }
-.pierres-douve { fill: none; stroke: #7FB0A6; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
-.pierres-drapeau rect, .pierres-drapeau path { fill: #B9473F; }
-.pierres-drapeau { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--drapeau, 0)); }
-.pierre { stroke: rgba(30, 24, 16, .45); stroke-width: 1.5; }
-.pierres-toits path { fill: #6A4636; stroke: #4B3126; stroke-width: 3; transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--toits, 0)); }
-.pierres-fenetres rect { fill: #F1C673; opacity: var(--lumiere, 0); }
-:is(html:not(.js), html.secours, html[data-arrivee="retour"]) .pierres-etape { grid-area: auto; visibility: visible; margin-bottom: 18px; }
+:is(html:not(.js), html.secours, html[data-arrivee="retour"]) .pierres-etape { grid-area: auto; visibility: visible; clip-path: none; transform: none; margin-bottom: 18px; }
 :is(html:not(.js), html.secours) .pierres-cadre { position: relative; height: auto; }
 :is(html:not(.js), html.secours) .pierres-rail { display: none; }
 @media (max-width: 900px) {
-  .pierres-cadre { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; align-items: stretch; gap: 8px; padding-top: 16px; padding-bottom: calc(var(--barres-h) + 14px); }
-  .pierres-cadre { grid-template-rows: auto minmax(0, 1fr); padding-top: calc(var(--entete-h) * 0 + 22px); }
-  .pierres-scene { align-items: flex-end; justify-content: center; }
-  .pierres-dessin { max-height: none; height: auto; }
+  .pierres-cadre { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); align-items: stretch; gap: 8px; padding-top: 22px; padding-bottom: var(--barres-h, 0px); }
   .pierres-texte { padding-bottom: 0; }
-  .pierres-titre { font-size: 1.7rem; margin-bottom: .2em; }
-  .pierres-date { font-size: clamp(2rem, 9vw, 2.8rem); }
+  .pierres-scene { align-items: flex-end; justify-content: center; }
+  .pierres-dessin { max-height: 100%; height: 100%; }
+  .pierres-titre { font-size: 1.15rem; margin-bottom: .4em; }
+  .pierres-titre::before { margin-bottom: 10px; width: 32px; }
+  .pierres-date { font-size: clamp(2.2rem, 10vw, 3rem); }
   .pierres-etape p:last-child { font-size: 1rem; }
-  .pierres-rail { margin: 12px 0 0; }
+  .pierres-rail { margin: 14px 0 0; }
   .pierres-suite { margin: 4px 0 0; }
 }
 @media (max-height: 500px) { .pierres-titre { display: none; } .pierres-date { font-size: 2rem; } .pierres-suite { display: none; } }
@@ -513,9 +533,6 @@ section.cadeau-ouverture.ccq { padding-top: calc(var(--entete-h) + 32px); }
 .numero-geant a { min-height: 48px; }
 
 /* ---------- v2 ---------- */
-/* Moment : relief des pierres et poussière de la chute. */
-.pierre { stroke: rgba(60, 44, 24, .55); stroke-width: 1.4; }
-.pierres-poussiere circle { fill: url(#poussiere); opacity: 0; }
 /* Couchages des maisons. */
 .lits { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
 .lits-points { display: flex; flex-wrap: wrap; gap: 5px; }

@@ -1,8 +1,15 @@
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Nom du client",
-  "url": "https://nom-du-client-maquette.vercel.app/",
-  "telephone": "+33123456789",
-  "description": { "fr": "Description réelle tirée du relevé, à compléter.", "en": "Real description from the survey, to be completed." }
+  "@type": "LodgingBusiness",
+  "name": "Château de Laforest",
+  "url": "https://chateaudelaforest-maquette.vercel.app/",
+  "telephone": "+33678831988",
+  "email": "info@chateaudelaforest.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Thizy-les-Bourgs",
+    "postalCode": "69240",
+    "addressCountry": "FR"
+  },
+  "description": "Un domaine de 40 hectares près de Lyon : réceptions jusqu'à 150 invités, deux tours avec jacuzzi privatif et sauna, trois maisons de 2 à 15 personnes."
 }

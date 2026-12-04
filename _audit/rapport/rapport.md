@@ -1,25 +1,29 @@
 # Rapport d’audit
 
-Projet : `chateaudelaforest-maquette` · 04/12/2026 13:30:09 · 7 min · 7 page(s) · audit complet (étapes : mesures, ecran)
+Projet : `chateaudelaforest-maquette` · 04/12/2026 14:29:59 · 6 min · 1 page(s) · audit standard ciblé sur /
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261204-122314-complet-partiel` · version ?v=2
+- Passe : `20261204-132420-standard-cible` · version ?v=3
 - Échecs : **0**
-- À regarder : **8**
-- Non lancé : **0**
-- Contrôles passés : mesures (273), balayage (6)
+- À regarder : **1**
+- Non lancé : **1**
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), objet d’ouverture (6), intro vers l’objet (1), moment de l’accueil (1), mesures (11), balayage (1), films d’ouverture (2), films de transition (2), bords de l’écran (2), intro accélérable et passable (7), menu (1), clavier (1), liens et boutons (1), liens profonds (9), liens vers la page en cours (1), changements de hauteur (1), parcours du projet (1), fluidité (2), défilement selon l’appareil (5), mouvement (2), effets du plan (22), souris immobile (2), vitesse (1), captures (1)
 
-## Passes de cette version (?v=2)
+## Passes de cette version (?v=3)
 
 Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
 
 | Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
 |---|---|---|---|---:|---:|---:|---|
-| 20261204-120128-standard | standard | toutes | toutes | 2 | 12 | 1 | échecs |
-| 20261204-122220-standard-cible-partiel | standard | /,/le-chateau | fichiers, mesures | 0 | 2 | 0 | complet |
-| **20261204-122314-complet-partiel** (celle-ci) | complet | toutes | mesures, ecran | 0 | 8 | 0 | complet |
+| 20261204-124934-standard-cible | standard | / | toutes | 0 | 2 | 1 | complet |
+| 20261204-125710-standard-cible | standard | / | toutes | 0 | 3 | 1 | complet |
+| 20261204-130325-rapide | rapide | toutes | toutes | 1 | 1 | 1 | échecs |
+| 20261204-130842-rapide-partiel | rapide | toutes | fichiers, parcours | 1 | 0 | 0 | échecs |
+| 20261204-131625-rapide-partiel | rapide | toutes | fichiers, parcours | 0 | 0 | 0 | complet |
+| 20261204-131829-rapide | rapide | toutes | toutes | 0 | 1 | 1 | complet |
+| **20261204-132420-standard-cible** (celle-ci) | standard | / | toutes | 0 | 1 | 1 | complet |
 
 ## Échecs
 
@@ -27,31 +31,38 @@ Aucun.
 
 ## À regarder
 
-### section sans visuel (8)
+### retour avant : changement brusque (1)
 
-- **section sans visuel** — `/carte-cadeau` — section#mode-emploi « Comment l'utiliser 1 Choisir sa date et sa tour Co » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
-- **section sans visuel** — `/contact` — section#demande « Votre demande Trois étapes : votre projet, vos coo » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
-- **section sans visuel** — `/hebergements` — section#fourni « Ce qui vous attend à l'arrivée Les lits faits Ling » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(375×667 normal, 320×568 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
-- **section sans visuel** — `/hebergements` — main#contenu > section.fin-courte:nth-of-type(7) « Une nuit en tour se réserve en direct, ou s'offre. » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(375×667 normal, 320×568 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
-- **section sans visuel** — `/le-chateau` — main#contenu > section.fin-courte:nth-of-type(5) « Le château se vit aussi le temps d'une fête ou d'u » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
-- **section sans visuel** — `/mariages-reception` — section#saisons « Deux saisons, deux formats La capacité dépend de l » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
-- **section sans visuel** — `/mariages-reception` — section#prevu « Ce qui est prévu Pour que la journée se passe bien » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
-- **section sans visuel** — `/mariages-reception` — main#contenu > section.fin-courte:nth-of-type(7) « Une date en tête ? De mi-avril à fin octobre, jusq » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **retour avant : changement brusque** — `/le-chateau` — à 80 ms (différence 40 %) (films/retour-avant-390.png) _(390×844 retour avant)_
 
 ## Non lancé
 
-Tout a été lancé.
+- **Safari (WebKit)** : WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)
 
+### À vérifier dans Safari sur le Mac (WebKit indisponible ici)
+
+- Ouverture de chaque page : rien qui clignote, intro complète au premier chargement et au rechargement.
+- Changement de page : le voile couvre l’écran, pas de page blanche ; retour arrière sans intro ni voile resté.
+- Défilement : fluide (natif), en-tête qui se cache et revient sans clignoter, sections épinglées entières.
+- Menu sur iPhone (mode Responsive de Safari) : ouverture, fermeture, page bloquée derrière.
+- Polices, images, mention « Illustration générée », formulaires et barre fixe du bas.
 
 ## Repères
 
+- Numéro de version des fichiers : ?v=3
+- Journal v3 : 1 étape(s) notée(s), 21 min de travail pour 30 min de budget, 0 min d’attente de l’utilisateur.
+- Audit standard : étapes lourdes sur /.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
+- Ouverture / (1366×768) : 2653 ms depuis le premier octet
+- Ouverture / (390×844) : 2688 ms depuis le premier octet
+- film de l'ouverture / 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
+- Bords de l’écran : 128 images d’intro, 3 de voile et 49 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
 - Tient dans l'écran / : aucune section épinglée ou plein écran.
-- Tient dans l'écran /carte-cadeau : aucune section épinglée ou plein écran.
-- Tient dans l'écran /contact : aucune section épinglée ou plein écran.
-- Tient dans l'écran /hebergements : aucune section épinglée ou plein écran.
-- Tient dans l'écran /le-chateau : aucune section épinglée ou plein écran.
-- Tient dans l'écran /mariages-reception : aucune section épinglée ou plein écran.
+- Fluidité / 1366×768 (molette) : 1 % d'images lentes sur 474, tâche la plus longue 92 ms
+- Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1429, tâche la plus longue 0 ms
+- mouvement / 1366×768 : 9 section(s) sur 9 bougent au défilement
+- mouvement / 390×844 : 9 section(s) sur 9 bougent au défilement
+- Vitesse / : 0.53 s de calcul au chargement (téléphone ralenti).
 
 ## Fichiers
 

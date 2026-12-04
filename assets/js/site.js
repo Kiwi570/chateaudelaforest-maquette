@@ -1,6 +1,6 @@
 /* Château de Laforest : effets propres au client. Chaque effet porte data-effet="nom-du-plan".
    Le socle gère l'ouverture, le voile, l'en-tête, le menu, les mesures et la bibliothèque d'effets. */
-import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=2';
+import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -22,44 +22,68 @@ function pierresDuFort() {
   const tout = JSON.parse(tas.dataset.positions);
   const etroit = window.matchMedia('(max-width: 760px)').matches;
   const P = etroit ? tout.etroit : tout;
-  if (etroit) $('.pierres-dessin', sec).setAttribute('viewBox', '370 60 470 640');
+  const svg = $('.pierres-dessin', sec);
+  if (etroit) svg.setAttribute('viewBox', '370 40 460 660');
+  const J = 3;
   const pierres = $$('.pierre', tas);
-  pierres.forEach((r, i) => { r._i = i; r.removeAttribute('transform'); gsap.set(r, { x: P.fort[i].x, y: P.fort[i].y, rotation: 0, transformOrigin: '50% 50%' }); });
-  gsap.set(sec, { '--toits': 0, '--lumiere': 0, '--drapeau': 0, '--eau': 0 });
-  const douve = $('.pierres-douve', sec);
-  gsap.set(douve, { strokeDashoffset: 1 });
+  pierres.forEach((r, i) => { r._i = i; r.removeAttribute('transform'); r.setAttribute('width', P.fort[i].w - J); gsap.set(r, { x: P.fort[i].x, y: P.fort[i].y, rotation: 0, transformOrigin: '50% 50%' }); });
+  gsap.set(sec, { '--toits': 0, '--lumiere': 0, '--drapeau': 0, '--eau': 0, '--fort': 1, '--portes': 0 });
+  const douves = $$('.pierres-douve', sec);
+  gsap.set(douves, { strokeDashoffset: 1 });
   const poussiere = $$('.pierres-poussiere circle', sec);
   gsap.set(poussiere, { transformOrigin: '50% 50%' });
   const chute = [...pierres].sort((a, b) => P.fort[a._i].y - P.fort[b._i].y);
   const montee = [...pierres].sort((a, b) => P.tours[b._i].y - P.tours[a._i].y || P.tours[a._i].x - P.tours[b._i].x);
+  const R = (el) => P.ruines[el._i], T = (el) => P.tours[el._i];
 
   const tl = gsap.timeline({ defaults: { ease: 'none' } });
-  tl.to(sec, { '--drapeau': 1, duration: 0.05 }, 0.15)
-    .to(sec, { '--drapeau': 0, duration: 0.03 }, 0.43)
-    .to(chute, { x: (i, el) => P.ruines[el._i].x, y: (i, el) => P.ruines[el._i].y, rotation: (i, el) => P.ruines[el._i].r, duration: 0.05, ease: 'power2.in', stagger: { amount: 0.08 } }, 0.44)
-    .fromTo(poussiere, { scale: 0.3, opacity: 0 }, { scale: 1.3, opacity: 0.6, duration: 0.035, stagger: 0.003, ease: 'power2.out' }, 0.47)
-    .to(poussiere, { scale: 1.9, opacity: 0, duration: 0.06, stagger: 0.003, ease: 'power1.in' }, 0.52)
-    .to(montee, { x: (i, el) => P.tours[el._i].x, y: (i, el) => P.tours[el._i].y, rotation: 0, duration: 0.05, ease: 'power3.out', stagger: { amount: 0.12 } }, 0.6)
-    .to(douve, { strokeDashoffset: 0, duration: 0.08 }, 0.72)
-    .to(sec, { '--eau': 1, duration: 0.06 }, 0.74)
+  tl.to(sec, { '--drapeau': 1, duration: 0.05, ease: 'back.out(2)' }, 0.15)
+    .to(sec, { '--fort': 0, '--drapeau': 0, duration: 0.03 }, 0.42)
+    /* La chute : en arc, rebond à l'atterrissage, en commençant par le haut. */
+    .to(chute, { x: (i, el) => R(el).x, rotation: (i, el) => R(el).r, attr: { width: (i, el) => R(el).w }, duration: 0.07, ease: 'power1.out', stagger: { amount: 0.08 } }, 0.44)
+    .to(chute, { y: (i, el) => R(el).y, duration: 0.07, ease: 'bounce.out', stagger: { amount: 0.08 } }, 0.44)
+    .fromTo(poussiere, { scale: 0.3, opacity: 0 }, { scale: 1.3, opacity: 0.6, duration: 0.035, stagger: 0.003, ease: 'power2.out' }, 0.48)
+    .to(poussiere, { scale: 1.9, opacity: 0, duration: 0.06, stagger: 0.003, ease: 'power1.in' }, 0.53)
+    /* La montée : chaque pierre vole jusqu'à sa place, avec un léger dépassement. */
+    .to(montee, { x: (i, el) => T(el).x, attr: { width: (i, el) => T(el).w - J }, rotation: 0, duration: 0.06, ease: 'power2.inOut', stagger: { amount: 0.13 } }, 0.6)
+    .to(montee, { y: (i, el) => T(el).y, duration: 0.06, ease: 'back.out(1.6)', stagger: { amount: 0.13 } }, 0.6)
+    .to(douves, { strokeDashoffset: 0, duration: 0.08 }, 0.72)
+    .to(sec, { '--eau': 1, duration: 0.06 }, 0.72)
     .to(sec, { '--toits': 1, duration: 0.05, ease: 'back.out(1.6)' }, 0.81)
-    .to(sec, { '--lumiere': 1, duration: 0.04 }, 0.88)
+    .to(sec, { '--portes': 1, duration: 0.03 }, 0.84)
+    .to(sec, { '--lumiere': 1, duration: 0.05 }, 0.87)
     .to({}, { duration: 0.08 }, 0.92);
 
-  const seuils = [0, 0.14, 0.28, 0.42, 0.58, 0.8];
+  /* Le temps qui passe : la lune traverse le ciel, les collines et les cèdres glissent légèrement (profondeur). */
+  const lune = $('.pierres-lune-g', sec);
+  const loin = $('.pierres-colline--loin', sec), pres = $('.pierres-colline--pres', sec), cedres = $$('.pierres-cedres', sec);
+  const [lx0, lx1, ly] = etroit ? [780, 400, 150] : [960, 290, 230];
+  const decor = (p) => {
+    lune.setAttribute('transform', `translate(${lx0 + (lx1 - lx0) * p} ${ly - Math.sin(Math.PI * p) * 80 - p * 40})`);
+    loin.setAttribute('transform', `translate(${(p - 0.5) * -24} 0)`);
+    pres.setAttribute('transform', `translate(${(p - 0.5) * -52} 0)`);
+    cedres.forEach((g) => g.setAttribute('transform', `translate(${(p - 0.5) * -80} 0)`));
+  };
+
+  const seuils = [0, 0.14, 0.28, 0.42, 0.58, 0.8, 1];
   const etapes = $$('.pierres-etape', sec), rails = $$('[data-rail]', sec);
   let courante = -1;
   const poser = (p) => {
-    let n = 0; seuils.forEach((s, i) => { if (p >= s) n = i; });
+    let n = 0; for (let i = 0; i < 6; i++) if (p >= seuils[i]) n = i;
+    rails.forEach((r, i) => r.style.setProperty('--rempli', String(Math.max(0, Math.min(1, (p - seuils[i]) / (seuils[i + 1] - seuils[i]))))));
+    decor(p);
     if (n === courante) return;
     courante = n;
     etapes.forEach((e, i) => e.classList.toggle('actif', i === n));
-    rails.forEach((r, i) => r.classList.toggle('fait', i <= n));
   };
-  /* Le ciel : les étoiles scintillent tant que la scène est à l'écran. */
-  const etoiles = $$('.pierres-ciel circle:not(.pierres-lune)', sec);
-  boucle($('.pierres-ciel', sec), (dt, t) => etoiles.forEach((e, i) => { e.style.opacity = String(0.35 + 0.35 * Math.sin(t * (0.8 + (i % 4) * 0.3) + i)); }));
-  ST.create({ trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 0.6, animation: tl, onUpdate: (s) => poser(s.progress), onRefresh: (s) => poser(s.progress) });
+  /* Les étoiles scintillent ; la brume du sol et le reflet de l'eau dérivent. */
+  const etoiles = $$('.pierres-ciel circle', sec), brume = $('.pierres-brume', sec), reflets = $$('.pierres-reflet', sec);
+  boucle($('.pierres-ciel', sec), (dt, t) => {
+    etoiles.forEach((e, i) => { e.style.opacity = String(0.3 + 0.4 * (0.5 + 0.5 * Math.sin(t * (0.7 + (i % 5) * 0.25) + i))); });
+    brume.setAttribute('transform', `translate(${Math.sin(t * 0.12) * 60} 0)`);
+    reflets.forEach((r) => r.setAttribute('transform', `translate(${Math.sin(t * 0.6) * 40} 0)`));
+  });
+  ST.create({ trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 1, animation: tl, onUpdate: (s) => poser(s.progress), onRefresh: (s) => poser(s.progress) });
   poser(0);
 }
 
@@ -232,7 +256,7 @@ async function carteCadeau() {
   if (sc && gsap && ST) gsap.fromTo(sc, { '--flotte': 24 }, { '--flotte': -24, ease: 'none', scrollTrigger: { trigger: root, start: 'top top', end: 'bottom top', scrub: 0.6 } });
   const fil = $('.etapes-cadeau');
   if (fil && gsap && ST) gsap.fromTo(fil, { '--fil-etapes': 0 }, { '--fil-etapes': 1, ease: 'none', scrollTrigger: { trigger: fil, start: 'top 80%', end: 'bottom 60%', scrub: 0.6 } });
-  try { const m = await import('./modules/carte-cadeau.js?v=2'); await m.init(root, { min: 175, max: 300 }); } catch (e) { console.error('[carte cadeau]', e); }
+  try { const m = await import('./modules/carte-cadeau.js?v=3'); await m.init(root, { min: 175, max: 300 }); } catch (e) { console.error('[carte cadeau]', e); }
 }
 
 /* ---------- Contact : la demande en trois étapes ---------- */
@@ -263,8 +287,33 @@ function demande() {
   montrer(0);
 }
 
+/* Arrivée sur une ancre (/le-chateau#histoire) : pendant ses mesures, ScrollTrigger remonte la page en haut puis
+   la remet où elle était ; si une mesure commence avant le saut du navigateur vers l'ancre, la page reste en haut.
+   Après chaque mesure, tant que le visiteur n'a pas bougé, on revise l'ancre. Pas au retour arrière (position rendue). */
+function garderAncre() {
+  if (!ST || !location.hash) return;
+  const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  if (nav && nav.type === 'back_forward') return;
+  let cible = null;
+  try { cible = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch {}
+  if (!cible) return;
+  let bouge = false;
+  const stop = () => { bouge = true; };
+  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach((t) => addEventListener(t, stop, { once: true, passive: true }));
+  const viser = () => {
+    if (bouge) return;
+    /* Même règle que le socle : sous l'en-tête, ou tout en haut pour une scène qui cache l'en-tête. */
+    const marge = cible.closest('[data-entete-cache], [data-fx="plein-ecran"]') ? 0 : parseFloat(getComputedStyle(cible).scrollMarginTop) || 0;
+    const top = cible.getBoundingClientRect().top;
+    if (Math.abs(top - marge) > 60) window.scrollTo({ top: window.scrollY + top - marge, behavior: 'instant' });
+  };
+  ST.addEventListener('refresh', viser);
+  setTimeout(() => ST.removeEventListener('refresh', viser), 5000);
+}
+
 demarrer({
   preparer() {
+    garderAncre();
     chateau();
     mariages();
     hebergements();

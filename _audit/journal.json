@@ -173,6 +173,48 @@
       },
       "effetsRetires": [],
       "notes": "Demande de l'utilisateur : audit complet de l'expérience et ajustements pour une version optimale."
+    },
+    {
+      "version": 3,
+      "skill": "v11.2.2",
+      "perimetre": [
+        "accueil"
+      ],
+      "etapes": [
+        {
+          "etape": "refonte de la scène du moment (demande de l'utilisateur)",
+          "budget": 30,
+          "debut": "2026-12-04T13:44:00+01:00",
+          "fin": "2026-12-04T14:30:00+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 1,
+      "modules": [
+        "carte-cadeau-qui-se-compose"
+      ],
+      "moment": {
+        "famille": "recomposition (transformation)",
+        "phrase": "Le visiteur fait défiler et les pierres de l'ancien château-fort se détachent au rythme de cinq dates (Xe siècle, 1325, 1498, 1700, la place forte détruite) pour bâtir deux tours et leur douve. Il comprend dix siècles du domaine en un geste. Il peut ensuite réserver une nuit dans une tour (dès 175 €) ou demander une date.",
+        "forme": "scène épinglée",
+        "minutes": 21
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "standard sur l'accueil, rapide sur tout le site",
+        "echecsPremierPassage": 1,
+        "passes": 5,
+        "minutesDePasses": 25,
+        "relances": 1,
+        "corrections": [
+          "lien profond /le-chateau#histoire : une mesure de ScrollTrigger commencée avant le saut du navigateur laissait parfois la page en haut ; garde dans site.js qui revise l'ancre après chaque mesure",
+          "scène du moment sur téléphone : dessin ajusté à la hauteur disponible et place réservée à la barre du bas",
+          "données structurées : valeurs d'exemple du socle remplacées",
+          "mention du formulaire de contact sans « à compléter »"
+        ]
+      },
+      "effetsRetires": [],
+      "notes": "Scène refaite : appareillage en quinconce, fort crénelé (porte, meurtrières, donjon), tours à toits de tuiles et fenêtres à halo, ciel en dégradé, lune qui traverse, collines et cèdres en plans, brume et reflets ; chute avec rebond, montée avec dépassement, dates révélées par masque, rail qui se remplit."
     }
   ]
 }
