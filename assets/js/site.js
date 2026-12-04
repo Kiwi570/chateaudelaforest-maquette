@@ -1,6 +1,6 @@
 /* Château de Laforest : effets propres au client. Chaque effet porte data-effet="nom-du-plan".
    Le socle gère l'ouverture, le voile, l'en-tête, le menu, les mesures et la bibliothèque d'effets. */
-import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=3';
+import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=4';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -100,8 +100,7 @@ function brume() {
 
 /* ---------- Les deux portes qui s'ouvrent ---------- */
 function portes() {
-  const s = $('.portes');
-  aLEntree(s, () => s.classList.add('ouvertes'), 'top 96%');
+  $$('.porte').forEach((p) => aLEntree(p, () => p.classList.add('ouverte'), 'top 78%'));
 }
 
 /* ---------- Le panier qui descend au pied de la tour ---------- */
@@ -256,7 +255,7 @@ async function carteCadeau() {
   if (sc && gsap && ST) gsap.fromTo(sc, { '--flotte': 24 }, { '--flotte': -24, ease: 'none', scrollTrigger: { trigger: root, start: 'top top', end: 'bottom top', scrub: 0.6 } });
   const fil = $('.etapes-cadeau');
   if (fil && gsap && ST) gsap.fromTo(fil, { '--fil-etapes': 0 }, { '--fil-etapes': 1, ease: 'none', scrollTrigger: { trigger: fil, start: 'top 80%', end: 'bottom 60%', scrub: 0.6 } });
-  try { const m = await import('./modules/carte-cadeau.js?v=3'); await m.init(root, { min: 175, max: 300 }); } catch (e) { console.error('[carte cadeau]', e); }
+  try { const m = await import('./modules/carte-cadeau.js?v=4'); await m.init(root, { min: 175, max: 300 }); } catch (e) { console.error('[carte cadeau]', e); }
 }
 
 /* ---------- Contact : la demande en trois étapes ---------- */

@@ -215,6 +215,45 @@
       },
       "effetsRetires": [],
       "notes": "Scène refaite : appareillage en quinconce, fort crénelé (porte, meurtrières, donjon), tours à toits de tuiles et fenêtres à halo, ciel en dégradé, lune qui traverse, collines et cèdres en plans, brume et reflets ; chute avec rebond, montée avec dépassement, dates révélées par masque, rail qui se remplit."
+    },
+    {
+      "version": 4,
+      "skill": "v11.2.2",
+      "perimetre": [
+        "accueil"
+      ],
+      "etapes": [
+        {
+          "etape": "section des deux portes recomposée (demande de l'utilisateur : pas d'harmonie entre l'ouverture et la section suivante, des images partout)",
+          "budget": 20,
+          "debut": "2026-12-04T14:55:00+01:00",
+          "fin": "2026-12-04T15:10:00+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 1,
+      "modules": [
+        "carte-cadeau-qui-se-compose"
+      ],
+      "moment": {
+        "famille": "recomposition (transformation)",
+        "phrase": "Le visiteur fait défiler et les pierres de l'ancien château-fort se détachent au rythme de cinq dates (Xe siècle, 1325, 1498, 1700, la place forte détruite) pour bâtir deux tours et leur douve. Il comprend dix siècles du domaine en un geste. Il peut ensuite réserver une nuit dans une tour (dès 175 €) ou demander une date.",
+        "forme": "scène épinglée",
+        "minutes": 21
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "standard sur l'accueil",
+        "echecsPremierPassage": 1,
+        "passes": 2,
+        "minutesDePasses": 10,
+        "relances": 1,
+        "corrections": [
+          "surtitre des portes : or trop clair sur fond pierre (2,9:1), passé à #735E2E (4,9:1)"
+        ]
+      },
+      "effetsRetires": [],
+      "notes": "Deux photos plein cadre collées sous la photo d'ouverture : trois images bord à bord, sans respiration. Remplacées par deux arcs de porte posés sur le fond pierre (battants vert cèdre à anneaux dorés qui pivotent en 3D), titre à gauche qui reste en place, seconde porte décalée vers le bas, textes sous les arcs."
     }
   ]
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="3">
+<html lang="fr" data-v="4">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=3">
-<link rel="stylesheet" href="/assets/css/site.css?v=3">
-<link rel="modulepreload" href="/assets/js/site.js?v=3">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
+<link rel="stylesheet" href="/assets/css/socle.css?v=4">
+<link rel="stylesheet" href="/assets/css/site.css?v=4">
+<link rel="modulepreload" href="/assets/js/site.js?v=4">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=4">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=3"></script>
+<script type="module" src="/assets/js/site.js?v=4"></script>
 <meta name="theme-color" content="#E9E4DA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -123,32 +123,42 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="ouverture-info" data-info-cle data-anime="gsap">Réceptions jusqu&#39;à 150 invités · Nuit en tour dès 175 €</p>
   </div>
 </section>
-<section class="portes" id="portes" aria-label="Recevoir ou dormir">
-  <article class="porte porte--recevoir">
-    <figure class="media porte-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:45% 48%">
+<section class="portes" id="portes" aria-labelledby="portes-titre">
+  <div class="conteneur portes-grille">
+    <header class="portes-tete" data-anime>
+      <p class="portes-sur">Un domaine de 40 hectares</p>
+      <h2 id="portes-titre">Deux portes pour entrer au château</h2>
+    </header>
+    <article class="porte porte--recevoir">
+      <div class="porte-cadre">
+        <figure class="media porte-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:45% 48%">
   <picture>
-    <img src="/assets/images/sous-charpente-960.webp" srcset="/assets/images/sous-charpente-640.webp 640w, /assets/images/sous-charpente-960.webp 960w" sizes="(max-width: 760px) 100vw, 50vw" alt="Tables rondes dressées pour un mariage sous la charpente et les murs de pierre" width="960" height="1440" loading="lazy" decoding="async">
+    <img src="/assets/images/sous-charpente-960.webp" srcset="/assets/images/sous-charpente-640.webp 640w, /assets/images/sous-charpente-960.webp 960w" sizes="(max-width: 760px) 92vw, 34vw" alt="Tables rondes dressées pour un mariage sous la charpente et les murs de pierre" width="960" height="1440" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <div class="battants" aria-hidden="true"><span data-effet="portes-qui-s-ouvrent"></span><span></span></div>
-    <div class="porte-carte">
-      <h2>Recevoir</h2>
-      <ul><li>Jusqu&#39;à 150 invités, de mi-avril à fin octobre</li><li>Cuvage voûté, grande entrée de 12 m sous charpente</li><li>Un parc clos de murs, sous les cèdres</li></ul>
-      <a href="/mariages-reception" class="lien-fleche" data-libelle="Mariages et réception">Mariages et réception</a>
-    </div>
-  </article><article class="porte porte--dormir">
-    <figure class="media porte-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:38% 50%">
+        <div class="battants" aria-hidden="true"><span data-effet="portes-qui-s-ouvrent"></span><span></span></div>
+      </div>
+      <div class="porte-texte" data-anime>
+        <h3>Recevoir</h3>
+        <ul><li>Jusqu&#39;à 150 invités, de mi-avril à fin octobre</li><li>Cuvage voûté, grande entrée de 12 m sous charpente</li><li>Un parc clos de murs, sous les cèdres</li></ul>
+        <a href="/mariages-reception" class="lien-fleche" data-libelle="Mariages et réception">Mariages et réception</a>
+      </div>
+    </article><article class="porte porte--dormir">
+      <div class="porte-cadre">
+        <figure class="media porte-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:38% 56%">
   <picture>
-    <img src="/assets/images/jacuzzi-terrasse-1280.webp" srcset="/assets/images/jacuzzi-terrasse-640.webp 640w, /assets/images/jacuzzi-terrasse-1280.webp 1280w, /assets/images/jacuzzi-terrasse-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 50vw" alt="Le jacuzzi privatif sur la terrasse dallée, au pied d&#39;une tour en pierre" width="1280" height="853" loading="lazy" decoding="async">
+    <img src="/assets/images/jacuzzi-terrasse-1280.webp" srcset="/assets/images/jacuzzi-terrasse-640.webp 640w, /assets/images/jacuzzi-terrasse-1280.webp 1280w, /assets/images/jacuzzi-terrasse-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 34vw" alt="Le jacuzzi privatif sur la terrasse dallée, au pied d&#39;une tour en pierre" width="1280" height="853" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <div class="battants" aria-hidden="true"><span></span><span></span></div>
-    <div class="porte-carte">
-      <h2>Dormir</h2>
-      <ul><li>Deux tours avec jacuzzi privatif, jour et nuit</li><li>Trois maisons, de 2 à 15 personnes</li><li>Dès 79 € la nuit, ouvert toute l&#39;année</li></ul>
-      <a href="/hebergements" class="lien-fleche" data-libelle="Hébergements">Les hébergements</a>
-    </div>
-  </article>
+        <div class="battants" aria-hidden="true"><span></span><span></span></div>
+      </div>
+      <div class="porte-texte" data-anime>
+        <h3>Dormir</h3>
+        <ul><li>Deux tours avec jacuzzi privatif, jour et nuit</li><li>Trois maisons, de 2 à 15 personnes</li><li>Dès 79 € la nuit, ouvert toute l&#39;année</li></ul>
+        <a href="/hebergements" class="lien-fleche" data-libelle="Hébergements">Les hébergements</a>
+      </div>
+    </article>
+  </div>
 </section>
 <section class="pierres" id="histoire" data-moment data-scene data-entete-cache aria-labelledby="pierres-titre">
   <div class="pierres-cadre" data-collant>

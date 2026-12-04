@@ -1,5 +1,14 @@
 # Journal des versions · Château de Laforest
 
+## v4 · 4 décembre 2026
+
+L'enchaînement entre l'ouverture et la section suivante, recomposé.
+
+- **Les deux portes** : au lieu de deux photos plein cadre collées sous la photo d'ouverture, deux arcs de porte posés sur le fond pierre, comme la porte du fort. Fermés, ce sont deux portes vert cèdre à anneaux dorés qui pivotent quand on arrive devant et découvrent la salle sous charpente et la terrasse au jacuzzi.
+- **La composition** : un titre « Deux portes pour entrer au château » à gauche, qui reste en place pendant qu'on lit ; la seconde porte décalée vers le bas ; « Recevoir » et « Dormir » avec leurs détails sous chaque arc, plus posés sur la photo.
+- **Téléphone et tablette** : le titre au-dessus, puis les portes l'une sous l'autre (téléphone) ou côte à côte (tablette).
+- Numéro de version des fichiers passé à 4.
+
 ## v3 · 4 décembre 2026
 
 Le moment de l'accueil « Les pierres demeurent », redessiné et rendu plus fluide.

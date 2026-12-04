@@ -88,16 +88,24 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="portes" id="portes" aria-label="${c.s('accueil.portes.titre')}">
-  ${['recevoir', 'dormir'].map((k, i) => html`<article class="porte porte--${k}">
-    ${c.media({ nom: k === 'recevoir' ? 'sous-charpente' : 'jacuzzi-terrasse', alt: c.s(`accueil.portes.${k}.alt`), cadrage: k === 'recevoir' ? '45% 48%' : '38% 50%', classe: 'porte-photo', sizes: '(max-width: 760px) 100vw, 50vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-    <div class="battants" aria-hidden="true"><span${i === 0 ? brut(' data-effet="portes-qui-s-ouvrent"') : ''}></span><span></span></div>
-    <div class="porte-carte">
-      <h2>${c.t(`accueil.portes.${k}.titre`)}</h2>
-      <ul>${[1, 2, 3].map((n) => html`<li>${c.t(`accueil.portes.${k}.f${n}`)}</li>`)}</ul>
-      ${c.lien(k === 'recevoir' ? 'mariages-reception' : 'hebergements', { classe: 'lien-fleche', texte: c.t(`accueil.portes.${k}.lien`) })}
-    </div>
-  </article>`)}
+<section class="portes" id="portes" aria-labelledby="portes-titre">
+  <div class="conteneur portes-grille">
+    <header class="portes-tete" data-anime>
+      <p class="portes-sur">${c.t('accueil.portes.sur')}</p>
+      <h2 id="portes-titre">${c.t('accueil.portes.tete')}</h2>
+    </header>
+    ${['recevoir', 'dormir'].map((k, i) => html`<article class="porte porte--${k}">
+      <div class="porte-cadre">
+        ${c.media({ nom: k === 'recevoir' ? 'sous-charpente' : 'jacuzzi-terrasse', alt: c.s(`accueil.portes.${k}.alt`), cadrage: k === 'recevoir' ? '45% 48%' : '38% 56%', classe: 'porte-photo', sizes: '(max-width: 760px) 92vw, 34vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+        <div class="battants" aria-hidden="true"><span${i === 0 ? brut(' data-effet="portes-qui-s-ouvrent"') : ''}></span><span></span></div>
+      </div>
+      <div class="porte-texte" data-anime>
+        <h3>${c.t(`accueil.portes.${k}.titre`)}</h3>
+        <ul>${[1, 2, 3].map((n) => html`<li>${c.t(`accueil.portes.${k}.f${n}`)}</li>`)}</ul>
+        ${c.lien(k === 'recevoir' ? 'mariages-reception' : 'hebergements', { classe: 'lien-fleche', texte: c.t(`accueil.portes.${k}.lien`) })}
+      </div>
+    </article>`)}
+  </div>
 </section>
 
 <section class="pierres" id="histoire" data-moment data-scene data-entete-cache aria-labelledby="pierres-titre">

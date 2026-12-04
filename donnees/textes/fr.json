@@ -83,6 +83,8 @@
     },
     "portes": {
       "titre": "Recevoir ou dormir",
+    "sur": "Un domaine de 40 hectares",
+    "tete": "Deux portes pour entrer au château",
       "recevoir": {
         "titre": "Recevoir",
         "f1": "Jusqu'à 150 invités, de mi-avril à fin octobre",

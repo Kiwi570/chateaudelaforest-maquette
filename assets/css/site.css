@@ -80,21 +80,47 @@ html.js[data-arrivee="voile"]:not(.secours) :is(.ouverture-titre .ot-ligne, .ouv
 @media (max-height: 500px) { .ouverture-titre { font-size: clamp(2.2rem, 11vh, 3.4rem); } .ouverture-blason { display: none; } .ouverture-info { margin-top: 8px; padding: 4px 10px; } }
 
 /* 2. Deux portes. */
-.portes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: min(92svh, 900px); background: var(--cedre); }
-.porte { position: relative; overflow: hidden; display: flex; align-items: flex-end; padding: clamp(16px, 3vw, 40px); isolation: isolate; min-height: 560px; }
-.porte-photo { position: absolute; inset: 0; z-index: -2; border-radius: 0; }
-.battants { position: absolute; inset: 0; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; pointer-events: none; }
-.battants span { background: var(--cedre); transform-origin: 0 50%; transition: transform 1.3s cubic-bezier(.77, 0, .18, 1); }
-.battants span + span { transform-origin: 100% 50%; border-left: 1px solid #33453A; }
-.porte--dormir .battants span { transition-delay: .18s; }
-.portes.ouvertes .battants span { transform: scaleX(0); }
+/* Les deux portes : deux arcs de pierre posés sur le fond clair, comme la porte du fort ; les battants s'ouvrent
+   quand on arrive devant. Le titre à gauche, la seconde porte décalée vers le bas : un rythme de page, pas un mur d'images. */
+.portes { background: var(--pierre); color: var(--encre); padding: clamp(64px, 11vh, 150px) 0 clamp(72px, 12vh, 160px); }
+.portes-grille { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4.5vw, 84px); align-items: start; }
+.portes-tete { position: sticky; top: calc(var(--entete-h, 72px) + 28px); padding-top: clamp(0px, 4vh, 40px); }
+.portes-sur { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; color: #735E2E; font-size: .82rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.portes-sur::before { content: ''; width: 34px; height: 1.5px; background: currentColor; }
+.portes-tete h2 { margin: 0; font-size: clamp(2rem, 1.1rem + 2.3vw, 3.6rem); line-height: 1.04; text-wrap: balance; }
+.porte { display: grid; gap: clamp(20px, 3vh, 30px); justify-items: start; }
+.porte--dormir { margin-top: clamp(48px, 14vh, 170px); }
+.porte-cadre { position: relative; width: min(100%, calc(66svh * .8)); aspect-ratio: 4 / 5; border-radius: 999px 999px 6px 6px; overflow: hidden; isolation: isolate;
+  outline: 1px solid color-mix(in srgb, var(--or) 70%, transparent); outline-offset: 9px; box-shadow: 0 30px 60px -34px rgba(27, 26, 23, .55); }
+.porte-photo { position: absolute; inset: 0; z-index: -1; border-radius: 0; }
+.battants { position: absolute; inset: 0; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; pointer-events: none; perspective: 1400px; }
+.battants span { position: relative; transform-origin: 0 50%; backface-visibility: hidden;
+  background: linear-gradient(90deg, rgba(0, 0, 0, .18), rgba(0, 0, 0, 0) 30%), repeating-linear-gradient(90deg, #24342B 0 34px, #1B271F 34px 35.5px), #22312A;
+  transition: transform 1.5s cubic-bezier(.65, 0, .2, 1), opacity .5s 1s; }
+.battants span + span { transform-origin: 100% 50%; box-shadow: inset 1px 0 0 #3A4B40; background: linear-gradient(270deg, rgba(0, 0, 0, .18), rgba(0, 0, 0, 0) 30%), repeating-linear-gradient(90deg, #24342B 0 34px, #1B271F 34px 35.5px), #22312A; }
+.battants span::after { content: ''; position: absolute; top: 56%; right: 12px; width: 13px; height: 13px; border: 2px solid var(--or-clair); border-radius: 50%; }
+.battants span + span::after { right: auto; left: 12px; }
+.porte--dormir .battants span { transition-delay: .15s, 1.15s; }
+.porte.ouverte .battants span { transform: rotateY(-104deg); opacity: 0; }
+.porte.ouverte .battants span + span { transform: rotateY(104deg); }
 html:not(.js) .battants, html.secours .battants, html[data-arrivee="retour"] .battants { display: none; }
-.porte-carte { position: relative; z-index: 2; width: min(100%, 430px); padding: clamp(18px, 2.4vw, 30px); background: var(--cedre); color: var(--pierre); border-radius: var(--rayon); }
-.porte-carte h2 { font-size: clamp(2rem, 1.4rem + 2vw, 3.2rem); margin-bottom: .3em; }
-.porte-carte ul { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
-.porte-carte li { padding-left: 1.2em; position: relative; }
-.porte-carte li::before { content: ''; position: absolute; left: 0; top: .6em; width: .5em; height: .5em; background: var(--or-clair); transform: rotate(45deg); }
-@media (max-width: 760px) { .portes { grid-template-columns: minmax(0, 1fr); } .porte { min-height: 78svh; } }
+.porte-texte { width: min(100%, 420px); }
+.porte-texte h3 { margin: 0 0 .35em; font-family: var(--police-titres); font-size: clamp(2rem, 1.5rem + 1.4vw, 2.9rem); line-height: 1; }
+.porte-texte ul { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 7px; color: var(--texte-doux); }
+.porte-texte li { padding-left: 1.3em; position: relative; }
+.porte-texte li::before { content: ''; position: absolute; left: 0; top: .6em; width: .45em; height: .45em; background: var(--or); transform: rotate(45deg); }
+@media (max-width: 1099px) {
+  .portes-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .portes-tete { grid-column: 1 / -1; position: static; padding-top: 0; max-width: 30em; }
+  .porte--dormir { margin-top: clamp(40px, 9vh, 96px); }
+}
+@media (max-width: 600px) {
+  .portes-grille { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .porte--dormir { margin-top: 0; }
+  .porte-cadre { width: min(100%, calc(64svh * .8)); justify-self: center; }
+  .porte { justify-items: stretch; }
+  .porte-cadre { margin-inline: auto; }
+}
 
 /* 3. LE MOMENT : les pierres du fort (scène collante). */
 .pierres { --fond: var(--cedre); --texte: var(--pierre); background: #1A2520; color: var(--pierre); position: relative; }
