@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mariages et réceptions près de Lyon · Château de Laforest</title>
+<meta name="description" content="Jusqu&#39;à 150 invités de mi-avril à fin octobre, 75 l&#39;hiver : cuvage voûté, grande entrée de 12 m, pressoir, parc clos sous les cèdres.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://chateaudelaforest-maquette.vercel.app/mariages-reception">
+<style>:root{--fond:#E9E4DA;--texte:#1B1A17;--voile-fond:#1E2B24;--ouverture-fond:#1E2B24;--menu-fond:#1E2B24}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#E9E4DA">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Château de Laforest">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Mariages et réceptions près de Lyon · Château de Laforest">
+<meta property="og:description" content="Jusqu&#39;à 150 invités de mi-avril à fin octobre, 75 l&#39;hiver : cuvage voûté, grande entrée de 12 m, pressoir, parc clos sous les cèdres.">
+<meta property="og:url" content="https://chateaudelaforest-maquette.vercel.app/mariages-reception">
+<meta property="og:image" content="https://chateaudelaforest-maquette.vercel.app/assets/partage/mariages-reception-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L&#39;allée de la fontaine du château, un jour de mariage">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/blason.png" alt="" width="56" height="64"><span data-voile-libelle>Mariages et réception</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/blason.png" alt="" width="223" height="256" data-ouverture-objet>
+  <p class="ouverture-nom">Château de Laforest</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Beaujolais Vert · depuis le Xe siècle</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Château de Laforest" data-libelle="Accueil">
+      <img src="/assets/images/logo-entete.png" alt="" width="412" height="120">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/mariages-reception" data-libelle="Mariages et réception" aria-current="page">Mariages et réception</a></li><li><a href="/hebergements" data-libelle="Hébergements">Hébergements</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une date</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/le-chateau" class="menu-lien" data-libelle="Le château">Le château</a></li><li style="--i:2"><a href="/mariages-reception" class="menu-lien" data-libelle="Mariages et réception" aria-current="page">Mariages et réception</a></li><li style="--i:3"><a href="/hebergements" class="menu-lien" data-libelle="Hébergements">Hébergements</a></li><li style="--i:4"><a href="/carte-cadeau" class="menu-lien" data-libelle="Carte cadeau">Carte cadeau</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33678831988">Appeler 06 78 83 19 88</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="mariage-ouverture" id="debut">
+  <div class="mariage-ouverture-texte">
+    <h1 class="titre-page" data-arrivee-page>Mariages et réceptions près de Lyon</h1>
+    <p class="masque-ecran-bas" data-arrivee-page>Le Château de Laforest, niché dans un écrin de verdure : 40 hectares de prairies et de forêts aux arbres bicentenaires, pour un mariage, un anniversaire ou un événement d&#39;entreprise.</p>
+    <div class="actions" data-arrivee-page>
+      <a href="/contact?sujet=mariage#demande" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander une date</a>
+      <a href="/mariages-reception#espaces" class="lien-fleche" data-libelle="Mariages et réception">Voir les espaces</a>
+    </div>
+    <p class="info-pastille" data-info-cle data-arrivee-page>Jusqu&#39;à 150 invités de mi-avril à fin octobre</p>
+  </div>
+  <div class="mariage-ouverture-photo" data-effet="arche-qui-s-ouvre">
+    <figure class="media mo-photo" data-iris-centre style="--cadrage:53% 57%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/allee-fontaine-mobile-640.webp 640w, /assets/images/allee-fontaine-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
+    <img src="/assets/images/allee-fontaine-960.webp" srcset="/assets/images/allee-fontaine-640.webp 640w, /assets/images/allee-fontaine-960.webp 960w" sizes="(max-width: 760px) 100vw, 46vw" alt="L&#39;allée vers la fontaine et la vallée, buis taillés de part et d&#39;autre" width="960" height="1440" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="invites sombre" id="saisons">
+  <div class="conteneur invites-grille">
+    <div>
+      <h2 data-anime="lignes">Deux saisons, deux formats</h2>
+      <p data-anime>La capacité dépend de la saison : choisissez la vôtre, la salle se remplit.</p>
+      <div class="saisons-choix saisons-choix--ligne" role="group" aria-label="Choisir la saison" data-saisons-page>
+        <button type="button" aria-pressed="true" data-saison="haute">Mi-avril à fin octobre</button>
+        <button type="button" aria-pressed="false" data-saison="basse">Novembre à mi-avril</button>
+      </div>
+      <p class="saisons-chiffre" aria-live="polite"><span class="saisons-nombre" data-nombre>150</span> <span>invités au plus</span></p>
+      <ul class="liste-points" data-detail-haute><li>Tous les espaces intérieurs et extérieurs</li><li>L&#39;ancien cuvage accueille le vin d&#39;honneur s&#39;il pleut</li><li>La fontaine et le parc pour le vin d&#39;honneur, le brunch ou une cérémonie laïque</li></ul>
+      <ul class="liste-points" data-detail-basse hidden><li>L&#39;ancien cuvage et la grande entrée</li><li>L&#39;espace devant le bâtiment viticole</li><li>Les espaces extérieurs</li></ul>
+    </div>
+    <div class="salle" aria-hidden="true">
+      <div class="chaises" data-effet="invites-qui-prennent-place"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span><span style="--i:11"></span><span style="--i:12"></span><span style="--i:13"></span><span style="--i:14"></span><span style="--i:15"></span><span style="--i:16"></span><span style="--i:17"></span><span style="--i:18"></span><span style="--i:19"></span><span style="--i:20"></span><span style="--i:21"></span><span style="--i:22"></span><span style="--i:23"></span><span style="--i:24"></span><span style="--i:25"></span><span style="--i:26"></span><span style="--i:27"></span><span style="--i:28"></span><span style="--i:29"></span><span style="--i:30"></span><span style="--i:31"></span><span style="--i:32"></span><span style="--i:33"></span><span style="--i:34"></span><span style="--i:35"></span><span style="--i:36"></span><span style="--i:37"></span><span style="--i:38"></span><span style="--i:39"></span><span style="--i:40"></span><span style="--i:41"></span><span style="--i:42"></span><span style="--i:43"></span><span style="--i:44"></span><span style="--i:45"></span><span style="--i:46"></span><span style="--i:47"></span><span style="--i:48"></span><span style="--i:49"></span><span style="--i:50"></span><span style="--i:51"></span><span style="--i:52"></span><span style="--i:53"></span><span style="--i:54"></span><span style="--i:55"></span><span style="--i:56"></span><span style="--i:57"></span><span style="--i:58"></span><span style="--i:59"></span><span style="--i:60"></span><span style="--i:61"></span><span style="--i:62"></span><span style="--i:63"></span><span style="--i:64"></span><span style="--i:65"></span><span style="--i:66"></span><span style="--i:67"></span><span style="--i:68"></span><span style="--i:69"></span><span style="--i:70"></span><span style="--i:71"></span><span style="--i:72"></span><span style="--i:73"></span><span style="--i:74"></span><span style="--i:75"></span><span style="--i:76"></span><span style="--i:77"></span><span style="--i:78"></span><span style="--i:79"></span><span style="--i:80"></span><span style="--i:81"></span><span style="--i:82"></span><span style="--i:83"></span><span style="--i:84"></span><span style="--i:85"></span><span style="--i:86"></span><span style="--i:87"></span><span style="--i:88"></span><span style="--i:89"></span><span style="--i:90"></span><span style="--i:91"></span><span style="--i:92"></span><span style="--i:93"></span><span style="--i:94"></span><span style="--i:95"></span><span style="--i:96"></span><span style="--i:97"></span><span style="--i:98"></span><span style="--i:99"></span><span style="--i:100"></span><span style="--i:101"></span><span style="--i:102"></span><span style="--i:103"></span><span style="--i:104"></span><span style="--i:105"></span><span style="--i:106"></span><span style="--i:107"></span><span style="--i:108"></span><span style="--i:109"></span><span style="--i:110"></span><span style="--i:111"></span><span style="--i:112"></span><span style="--i:113"></span><span style="--i:114"></span><span style="--i:115"></span><span style="--i:116"></span><span style="--i:117"></span><span style="--i:118"></span><span style="--i:119"></span><span style="--i:120"></span><span style="--i:121"></span><span style="--i:122"></span><span style="--i:123"></span><span style="--i:124"></span><span style="--i:125"></span><span style="--i:126"></span><span style="--i:127"></span><span style="--i:128"></span><span style="--i:129"></span><span style="--i:130"></span><span style="--i:131"></span><span style="--i:132"></span><span style="--i:133"></span><span style="--i:134"></span><span style="--i:135"></span><span style="--i:136"></span><span style="--i:137"></span><span style="--i:138"></span><span style="--i:139"></span><span style="--i:140"></span><span style="--i:141"></span><span style="--i:142"></span><span style="--i:143"></span><span style="--i:144"></span><span style="--i:145"></span><span style="--i:146"></span><span style="--i:147"></span><span style="--i:148"></span><span style="--i:149"></span></div>
+      <p class="salle-legende">Un point par invité.</p>
+    </div>
+  </div>
+</section>
+<section class="espaces-page" id="espaces">
+  <div class="conteneur">
+    <h2 class="espaces-titre" data-anime="lignes">L&#39;ancien bâtiment viticole</h2>
+    <article class="espace-ligne">
+      <figure class="media espace-ligne-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:51% 40%">
+  <picture>
+    <img src="/assets/images/cuvage-1280.webp" srcset="/assets/images/cuvage-640.webp 640w, /assets/images/cuvage-1280.webp 1280w, /assets/images/cuvage-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="L&#39;ancien cuvage aux voûtes de pierre, éclairé pour une réception" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="espace-ligne-texte">
+        <p class="espace-numero" aria-hidden="true">I</p>
+        <h3 data-anime="lignes">L&#39;ancien cuvage</h3>
+        <p data-anime>Des murs voûtés en pierre et toute la hauteur sous voûte : le cadre du vin d&#39;honneur quand le temps se gâte, ou du dîner.</p>
+      </div>
+    </article><article class="espace-ligne espace-ligne--inverse">
+      <figure class="media espace-ligne-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:41% 50%">
+  <picture>
+    <img src="/assets/images/grande-entree-1280.webp" srcset="/assets/images/grande-entree-640.webp 640w, /assets/images/grande-entree-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 55vw" alt="La grande entrée, son escalier et sa mezzanine sous la charpente" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="espace-ligne-texte">
+        <p class="espace-numero" aria-hidden="true">II</p>
+        <h3 data-anime="lignes">La grande entrée</h3>
+        <p data-anime>Un escalier qui mêle l&#39;ancien et le moderne, une mezzanine, et 12 mètres de hauteur sous la charpente.</p>
+      </div>
+    </article><article class="espace-ligne">
+      <figure class="media espace-ligne-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:45% 48%">
+  <picture>
+    <img src="/assets/images/sous-charpente-960.webp" srcset="/assets/images/sous-charpente-640.webp 640w, /assets/images/sous-charpente-960.webp 960w" sizes="(max-width: 760px) 100vw, 55vw" alt="Tables rondes dressées pour un mariage sous la charpente et les murs de pierre" width="960" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="espace-ligne-texte">
+        <p class="espace-numero" aria-hidden="true">III</p>
+        <h3 data-anime="lignes">L&#39;ancien pressoir</h3>
+        <p data-anime>À l&#39;étage, une charpente imposante, des pierres apparentes et un ciel étoilé intérieur.</p>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="dehors" id="parc">
+  <figure class="media dehors-photo" data-fx="zoom" data-fx-force="12" style="--cadrage:50% 48%">
+  <picture>
+    <img src="/assets/images/arche-ceremonie-1280.webp" srcset="/assets/images/arche-ceremonie-640.webp 640w, /assets/images/arche-ceremonie-1280.webp 1280w, /assets/images/arche-ceremonie-1920.webp 1920w" sizes="100vw" alt="Arche de cérémonie laïque fleurie, voilage blanc, vue sur les bois" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur dehors-carte-zone">
+    <div class="dehors-carte">
+      <h2 data-anime="lignes">Dehors, sous les cèdres</h2>
+      <p data-anime>Le domaine s&#39;étend dans un parc clos de murs de plus d&#39;un hectare, avec vue sur la vallée.</p>
+      <ul class="liste-points" data-anime="cascade"><li>La fontaine, pour le vin d&#39;honneur, le brunch ou une cérémonie laïque</li><li>Les cèdres et les arbres bicentenaires pour l&#39;ombre de l&#39;été</li><li>Un grand parking sur place pour vos invités</li></ul>
+    </div>
+  </div>
+</section>
+<section class="prevu" id="prevu">
+  <div class="conteneur">
+    <div class="prevu-tete">
+      <h2 data-anime="lignes">Ce qui est prévu</h2>
+      <p data-anime>Pour que la journée se passe bien, du premier invité au dernier.</p>
+    </div>
+    <ul class="prevu-grille" data-anime="cascade">
+      <li class="prevu-carte" data-survol="incline" data-survol-force="4"><h3>Deux espaces enfants</h3><p>Pour que les plus jeunes aient leur coin à eux.</p></li><li class="prevu-carte" data-survol="incline" data-survol-force="4"><h3>Un espace make-up</h3><p>Deux postes éclairés comme dans un studio professionnel.</p></li><li class="prevu-carte" data-survol="incline" data-survol-force="4"><h3>Accessible à tous</h3><p>Le bâtiment de réception est entièrement accessible aux personnes à mobilité réduite.</p></li><li class="prevu-carte" data-survol="incline" data-survol-force="4"><h3>Des prestataires de confiance</h3><p>Une liste pour organiser le mariage de A à Z, remise à la réservation.</p></li><li class="prevu-carte" data-survol="incline" data-survol-force="4"><h3>Vos invités dorment sur place</h3><p>Cinq hébergements clés en main, pour une ou deux nuits.</p></li><li class="prevu-carte" data-survol="incline" data-survol-force="4"><h3>Pour les professionnels aussi</h3><p>Entreprises, collectivités, associations et agences : séminaires et événements.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="details sombre" id="details">
+  <div class="conteneur details-tete">
+    <h2 data-anime="lignes">Des jours de fête au château</h2>
+    <p data-anime>Quelques images de mariages célébrés au domaine. Photographies : Les Deux Grands.</p>
+  </div>
+  <div class="details-rangee" data-effet="rangee-des-details">
+    <figure class="media detail-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/bouquet-fenetre-640.webp" srcset="/assets/images/bouquet-fenetre-640.webp 640w" sizes="(max-width: 760px) 60vw, 24vw" alt="Bouquet blanc dans un vase, à contre-jour" width="640" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media detail-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/alliances-640.webp" srcset="/assets/images/alliances-640.webp 640w" sizes="(max-width: 760px) 60vw, 24vw" alt="Les alliances posées près d&#39;un vase de roses" width="640" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media detail-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/love-pierre-1280.webp" srcset="/assets/images/love-pierre-640.webp 640w, /assets/images/love-pierre-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 24vw" alt="Lettres LOVE posées dans une niche du mur de pierre" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media detail-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/robe-pierre-640.webp" srcset="/assets/images/robe-pierre-640.webp 640w" sizes="(max-width: 760px) 60vw, 24vw" alt="Une robe de mariée suspendue contre la pierre" width="640" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media detail-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/centre-de-table-1280.webp" srcset="/assets/images/centre-de-table-640.webp 640w, /assets/images/centre-de-table-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 24vw" alt="Centre de table fleuri et bougies sous la charpente" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media detail-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tour-jardin-640.webp" srcset="/assets/images/tour-jardin-640.webp 640w" sizes="(max-width: 760px) 60vw, 24vw" alt="Tour en pierre derrière la grille du jardin" width="640" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="fin-courte">
+  <div class="conteneur fin-courte-grille">
+    <p class="fin-courte-titre" data-anime="mots">Une date en tête ? De mi-avril à fin octobre, jusqu&#39;à 150 invités ; de novembre à mi-avril, jusqu&#39;à 75.</p>
+    <div class="actions" data-anime>
+      <a href="/contact?sujet=mariage#demande" class="bouton" data-libelle="Contact">Demander une date</a>
+      <a class="lien-fleche" href="tel:+33678831988">06 78 83 19 88</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied sombre" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-entete-clair.png" alt="Château de Laforest" width="412" height="120" loading="lazy">
+      <p>Château de Laforest, 69240 Thizy-les-Bourgs<br><a href="tel:+33678831988">06 78 83 19 88</a><br><a href="mailto:info@chateaudelaforest.com">info@chateaudelaforest.com</a></p>
+    </div>
+    <nav aria-label="Le domaine">
+      <p><strong>Le domaine</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/mariages-reception" data-libelle="Mariages et réception" aria-current="page">Mariages et réception</a></li><li><a href="/hebergements" data-libelle="Hébergements">Hébergements</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Nous trouver</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/chateaudelaforest" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://linktr.ee/chateaudelaforest" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+      <p class="pied-ancv">Chèques-Vacances ANCV acceptés</p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Photographies de mariage : Les Deux Grands</p><p>Maquette de présentation : formulaires et achats simulés, rien n&#39;est envoyé.</p><p>© Château de Laforest</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33678831988">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une date</a>
+</div>
+</body>
+</html>

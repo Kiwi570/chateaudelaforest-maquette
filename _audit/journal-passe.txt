@@ -1,0 +1,17 @@
+… fichiers
+  fait en 0 s
+… parcours:intro
+  fait en 49 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 87 s
+… parcours:hauteur
+  fait en 32 s
+… parcours:projet
+  fait en 14 s
+… mouvement
+  fait en 87 s
+
+Échecs : 0 · À regarder : 2 · Non lancé : 0
+Rapport : /home/claude/chateaudelaforest-maquette/_audit/rapport/rapport.md (passe 20261203-203128-standard-cible-partiel)

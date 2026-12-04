@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nuits en tour avec jacuzzi et maisons de charme · Château de Laforest</title>
+<meta name="description" content="Deux tours avec jacuzzi privatif et sauna dès 175 €, trois maisons de 2 à 15 personnes dès 79 € la nuit, au cœur d&#39;un domaine de 40 hectares.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://chateaudelaforest-maquette.vercel.app/hebergements">
+<style>:root{--fond:#E9E4DA;--texte:#1B1A17;--voile-fond:#1E2B24;--ouverture-fond:#1E2B24;--menu-fond:#1E2B24}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#E9E4DA">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Château de Laforest">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Nuits en tour avec jacuzzi et maisons de charme · Château de Laforest">
+<meta property="og:description" content="Deux tours avec jacuzzi privatif et sauna dès 175 €, trois maisons de 2 à 15 personnes dès 79 € la nuit, au cœur d&#39;un domaine de 40 hectares.">
+<meta property="og:url" content="https://chateaudelaforest-maquette.vercel.app/hebergements">
+<meta property="og:image" content="https://chateaudelaforest-maquette.vercel.app/assets/partage/hebergements-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Une tour au lever du jour, la vapeur du jacuzzi au-dessus de la vallée">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/blason.png" alt="" width="56" height="64"><span data-voile-libelle>Hébergements</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/blason.png" alt="" width="223" height="256" data-ouverture-objet>
+  <p class="ouverture-nom">Château de Laforest</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Beaujolais Vert · depuis le Xe siècle</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Château de Laforest" data-libelle="Accueil">
+      <img src="/assets/images/logo-entete.png" alt="" width="412" height="120">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/mariages-reception" data-libelle="Mariages et réception">Mariages et réception</a></li><li><a href="/hebergements" data-libelle="Hébergements" aria-current="page">Hébergements</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une date</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/le-chateau" class="menu-lien" data-libelle="Le château">Le château</a></li><li style="--i:2"><a href="/mariages-reception" class="menu-lien" data-libelle="Mariages et réception">Mariages et réception</a></li><li style="--i:3"><a href="/hebergements" class="menu-lien" data-libelle="Hébergements" aria-current="page">Hébergements</a></li><li style="--i:4"><a href="/carte-cadeau" class="menu-lien" data-libelle="Carte cadeau">Carte cadeau</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33678831988">Appeler 06 78 83 19 88</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="heb-ouverture ecran" id="debut">
+  <figure class="media heb-photo" data-iris-centre style="--cadrage:30% 58%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tour-aube-mobile-640.webp 640w, /assets/images/tour-aube-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/tour-aube-1280.webp" srcset="/assets/images/tour-aube-640.webp 640w, /assets/images/tour-aube-1280.webp 1280w, /assets/images/tour-aube-1920.webp 1920w" sizes="100vw" alt="Une tour au lever du jour, la vapeur du jacuzzi au-dessus de la vallée" width="1280" height="800" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="vapeur" data-effet="vapeur-du-matin" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="conteneur heb-texte">
+    <h1 class="titre-page" data-arrivee-page>Dormir en pleine verdure</h1>
+    <p class="masque-ecran-bas" data-arrivee-page>Deux chambres d&#39;hôtes dans des tours, avec jacuzzi privatif et sauna, et trois maisons de 2 à 15 personnes, au milieu des 40 hectares du domaine.</p>
+    <div class="actions" data-arrivee-page>
+      <a class="bouton" href="https://chambres.chateaudelaforest.com" target="_blank" rel="noopener" data-action-principale>Réserver une tour</a>
+      <a href="/hebergements#maisons" class="bouton bouton--clair" data-libelle="Hébergements">Les maisons</a>
+    </div>
+    <p class="info-pastille info-pastille--sombre" data-info-cle data-arrivee-page>Tours dès 175 € · Maisons dès 79 € la nuit</p>
+  </div>
+</section>
+<section class="triplex" id="tours">
+  <div class="conteneur triplex-grille">
+    <div class="triplex-texte">
+      <h2 data-anime="lignes">Jalisco et Chrystal, deux tours en triplex</h2>
+      <p data-anime>Deux chambres d&#39;hôtes insolites dans des tours du XVIe siècle, pour deux adultes. La même disposition sur trois niveaux, et la terrasse.</p>
+      <ol class="niveaux">
+        <li class="niveau" data-niveau="4"><span class="niveau-num" aria-hidden="true">4</span><div><h3>La terrasse</h3><p>Le jacuzzi privatif, en accès libre jour et nuit, et des bains de soleil.</p></div></li><li class="niveau" data-niveau="3"><span class="niveau-num" aria-hidden="true">3</span><div><h3>La chambre</h3><p>Au dernier niveau, sous la charpente : un lit de 180.</p></div></li><li class="niveau" data-niveau="2"><span class="niveau-num" aria-hidden="true">2</span><div><h3>La salle de bains</h3><p>Au premier étage, avec baignoire-douche.</p></div></li><li class="niveau" data-niveau="1"><span class="niveau-num" aria-hidden="true">1</span><div><h3>Le salon</h3><p>Au rez-de-chaussée, avec le coin cuisine, la climatisation, Netflix et Molotov.</p></div></li>
+      </ol>
+      <p class="prix-ligne"><span data-prix>À partir de 175 €</span> <span class="prix-note">pour deux personnes, petit-déjeuner inclus</span></p>
+      <div class="actions"><a class="bouton" href="https://chambres.chateaudelaforest.com" target="_blank" rel="noopener">Réserver en direct</a></div>
+    </div>
+    <div class="triplex-visuel">
+      <svg class="tour-coupe" viewBox="0 0 300 560" aria-hidden="true" focusable="false" data-effet="triplex-qui-s-allume">
+        <path class="tc-toit" d="M40 130 L150 20 L260 130 Z"/>
+        <rect class="tc-mur" x="50" y="130" width="200" height="400" rx="4"/>
+        <rect class="tc-niveau" data-niv="4" x="62" y="142" width="176" height="86" rx="3"/><rect class="tc-niveau" data-niv="3" x="62" y="238" width="176" height="86" rx="3"/><rect class="tc-niveau" data-niv="2" x="62" y="334" width="176" height="86" rx="3"/><rect class="tc-niveau" data-niv="1" x="62" y="430" width="176" height="86" rx="3"/>
+        <g class="tc-eau"><ellipse cx="150" cy="186" rx="62" ry="16"/></g>
+        <rect class="tc-sol" x="0" y="530" width="300" height="30"/>
+      </svg>
+      <div class="triplex-photos">
+        <figure class="media tp-a" data-fx="parallaxe" data-fx-force="6" style="--cadrage:48% 55%">
+  <picture>
+    <img src="/assets/images/tour-chrystal-960.webp" srcset="/assets/images/tour-chrystal-640.webp 640w, /assets/images/tour-chrystal-960.webp 960w" sizes="(max-width: 760px) 45vw, 16vw" alt="La tour Chrystal, pierre blonde et toit pointu, entourée de verdure" width="960" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figure class="media tp-b" data-fx="parallaxe" data-fx-force="6" style="--cadrage:55% 52%">
+  <picture>
+    <img src="/assets/images/tour-jalisco-960.webp" srcset="/assets/images/tour-jalisco-640.webp 640w, /assets/images/tour-jalisco-960.webp 960w" sizes="(max-width: 760px) 45vw, 16vw" alt="La tour Jalisco seule dans le parc, face aux collines" width="960" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bien-etre sombre" id="bien-etre">
+  <div class="conteneur be-grille">
+    <figure class="media be-nuit" data-anime="rideau" style="--cadrage:48% 53%">
+  <picture>
+    <img src="/assets/images/jacuzzi-nuit-720.webp" srcset="/assets/images/jacuzzi-nuit-480.webp 480w, /assets/images/jacuzzi-nuit-720.webp 720w" sizes="(max-width: 760px) 60vw, 22vw" alt="Le jacuzzi éclairé la nuit au pied de la tour" width="720" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="be-texte">
+      <h2 data-anime="lignes">Jacuzzi et sauna, rien que pour vous</h2>
+      <p data-anime>Dans les tours, le bien-être est privatif : personne d&#39;autre que vous dans l&#39;eau ni dans le sauna.</p>
+      <ul class="liste-points" data-anime="cascade"><li>Jacuzzi privatif sur la terrasse, en accès libre 24 h sur 24</li><li>Sauna Full Spectrum (infrarouge) dans l&#39;espace bien-être</li><li>Hébergement réservé aux adultes, ouvert toute l&#39;année</li><li>Chèques-Vacances ANCV acceptés</li></ul>
+    </div>
+    <figure class="media be-sauna" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/sauna-infrarouge-1280.webp" srcset="/assets/images/grok/sauna-infrarouge-640.webp 640w, /assets/images/grok/sauna-infrarouge-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 30vw" alt="Cabine de sauna en bois, lumière chaude" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="matin" id="matin">
+  <div class="conteneur matin-grille">
+    <article class="matin-bloc">
+      <figure class="media matin-photo" data-grok data-anime="rideau" style="--cadrage:40% 60%">
+  <picture>
+    <img src="/assets/images/grok/panier-matin-1280.webp" srcset="/assets/images/grok/panier-matin-640.webp 640w, /assets/images/grok/panier-matin-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 44vw" alt="Panier du petit-déjeuner posé sur une marche de pierre" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <h2 data-anime="lignes">Le matin, un panier</h2>
+      <p data-anime>Le petit-déjeuner est inclus : il est livré au pied de la tour dans un panier, à l&#39;heure que vous souhaitez, avec des produits locaux et bio, et des thés et infusions biologiques de FBKT dans leur coffret en bois.</p>
+    </article>
+    <article class="matin-bloc matin-bloc--soir">
+      <figure class="media matin-photo" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/verre-beaujolais-1280.webp" srcset="/assets/images/grok/verre-beaujolais-640.webp 640w, /assets/images/grok/verre-beaujolais-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 44vw" alt="Verre de vin rouge sur un rebord de pierre au crépuscule" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <h2 data-anime="lignes">Le soir, une planche</h2>
+      <p data-anime>Une carte des boissons (blancs, rosés, champagne, rouges du domaine familial en Beaujolais, bières bio de la Brasserie de la Loire), des planches d&#39;un artisan boucher-charcutier local à réserver 48 h à l&#39;avance, et des bocaux des Bocaux du Bocage, de l&#39;entrée au dessert.</p>
+      <p data-anime><a class="lien-fleche" href="https://rhone-mb-prestataire.for-system.com/f124895_fr-.aspx" target="_blank" rel="noopener">Réserver une planche</a></p>
+    </article>
+  </div>
+</section>
+<section class="maisons-page" id="maisons">
+  <div class="conteneur">
+    <div class="maisons-tete">
+      <h2 data-anime="lignes">Trois maisons de charme</h2>
+      <p data-anime>Pour une famille, une bande d&#39;amis ou les invités d&#39;un mariage : des maisons clés en main, de 2 à 15 personnes.</p>
+    </div>
+    <article class="maison-detail" id="jappeloup">
+      <div class="md-photos">
+        <figure class="media md-grande" data-fx="parallaxe" data-fx-force="6" style="--cadrage:60% 45%">
+  <picture>
+    <img src="/assets/images/maison-jappeloup-1280.webp" srcset="/assets/images/maison-jappeloup-640.webp 640w, /assets/images/maison-jappeloup-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 36vw" alt="Façade de pierre et terrasse d&#39;un hébergement de charme" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figure class="media md-petite" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/jappeloup-cuisine-1280.webp" srcset="/assets/images/jappeloup-cuisine-640.webp 640w, /assets/images/jappeloup-cuisine-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 18vw" alt="Grande cuisine équipée et table pour une tablée" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+      <div class="md-texte">
+        <h3 data-anime="lignes">Maison Jappeloup</h3>
+        <p class="md-capacite" data-anime>Jusqu&#39;à 15 personnes · 4 chambres</p>
+        <ul class="liste-points" data-anime="cascade"><li>Une chambre en duplex (lit de 160 et deux lits de 90, coin salon selon le nombre d&#39;occupants)</li><li>Trois chambres avec lit de 160 et canapé-lit de 160</li><li>Trois salles de douche et trois WC</li><li>Cuisine entièrement équipée, extérieur et barbecue</li></ul>
+        <p class="md-prix" data-prix>À partir de 350 € la nuit</p>
+      </div>
+    </article><article class="maison-detail maison-detail--inverse" id="quidam">
+      <div class="md-photos">
+        <figure class="media md-grande" data-fx="parallaxe" data-fx-force="6" style="--cadrage:51% 47%">
+  <picture>
+    <img src="/assets/images/maison-quidam-1280.webp" srcset="/assets/images/maison-quidam-640.webp 640w, /assets/images/maison-quidam-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 36vw" alt="La terrasse du Quidam dans le jardin, sous une voile d&#39;ombrage" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figure class="media md-petite" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/quidam-cuisine-1280.webp" srcset="/assets/images/quidam-cuisine-640.webp 640w, /assets/images/quidam-cuisine-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 18vw" alt="La cuisine du Quidam et sa table" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+      <div class="md-texte">
+        <h3 data-anime="lignes">Quidam</h3>
+        <p class="md-capacite" data-anime>8 à 10 personnes</p>
+        <ul class="liste-points" data-anime="cascade"><li>Une chambre avec lit de 160 et canapé-lit de 160</li><li>Une chambre avec deux lits de 90, douche à l&#39;italienne et WC séparé</li><li>Un salon fermé avec canapé-lit de 160, une entrée avec canapé-lit de 140</li><li>Cuisine équipée, poêle à granulés, jardin, terrasse et barbecue</li></ul>
+        <p class="md-prix" data-prix>À partir de 180 € la nuit</p>
+      </div>
+    </article><article class="maison-detail" id="quito">
+      <div class="md-photos">
+        <figure class="media md-grande" data-fx="parallaxe" data-fx-force="6" style="--cadrage:59% 45%">
+  <picture>
+    <img src="/assets/images/maison-quito-1280.webp" srcset="/assets/images/maison-quito-640.webp 640w, /assets/images/maison-quito-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 36vw" alt="La terrasse en bois du Quito, salon de jardin face au pré" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <figure class="media md-petite" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/quito-salon-1280.webp" srcset="/assets/images/quito-salon-640.webp 640w, /assets/images/quito-salon-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 18vw" alt="Le salon du Quito, canapé et poutres" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+      <div class="md-texte">
+        <h3 data-anime="lignes">Quito</h3>
+        <p class="md-capacite" data-anime>2 à 4 personnes</p>
+        <ul class="liste-points" data-anime="cascade"><li>Une chambre avec lit de 160, un canapé-lit dans le salon</li><li>Salle de bains avec baignoire et douche</li><li>Cuisine équipée et poêle à granulés</li><li>Jardin avec terrasse et barbecue</li></ul>
+        <p class="md-prix" data-prix>À partir de 79 € la nuit</p>
+      </div>
+    </article>
+    <div class="actions"><a class="bouton" href="https://appartements.chateaudelaforest.com" target="_blank" rel="noopener">Réserver une maison</a></div>
+  </div>
+</section>
+<section class="fourni sombre" id="fourni">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ce qui vous attend à l&#39;arrivée</h2>
+    <ul class="fourni-grille" data-anime="cascade"><li><strong>Les lits faits</strong><span>Linge de lit, de toilette et de cuisine fourni, canapés-lits compris.</span></li><li><strong>Une cuisine équipée</strong><span>Ustensiles, vaisselle, dosettes de café, thés et infusions bio.</span></li><li><strong>Le parking</strong><span>Gratuit, sur place.</span></li><li><strong>Le wifi</strong><span>Gratuit, dans tous les hébergements.</span></li><li><strong>Les vins du domaine</strong><span>Des rouges du domaine familial en Beaujolais, à la carte.</span></li><li><strong>Les Chèques-Vacances</strong><span>ANCV acceptés.</span></li></ul>
+  </div>
+</section>
+<section class="fin-courte">
+  <div class="conteneur fin-courte-grille">
+    <p class="fin-courte-titre" data-anime="mots">Une nuit en tour se réserve en direct, ou s&#39;offre.</p>
+    <div class="actions" data-anime>
+      <a href="/carte-cadeau" class="bouton" data-libelle="Carte cadeau">Offrir une nuit</a>
+      <a href="/contact?sujet=sejour#demande" class="lien-fleche" data-libelle="Contact">Poser une question</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied sombre" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-entete-clair.png" alt="Château de Laforest" width="412" height="120" loading="lazy">
+      <p>Château de Laforest, 69240 Thizy-les-Bourgs<br><a href="tel:+33678831988">06 78 83 19 88</a><br><a href="mailto:info@chateaudelaforest.com">info@chateaudelaforest.com</a></p>
+    </div>
+    <nav aria-label="Le domaine">
+      <p><strong>Le domaine</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/mariages-reception" data-libelle="Mariages et réception">Mariages et réception</a></li><li><a href="/hebergements" data-libelle="Hébergements" aria-current="page">Hébergements</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Nous trouver</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/chateaudelaforest" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://linktr.ee/chateaudelaforest" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+      <p class="pied-ancv">Chèques-Vacances ANCV acceptés</p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Photographies de mariage : Les Deux Grands</p><p>Maquette de présentation : formulaires et achats simulés, rien n&#39;est envoyé.</p><p>© Château de Laforest</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33678831988">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une date</a>
+</div>
+</body>
+</html>

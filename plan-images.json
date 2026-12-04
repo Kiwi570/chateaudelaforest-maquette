@@ -1,0 +1,733 @@
+[
+ {
+  "source": "recu/logo.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Château de Laforest",
+  "largeurs": [
+   240,
+   480
+  ]
+ },
+ {
+  "source": "recu/vivez-moment-evasion-pres.jpg",
+  "nom": "accueil-drone",
+  "role": "section-fond",
+  "alt": "Le château de Laforest vu du ciel, au milieu des prairies du Beaujolais Vert",
+  "beaute": 5,
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "cadrage": [
+   40,
+   32
+  ],
+  "zone_texte": "gauche",
+  "page": "accueil"
+ },
+ {
+  "source": "recu/mariages-evenementiels-10.jpg",
+  "nom": "sous-charpente",
+  "role": "portrait",
+  "alt": "Tables rondes dressées pour un mariage sous la charpente et les murs de pierre",
+  "beaute": 5,
+  "ratio": "2:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "cadrage": [
+   45,
+   48
+  ]
+ },
+ {
+  "source": "recu/jacuzzi-privatif-terrasse.jpg",
+  "nom": "jacuzzi-terrasse",
+  "role": "galerie",
+  "alt": "Le jacuzzi privatif sur la terrasse dallée, au pied d'une tour en pierre",
+  "beaute": 5,
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "cadrage": [
+   38,
+   43
+  ]
+ },
+ {
+  "source": "recu/tour-chrystal.jpg",
+  "nom": "tour-chrystal",
+  "role": "portrait",
+  "alt": "La tour Chrystal, pierre blonde et toit pointu, entourée de verdure",
+  "beaute": 5,
+  "ratio": "2:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "cadrage": [
+   48,
+   50
+  ]
+ },
+ {
+  "source": "recu/tour-jalisco-2.jpg",
+  "nom": "tour-jalisco",
+  "role": "portrait",
+  "alt": "La tour Jalisco seule dans le parc, face aux collines",
+  "beaute": 4,
+  "ratio": "2:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "cadrage": [
+   55,
+   52
+  ]
+ },
+ {
+  "source": "recu/chateau-laforest-2.jpg",
+  "nom": "cuvage",
+  "role": "galerie",
+  "alt": "L'ancien cuvage aux voûtes de pierre, éclairé pour une réception",
+  "beaute": 5,
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "cadrage": [
+   51,
+   40
+  ]
+ },
+ {
+  "source": "recu/chateau-laforest.jpg",
+  "nom": "grande-entree",
+  "role": "galerie",
+  "alt": "La grande entrée, son escalier et sa mezzanine sous la charpente",
+  "beaute": 4,
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   41,
+   50
+  ]
+ },
+ {
+  "source": "recu/3-hebergements-charme-proche-3.png",
+  "nom": "maison-jappeloup",
+  "role": "galerie",
+  "alt": "Façade de pierre et terrasse d'un hébergement de charme",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   60,
+   45
+  ]
+ },
+ {
+  "source": "recu/quidam-terasse.jpg",
+  "nom": "maison-quidam",
+  "role": "galerie",
+  "alt": "La terrasse du Quidam dans le jardin, sous une voile d'ombrage",
+  "beaute": 3,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   51,
+   47
+  ]
+ },
+ {
+  "source": "recu/quito-terrasse.jpg",
+  "nom": "maison-quito",
+  "role": "galerie",
+  "alt": "La terrasse en bois du Quito, salon de jardin face au pré",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   59,
+   45
+  ]
+ },
+ {
+  "source": "recu/mariages-evenements-proximite-lyon-2.jpg",
+  "nom": "feu-artifice",
+  "role": "section-fond",
+  "alt": "Feu d'artifice au-dessus du château, un soir de fête",
+  "beaute": 4,
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "cadrage": [
+   46,
+   52
+  ],
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/hebergements-charme-2-15-2.png",
+  "nom": "badge-wedding-awards",
+  "role": "logo",
+  "alt": "Badge Wedding Awards 2026 de Mariages.net",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/hebergements-charme-2-15.png",
+  "nom": "badge-1001-salles",
+  "role": "logo",
+  "alt": "Recommandé par 1001 Salles",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/chateau-mariage-reception-rhone-2.jpg",
+  "nom": "badge-superhost",
+  "role": "logo",
+  "alt": "Airbnb Superhost et Booking.com 9,8 sur 10",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/chateau-mariage-reception-rhone.png",
+  "nom": "badge-mille-et-une-listes",
+  "role": "logo",
+  "alt": "Recommandé par Mille et une listes",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/logo-2.png",
+  "nom": "badge-ancv",
+  "role": "logo",
+  "alt": "Chèques-Vacances ANCV acceptés",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/mariages-evenements-proximite-lyon-3.png",
+  "nom": "badge-zankyou",
+  "role": "logo",
+  "alt": "Publié sur Zankyou Weddings",
+  "largeurs": [
+   240,
+   480
+  ],
+  "beaute": 3
+ },
+ {
+  "source": "recu/vue-chateau-drone.jpg",
+  "nom": "chateau-pres",
+  "role": "section-fond",
+  "alt": "Le domaine de Laforest dans ses prairies, vu de loin par drone",
+  "beaute": 5,
+  "ratio": "21:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "4:5",
+  "cadrage": [
+   52,
+   51
+  ],
+  "page": "le-chateau"
+ },
+ {
+  "source": "recu/emplacement-5.png",
+  "nom": "carte-1898",
+  "role": "vignette",
+  "alt": "Le château de la Forest en 1898, photographie ancienne (figure 150)",
+  "beaute": 4,
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   47,
+   60
+  ]
+ },
+ {
+  "source": "recu/esquisse-20chateau-20de-20laforest.jpg",
+  "nom": "dessin-1898",
+  "role": "vignette",
+  "alt": "Château de la Forest en 1898, dessin de Mathilde Ovize",
+  "beaute": 3,
+  "ratio": "2:1",
+  "largeurs": [
+   640
+  ],
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/emplacement-3.png",
+  "nom": "carte-postale",
+  "role": "vignette",
+  "alt": "Carte postale ancienne : Bourg-de-Thizy, château de la Forêt",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   38,
+   40
+  ]
+ },
+ {
+  "source": "recu/emplacement.png",
+  "nom": "douve-ancienne",
+  "role": "portrait",
+  "alt": "Photographie ancienne de la douve longée par un mur de pierre",
+  "beaute": 4,
+  "ratio": "3:4",
+  "largeurs": [
+   640,
+   960
+  ],
+  "cadrage": [
+   49,
+   51
+  ]
+ },
+ {
+  "source": "recu/emplacement-4.jpg",
+  "nom": "gravure",
+  "role": "portrait",
+  "alt": "Gravure ancienne du château derrière les arbres",
+  "beaute": 3,
+  "ratio": "3:4",
+  "largeurs": [
+   640
+  ],
+  "cadrage": [
+   48,
+   44
+  ]
+ },
+ {
+  "source": "recu/bouche-feu-xve-chateau.jpg",
+  "nom": "bouche-a-feu",
+  "role": "galerie",
+  "alt": "Une bouche à feu du XVe siècle percée dans un mur de pierre",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   49,
+   53
+  ]
+ },
+ {
+  "source": "recu/mariages-evenementiels-6.jpg",
+  "nom": "fontaine-tour",
+  "role": "portrait",
+  "alt": "La fontaine du parc, une tour en pierre derrière la haie",
+  "beaute": 4,
+  "ratio": "2:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "cadrage": [
+   60,
+   50
+  ]
+ },
+ {
+  "source": "recu/mariages-evenementiels-2.jpg",
+  "nom": "allee-fontaine",
+  "role": "portrait",
+  "alt": "L'allée vers la fontaine et la vallée, buis taillés de part et d'autre",
+  "beaute": 4,
+  "ratio": "2:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "mobile": "4:5",
+  "cadrage": [
+   53,
+   57
+  ],
+  "page": "mariages-reception"
+ },
+ {
+  "source": "recu/ceremonie-laique-reception-mariage.jpg",
+  "nom": "arche-ceremonie",
+  "role": "galerie",
+  "alt": "Arche de cérémonie laïque fleurie, voilage blanc, vue sur les bois",
+  "beaute": 5,
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "cadrage": [
+   50,
+   48
+  ]
+ },
+ {
+  "source": "recu/chateau-laforest-3.jpg",
+  "nom": "centre-de-table",
+  "role": "galerie",
+  "alt": "Centre de table fleuri et bougies sous la charpente",
+  "beaute": 5,
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   50,
+   48
+  ]
+ },
+ {
+  "source": "recu/mariages-evenements-proximite-lyon.jpg",
+  "nom": "love-pierre",
+  "role": "galerie",
+  "alt": "Lettres LOVE posées dans une niche du mur de pierre",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   52,
+   40
+  ]
+ },
+ {
+  "source": "recu/mariages-evenementiels-4.jpg",
+  "nom": "bouquet-fenetre",
+  "role": "portrait",
+  "alt": "Bouquet blanc dans un vase, à contre-jour",
+  "beaute": 4,
+  "ratio": "2:3",
+  "largeurs": [
+   640
+  ],
+  "cadrage": [
+   48,
+   56
+  ]
+ },
+ {
+  "source": "recu/mariages-evenementiels-5.jpg",
+  "nom": "alliances",
+  "role": "portrait",
+  "alt": "Les alliances posées près d'un vase de roses",
+  "beaute": 4,
+  "ratio": "2:3",
+  "largeurs": [
+   640
+  ],
+  "cadrage": [
+   53,
+   53
+  ]
+ },
+ {
+  "source": "recu/mariages-evenementiels-9.jpg",
+  "nom": "robe-pierre",
+  "role": "portrait",
+  "alt": "Une robe de mariée suspendue contre la pierre",
+  "beaute": 4,
+  "ratio": "2:3",
+  "largeurs": [
+   640
+  ],
+  "cadrage": [
+   42,
+   49
+  ]
+ },
+ {
+  "source": "recu/mariages-evenementiels-7.jpg",
+  "nom": "tour-jardin",
+  "role": "portrait",
+  "alt": "Tour en pierre derrière la grille du jardin",
+  "beaute": 4,
+  "ratio": "2:3",
+  "largeurs": [
+   640
+  ],
+  "cadrage": [
+   45,
+   53
+  ]
+ },
+ {
+  "source": "recu/hebergements-haut-gamme-pleine.jpg",
+  "nom": "tour-aube",
+  "role": "section-fond",
+  "alt": "Une tour au lever du jour, la vapeur du jacuzzi au-dessus de la vallée",
+  "beaute": 5,
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "cadrage": [
+   30,
+   58
+  ],
+  "zone_texte": "droite",
+  "page": "hebergements"
+ },
+ {
+  "source": "recu/tour-jalisco-3.jpg",
+  "nom": "jacuzzi-nuit",
+  "role": "portrait",
+  "alt": "Le jacuzzi éclairé la nuit au pied de la tour",
+  "beaute": 3,
+  "ratio": "9:16",
+  "largeurs": [
+   480,
+   720
+  ],
+  "cadrage": [
+   48,
+   53
+  ]
+ },
+ {
+  "source": "recu/tour-jalisco.jpg",
+  "nom": "interrupteur",
+  "role": "vignette",
+  "alt": "Interrupteur ancien en porcelaine sur un mur de pierre",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640
+  ],
+  "cadrage": [
+   44,
+   39
+  ]
+ },
+ {
+  "source": "recu/tour-chrystal-2.jpg",
+  "nom": "tour-bois",
+  "role": "portrait",
+  "alt": "Une tour dans le parc, sous les grands arbres",
+  "beaute": 4,
+  "ratio": "2:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "mobile": "9:16",
+  "cadrage": [
+   51,
+   45
+  ],
+  "page": "404"
+ },
+ {
+  "source": "recu/cuisine.jpg",
+  "nom": "jappeloup-cuisine",
+  "role": "galerie",
+  "alt": "Grande cuisine équipée et table pour une tablée",
+  "beaute": 3,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   55,
+   46
+  ]
+ },
+ {
+  "source": "recu/cuisine-quidam.jpg",
+  "nom": "quidam-cuisine",
+  "role": "galerie",
+  "alt": "La cuisine du Quidam et sa table",
+  "beaute": 3,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   39,
+   38
+  ]
+ },
+ {
+  "source": "recu/quito-salon.jpg",
+  "nom": "quito-salon",
+  "role": "galerie",
+  "alt": "Le salon du Quito, canapé et poutres",
+  "beaute": 3,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   54,
+   49
+  ]
+ },
+ {
+  "source": "recu/3-hebergements-charme-proche.jpg",
+  "nom": "salle-de-douche",
+  "role": "galerie",
+  "alt": "Salle de douche lumineuse, carrelage clair",
+  "beaute": 3,
+  "ratio": "3:2",
+  "largeurs": [
+   640
+  ],
+  "cadrage": [
+   54,
+   49
+  ]
+ },
+ {
+  "source": "recu/hebergements-haut-gamme-pleine-2.jpg",
+  "nom": "jardin-pergola",
+  "role": "galerie",
+  "alt": "Un jardin d'hébergement, pergola et bains de soleil",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   51,
+   50
+  ]
+ },
+ {
+  "source": "recu/mariages-evenementiels-3.jpg",
+  "nom": "facade-soleil",
+  "role": "portrait",
+  "alt": "La façade blanche du château et son perron, dans le soleil du soir",
+  "beaute": 4,
+  "ratio": "2:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "mobile": "4:5",
+  "cadrage": [
+   59,
+   41
+  ],
+  "page": "contact"
+ },
+ {
+  "source": "recu/grok/panier-matin.jpg",
+  "nom": "grok/panier-matin",
+  "role": "vignette",
+  "alt": "Panier du petit-déjeuner posé sur une marche de pierre",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "page": "hebergements",
+  "emplacement": "Les tours : le panier du matin",
+  "priorite": "conseillée",
+  "consigne_scene": "Close-up still life of a wicker breakfast basket set on an old golden stone doorstep at the foot of a stone tower, containing croissants wrapped in white linen, a small jar of apricot jam, a glass bottle of apple juice and two ceramic cups, dew on the grass beside it, nobody in the frame"
+ },
+ {
+  "source": "recu/grok/sauna-infrarouge.jpg",
+  "nom": "grok/sauna-infrarouge",
+  "role": "vignette",
+  "alt": "Cabine de sauna en bois, lumière chaude",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "page": "hebergements",
+  "emplacement": "Les tours : l'espace bien-être",
+  "priorite": "conseillée",
+  "consigne_scene": "Interior of a small empty wooden infrared sauna cabin for two, light cedar wood bench and walls, warm red-amber glow from the heating panels, two folded white towels on the bench, calm and immaculate, nobody in the frame"
+ },
+ {
+  "source": "recu/grok/verre-beaujolais.jpg",
+  "nom": "grok/verre-beaujolais",
+  "role": "vignette",
+  "alt": "Verre de vin rouge sur un rebord de pierre au crépuscule",
+  "beaute": 4,
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "page": "hebergements",
+  "emplacement": "Les tours : la carte des boissons",
+  "priorite": "facultative",
+  "consigne_scene": "Close-up still life of a single glass of light red wine and an unlabelled dark bottle on an old stone ledge at dusk, green hills softly out of focus behind, a small candle glowing, calm, nobody in the frame"
+ }
+]

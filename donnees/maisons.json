@@ -1,0 +1,5 @@
+[
+  { "nom": "Maison Jappeloup", "image": "maison-jappeloup", "cadrage": "60% 45%", "alt": { "fr": "Façade de pierre et terrasse d'un hébergement de charme" }, "capacite": { "fr": "Jusqu'à 15 personnes · 4 chambres · 3 salles de douche" }, "couchages": 15, "prix": { "fr": "À partir de 350 € la nuit" } },
+  { "nom": "Quidam", "image": "maison-quidam", "cadrage": "51% 47%", "alt": { "fr": "La terrasse du Quidam dans le jardin, sous une voile d'ombrage" }, "capacite": { "fr": "8 à 10 personnes · 2 chambres et un salon fermé" }, "couchages": 10, "prix": { "fr": "À partir de 180 € la nuit" } },
+  { "nom": "Quito", "image": "maison-quito", "cadrage": "59% 45%", "alt": { "fr": "La terrasse en bois du Quito, salon de jardin face au pré" }, "capacite": { "fr": "2 à 4 personnes · 1 chambre et un canapé-lit" }, "couchages": 4, "prix": { "fr": "À partir de 79 € la nuit" } }
+]

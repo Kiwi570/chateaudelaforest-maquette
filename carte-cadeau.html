@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carte cadeau : une nuit en tour avec jacuzzi · Château de Laforest</title>
+<meta name="description" content="Offrez une expérience avec jacuzzi privatif et sauna : carte de 175 à 300 €, avec votre message.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://chateaudelaforest-maquette.vercel.app/carte-cadeau">
+<style>:root{--fond:#E9E4DA;--texte:#1B1A17;--voile-fond:#1E2B24;--ouverture-fond:#1E2B24;--menu-fond:#1E2B24}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/carte-cadeau.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#E9E4DA">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Château de Laforest">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Carte cadeau : une nuit en tour avec jacuzzi · Château de Laforest">
+<meta property="og:description" content="Offrez une expérience avec jacuzzi privatif et sauna : carte de 175 à 300 €, avec votre message.">
+<meta property="og:url" content="https://chateaudelaforest-maquette.vercel.app/carte-cadeau">
+<meta property="og:image" content="https://chateaudelaforest-maquette.vercel.app/assets/partage/carte-cadeau-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le jacuzzi privatif sur la terrasse d&#39;une tour">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/blason.png" alt="" width="56" height="64"><span data-voile-libelle>Carte cadeau</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/blason.png" alt="" width="223" height="256" data-ouverture-objet>
+  <p class="ouverture-nom">Château de Laforest</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Beaujolais Vert · depuis le Xe siècle</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Château de Laforest" data-libelle="Accueil">
+      <img src="/assets/images/logo-entete.png" alt="" width="412" height="120">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/mariages-reception" data-libelle="Mariages et réception">Mariages et réception</a></li><li><a href="/hebergements" data-libelle="Hébergements">Hébergements</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau" aria-current="page">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une date</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/le-chateau" class="menu-lien" data-libelle="Le château">Le château</a></li><li style="--i:2"><a href="/mariages-reception" class="menu-lien" data-libelle="Mariages et réception">Mariages et réception</a></li><li style="--i:3"><a href="/hebergements" class="menu-lien" data-libelle="Hébergements">Hébergements</a></li><li style="--i:4"><a href="/carte-cadeau" class="menu-lien" data-libelle="Carte cadeau" aria-current="page">Carte cadeau</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33678831988">Appeler 06 78 83 19 88</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section id="debut" class="ccq cadeau-ouverture" data-module="carte-cadeau-qui-se-compose" data-cachet="CL" aria-labelledby="ccq-titre">
+  <div class="ccq__grille conteneur">
+    <div class="ccq__tete">
+      <h1 id="ccq-titre" class="titre-page" data-arrivee-page>Offrir une nuit au château</h1>
+      <p data-arrivee-page>Une expérience avec jacuzzi privatif et sauna, dans une tour du domaine. Choisissez le montant, ajoutez votre mot : la carte se compose sous vos yeux.</p>
+      <p class="actions" data-arrivee-page><a class="bouton" href="#ccq-offrir" data-action-principale>Composer la carte</a></p>
+      <p class="info-pastille" data-info-cle data-arrivee-page>De 175 à 300 € · un mot personnalisé</p>
+    </div>
+    <div class="ccq__scene" aria-hidden="true" data-iris-centre data-effet="carte-qui-flotte">
+      <div class="ccq__plateau">
+        <div class="ccq__paquet">
+          <div class="ccq__carte">
+            <svg class="ccq__cadre" viewBox="0 0 160 100" preserveAspectRatio="none"><rect x="3.2" y="3.2" width="153.6" height="93.6" rx="5" ry="5" pathLength="1"/></svg>
+            <div class="ccq__carte-haut">
+              <span class="ccq__logo"><img src="/assets/images/blason.png" alt="" width="223" height="256"></span>
+              <span class="ccq__noms"><span class="ccq__type">Carte cadeau</span><span class="ccq__maison">Château de Laforest</span></span>
+              <span class="ccq__quantite" data-ccq-quantite hidden>× 1</span>
+            </div>
+            <div class="ccq__carte-bas">
+              <p class="ccq__montant"><span data-ccq-montant>175</span><span class="ccq__devise">€</span></p>
+              <div class="ccq__dedicace">
+                <p class="ccq__pour" data-ccq-pour></p>
+                <p class="ccq__mot" data-ccq-mot></p>
+                <p class="ccq__de" data-ccq-de></p>
+              </div>
+            </div>
+            <span class="ccq__reflet"></span>
+          </div>
+        </div>
+      </div>
+      <p class="ccq__ticket" data-ccq-ticket>Une carte de 175 €</p>
+    </div>
+    <form class="ccq__form" id="ccq-offrir" action="#ccq-titre" method="get" novalidate>
+      <fieldset class="ccq__champ ccq__montants">
+        <legend class="ccq__libelle">Montant</legend>
+        <div class="ccq__puces">
+          <label class="ccq__puce"><input type="radio" name="montant" value="175" checked><span>175 €</span></label><label class="ccq__puce"><input type="radio" name="montant" value="210"><span>210 €</span></label><label class="ccq__puce"><input type="radio" name="montant" value="250"><span>250 €</span></label><label class="ccq__puce"><input type="radio" name="montant" value="275"><span>275 €</span></label><label class="ccq__puce"><input type="radio" name="montant" value="300"><span>300 €</span></label>
+        </div>
+        <p class="ccq__erreur" id="ccq-erreur-montant" data-ccq-erreur="montant" aria-live="polite"></p>
+      </fieldset>
+      <div class="ccq__champ">
+        <label class="ccq__libelle" for="ccq-qte">Nombre de cartes</label>
+        <div class="ccq__qte">
+          <button type="button" data-ccq-moins aria-label="Une carte de moins" aria-controls="ccq-qte">−</button>
+          <input type="number" id="ccq-qte" name="quantite" value="1" min="1" max="10" step="1" inputmode="numeric">
+          <button type="button" data-ccq-plus aria-label="Une carte de plus" aria-controls="ccq-qte">+</button>
+        </div>
+      </div>
+      <div class="ccq__deux">
+        <div class="ccq__champ"><label class="ccq__libelle" for="ccq-pour">Pour</label><input type="text" id="ccq-pour" name="pour" maxlength="30" autocomplete="off" placeholder="Prénom"></div>
+        <div class="ccq__champ"><label class="ccq__libelle" for="ccq-de">De la part de</label><input type="text" id="ccq-de" name="de" maxlength="30" autocomplete="given-name" placeholder="Votre prénom"></div>
+      </div>
+      <div class="ccq__champ">
+        <label class="ccq__libelle" for="ccq-mot">Un petit mot <span class="ccq__facultatif">facultatif</span></label>
+        <textarea id="ccq-mot" name="mot" rows="2" maxlength="120" aria-describedby="ccq-reste"></textarea>
+        <p class="ccq__aide" id="ccq-reste"><span data-ccq-reste>120</span> caractères au plus</p>
+      </div>
+      <p class="ccq__total"><span>Total</span><output data-ccq-total for="ccq-qte">175 €</output></p>
+      <p class="visuellement-cache" aria-live="polite" data-ccq-annonce></p>
+      <div class="ccq__actions">
+        <button type="submit" class="bouton ccq__offrir">Offrir cette carte</button>
+        <button type="button" class="bouton bouton--contour" data-ccq-reprendre hidden>Composer une autre carte</button>
+      </div>
+      <p class="ccq__statut" role="status" data-ccq-statut hidden></p>
+      <p class="ccq__note">Démonstration : l&#39;achat est simulé, rien n&#39;est débité. La fiche explicative du bon cadeau accompagne chaque carte.</p>
+    </form>
+  </div>
+</section>
+<section class="cadeau-offre sombre" id="offre">
+  <div class="conteneur cadeau-offre-grille">
+    <figure class="media cadeau-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:38% 50%">
+  <picture>
+    <img src="/assets/images/jacuzzi-terrasse-1280.webp" srcset="/assets/images/jacuzzi-terrasse-640.webp 640w, /assets/images/jacuzzi-terrasse-1280.webp 1280w, /assets/images/jacuzzi-terrasse-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 50vw" alt="Le jacuzzi privatif sur la terrasse d&#39;une tour" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Ce que la carte offre</h2>
+      <p data-anime>Le bon cadeau du château décrit par exemple une nuitée dans la tour Chrystal ou la tour Jalisco, pour deux personnes, un vendredi soir.</p>
+      <ul class="liste-points" data-anime="cascade"><li>Le jacuzzi privatif sur la terrasse et le sauna</li><li>Le petit-déjeuner inclus, livré au pied de la tour</li><li>Une tour du XVIe siècle en triplex, réservée aux adultes</li><li>Un message personnalisé joint à la carte</li></ul>
+    </div>
+  </div>
+</section>
+<section class="mode-emploi" id="mode-emploi">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Comment l&#39;utiliser</h2>
+    <ol class="etapes-cadeau" data-effet="fil-des-etapes">
+      <li style="--i:0"><span class="etape-num" aria-hidden="true">1</span><h3>Choisir sa date et sa tour</h3><p>Consultez les disponibilités de Chrystal et de Jalisco sur le site de réservation des chambres.</p></li><li style="--i:1"><span class="etape-num" aria-hidden="true">2</span><h3>Nous prévenir</h3><p>Par SMS ou par e-mail, avec le numéro du bon cadeau, la date et la tour choisies, votre nom, votre e-mail et votre numéro de portable.</p></li><li style="--i:2"><span class="etape-num" aria-hidden="true">3</span><h3>Nous réservons pour vous</h3><p>Le château enregistre votre séjour : il ne reste qu&#39;à venir.</p></li>
+    </ol>
+    <div class="actions" data-anime>
+      <a class="lien-fleche" href="https://chambres.chateaudelaforest.com" target="_blank" rel="noopener">Voir les disponibilités</a>
+      <a href="/contact?sujet=cadeau#demande" class="lien-fleche" data-libelle="Contact">Une question sur un bon cadeau</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied sombre" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-entete-clair.png" alt="Château de Laforest" width="412" height="120" loading="lazy">
+      <p>Château de Laforest, 69240 Thizy-les-Bourgs<br><a href="tel:+33678831988">06 78 83 19 88</a><br><a href="mailto:info@chateaudelaforest.com">info@chateaudelaforest.com</a></p>
+    </div>
+    <nav aria-label="Le domaine">
+      <p><strong>Le domaine</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/mariages-reception" data-libelle="Mariages et réception">Mariages et réception</a></li><li><a href="/hebergements" data-libelle="Hébergements">Hébergements</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau" aria-current="page">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Nous trouver</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/chateaudelaforest" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://linktr.ee/chateaudelaforest" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+      <p class="pied-ancv">Chèques-Vacances ANCV acceptés</p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Photographies de mariage : Les Deux Grands</p><p>Maquette de présentation : formulaires et achats simulés, rien n&#39;est envoyé.</p><p>© Château de Laforest</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33678831988">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une date</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,3028 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo.png",
+    "role": "logo",
+    "alt": "Château de Laforest",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "cbef7ed99948eb47",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 7010,
+      "logo-480.webp": 16278
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Château de Laforest\", sizes: '240px' })"
+  },
+  "accueil-drone": {
+    "nom": "accueil-drone",
+    "source": "recu/vivez-moment-evasion-pres.jpg",
+    "role": "section-fond",
+    "alt": "Le château de Laforest vu du ciel, au milieu des prairies du Beaujolais Vert",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "3769ccbeb439a353",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 32%"
+    },
+    "cadrage": "40% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 5,
+      "l": 100,
+      "h": 79.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1488
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-drone-640.webp",
+      "accueil-drone-1280.webp",
+      "accueil-drone-1920.webp",
+      "accueil-drone-mobile-640.webp",
+      "accueil-drone-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-drone-640.webp": 42938,
+      "accueil-drone-1280.webp": 156320,
+      "accueil-drone-1920.webp": 304828,
+      "accueil-drone-mobile-640.webp": 118478,
+      "accueil-drone-mobile-1080.webp": 230758
+    },
+    "media": "c.media({ nom: 'accueil-drone', alt: \"Le château de Laforest vu du ciel, au milieu des prairies du Beaujolais Vert\", cadrage: '40% 38%', cadrageMobile: '50% 32%', sizes: '100vw' })"
+  },
+  "sous-charpente": {
+    "nom": "sous-charpente",
+    "source": "recu/mariages-evenementiels-10.jpg",
+    "role": "portrait",
+    "alt": "Tables rondes dressées pour un mariage sous la charpente et les murs de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "e00c58b248fdd5d0",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "45% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.6,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sous-charpente-640.webp",
+      "sous-charpente-960.webp"
+    ],
+    "poids": {
+      "sous-charpente-640.webp": 124682,
+      "sous-charpente-960.webp": 222190
+    },
+    "media": "c.media({ nom: 'sous-charpente', alt: \"Tables rondes dressées pour un mariage sous la charpente et les murs de pierre\", cadrage: '45% 48%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "jacuzzi-terrasse": {
+    "nom": "jacuzzi-terrasse",
+    "source": "recu/jacuzzi-privatif-terrasse.jpg",
+    "role": "galerie",
+    "alt": "Le jacuzzi privatif sur la terrasse dallée, au pied d'une tour en pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "d428052e3bb7fbd0",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "38% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "jacuzzi-terrasse-640.webp",
+      "jacuzzi-terrasse-1280.webp",
+      "jacuzzi-terrasse-1920.webp"
+    ],
+    "poids": {
+      "jacuzzi-terrasse-640.webp": 65416,
+      "jacuzzi-terrasse-1280.webp": 239980,
+      "jacuzzi-terrasse-1920.webp": 325358
+    },
+    "media": "c.media({ nom: 'jacuzzi-terrasse', alt: \"Le jacuzzi privatif sur la terrasse dallée, au pied d'une tour en pierre\", cadrage: '38% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "tour-chrystal": {
+    "nom": "tour-chrystal",
+    "source": "recu/tour-chrystal.jpg",
+    "role": "portrait",
+    "alt": "La tour Chrystal, pierre blonde et toit pointu, entourée de verdure",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "53fbf797b7bf86d2",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 12.4,
+      "l": 95.5,
+      "h": 84.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 3,
+      "width": 1331,
+      "height": 1997,
+      "source": [
+        1331,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tour-chrystal-640.webp",
+      "tour-chrystal-960.webp"
+    ],
+    "poids": {
+      "tour-chrystal-640.webp": 124884,
+      "tour-chrystal-960.webp": 245326
+    },
+    "media": "c.media({ nom: 'tour-chrystal', alt: \"La tour Chrystal, pierre blonde et toit pointu, entourée de verdure\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "tour-jalisco": {
+    "nom": "tour-jalisco",
+    "source": "recu/tour-jalisco-2.jpg",
+    "role": "portrait",
+    "alt": "La tour Jalisco seule dans le parc, face aux collines",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f9e239783ae4eba4",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "55% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 34.4,
+      "l": 95.6,
+      "h": 46.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tour-jalisco-640.webp",
+      "tour-jalisco-960.webp"
+    ],
+    "poids": {
+      "tour-jalisco-640.webp": 75136,
+      "tour-jalisco-960.webp": 156160
+    },
+    "media": "c.media({ nom: 'tour-jalisco', alt: \"La tour Jalisco seule dans le parc, face aux collines\", cadrage: '55% 52%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "cuvage": {
+    "nom": "cuvage",
+    "source": "recu/chateau-laforest-2.jpg",
+    "role": "galerie",
+    "alt": "L'ancien cuvage aux voûtes de pierre, éclairé pour une réception",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "ebb7da27da0c0022",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "51% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 98.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cuvage-640.webp",
+      "cuvage-1280.webp",
+      "cuvage-1920.webp"
+    ],
+    "poids": {
+      "cuvage-640.webp": 62566,
+      "cuvage-1280.webp": 226876,
+      "cuvage-1920.webp": 296760
+    },
+    "media": "c.media({ nom: 'cuvage', alt: \"L'ancien cuvage aux voûtes de pierre, éclairé pour une réception\", cadrage: '51% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grande-entree": {
+    "nom": "grande-entree",
+    "source": "recu/chateau-laforest.jpg",
+    "role": "galerie",
+    "alt": "La grande entrée, son escalier et sa mezzanine sous la charpente",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "33ac52d9ef642c75",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 9.4,
+      "y": 0,
+      "l": 75,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 84,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grande-entree-640.webp",
+      "grande-entree-1280.webp"
+    ],
+    "poids": {
+      "grande-entree-640.webp": 69994,
+      "grande-entree-1280.webp": 230198
+    },
+    "media": "c.media({ nom: 'grande-entree', alt: \"La grande entrée, son escalier et sa mezzanine sous la charpente\", cadrage: '41% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "maison-jappeloup": {
+    "nom": "maison-jappeloup",
+    "source": "recu/3-hebergements-charme-proche-3.png",
+    "role": "galerie",
+    "alt": "Façade de pierre et terrasse d'un hébergement de charme",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f72dfa22f7f239f7",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "60% 45%",
+    "sujet": {
+      "x": 6.3,
+      "y": 0,
+      "l": 93.7,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-jappeloup-640.webp",
+      "maison-jappeloup-1280.webp"
+    ],
+    "poids": {
+      "maison-jappeloup-640.webp": 84520,
+      "maison-jappeloup-1280.webp": 296232
+    },
+    "media": "c.media({ nom: 'maison-jappeloup', alt: \"Façade de pierre et terrasse d'un hébergement de charme\", cadrage: '60% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "maison-quidam": {
+    "nom": "maison-quidam",
+    "source": "recu/quidam-terasse.jpg",
+    "role": "galerie",
+    "alt": "La terrasse du Quidam dans le jardin, sous une voile d'ombrage",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4930da3d848bffc8",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "51% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 960,
+      "source": [
+        1280,
+        960
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-quidam-640.webp",
+      "maison-quidam-1280.webp"
+    ],
+    "poids": {
+      "maison-quidam-640.webp": 119708,
+      "maison-quidam-1280.webp": 345918
+    },
+    "media": "c.media({ nom: 'maison-quidam', alt: \"La terrasse du Quidam dans le jardin, sous une voile d'ombrage\", cadrage: '51% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "maison-quito": {
+    "nom": "maison-quito",
+    "source": "recu/quito-terrasse.jpg",
+    "role": "galerie",
+    "alt": "La terrasse en bois du Quito, salon de jardin face au pré",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3dcc0a41eaa7124d",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "59% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1885,
+      "height": 1414,
+      "source": [
+        1885,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "maison-quito-640.webp",
+      "maison-quito-1280.webp"
+    ],
+    "poids": {
+      "maison-quito-640.webp": 79990,
+      "maison-quito-1280.webp": 280414
+    },
+    "media": "c.media({ nom: 'maison-quito', alt: \"La terrasse en bois du Quito, salon de jardin face au pré\", cadrage: '59% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "feu-artifice": {
+    "nom": "feu-artifice",
+    "source": "recu/mariages-evenements-proximite-lyon-2.jpg",
+    "role": "section-fond",
+    "alt": "Feu d'artifice au-dessus du château, un soir de fête",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "90f965f395f3b6d2",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 52%"
+    },
+    "cadrage": "46% 54%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 46.9,
+      "h": 93.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.79,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1288
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "feu-artifice-640.webp",
+      "feu-artifice-1280.webp",
+      "feu-artifice-1920.webp",
+      "feu-artifice-mobile-640.webp",
+      "feu-artifice-mobile-1080.webp"
+    ],
+    "poids": {
+      "feu-artifice-640.webp": 21328,
+      "feu-artifice-1280.webp": 61158,
+      "feu-artifice-1920.webp": 122836,
+      "feu-artifice-mobile-640.webp": 33994,
+      "feu-artifice-mobile-1080.webp": 80752
+    },
+    "media": "c.media({ nom: 'feu-artifice', alt: \"Feu d'artifice au-dessus du château, un soir de fête\", cadrage: '46% 54%', cadrageMobile: '50% 52%', sizes: '100vw' })"
+  },
+  "badge-wedding-awards": {
+    "nom": "badge-wedding-awards",
+    "source": "recu/hebergements-charme-2-15-2.png",
+    "role": "logo",
+    "alt": "Badge Wedding Awards 2026 de Mariages.net",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7314cfff28221405",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "badge-wedding-awards-240.webp",
+      "badge-wedding-awards-480.webp"
+    ],
+    "poids": {
+      "badge-wedding-awards-240.webp": 13070,
+      "badge-wedding-awards-480.webp": 25696
+    },
+    "media": "c.media({ nom: 'badge-wedding-awards', alt: \"Badge Wedding Awards 2026 de Mariages.net\", sizes: '240px' })"
+  },
+  "badge-1001-salles": {
+    "nom": "badge-1001-salles",
+    "source": "recu/hebergements-charme-2-15.png",
+    "role": "logo",
+    "alt": "Recommandé par 1001 Salles",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "558ead5f4519b725",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "badge-1001-salles-240.webp",
+      "badge-1001-salles-480.webp"
+    ],
+    "poids": {
+      "badge-1001-salles-240.webp": 8382,
+      "badge-1001-salles-480.webp": 17280
+    },
+    "media": "c.media({ nom: 'badge-1001-salles', alt: \"Recommandé par 1001 Salles\", sizes: '240px' })"
+  },
+  "badge-superhost": {
+    "nom": "badge-superhost",
+    "source": "recu/chateau-mariage-reception-rhone-2.jpg",
+    "role": "logo",
+    "alt": "Airbnb Superhost et Booking.com 9,8 sur 10",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7e47659c6b81a509",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "badge-superhost-240.webp",
+      "badge-superhost-480.webp"
+    ],
+    "poids": {
+      "badge-superhost-240.webp": 6406,
+      "badge-superhost-480.webp": 11970
+    },
+    "media": "c.media({ nom: 'badge-superhost', alt: \"Airbnb Superhost et Booking.com 9,8 sur 10\", sizes: '240px' })"
+  },
+  "badge-mille-et-une-listes": {
+    "nom": "badge-mille-et-une-listes",
+    "source": "recu/chateau-mariage-reception-rhone.png",
+    "role": "logo",
+    "alt": "Recommandé par Mille et une listes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "24fbc1ffd03d5e2f",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "badge-mille-et-une-listes-240.webp",
+      "badge-mille-et-une-listes-480.webp"
+    ],
+    "poids": {
+      "badge-mille-et-une-listes-240.webp": 11542,
+      "badge-mille-et-une-listes-480.webp": 26258
+    },
+    "media": "c.media({ nom: 'badge-mille-et-une-listes', alt: \"Recommandé par Mille et une listes\", sizes: '240px' })"
+  },
+  "badge-ancv": {
+    "nom": "badge-ancv",
+    "source": "recu/logo-2.png",
+    "role": "logo",
+    "alt": "Chèques-Vacances ANCV acceptés",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1ae6ee7aa8993f4c",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "badge-ancv-240.webp",
+      "badge-ancv-480.webp"
+    ],
+    "poids": {
+      "badge-ancv-240.webp": 5532,
+      "badge-ancv-480.webp": 12768
+    },
+    "media": "c.media({ nom: 'badge-ancv', alt: \"Chèques-Vacances ANCV acceptés\", sizes: '240px' })"
+  },
+  "badge-zankyou": {
+    "nom": "badge-zankyou",
+    "source": "recu/mariages-evenements-proximite-lyon-3.png",
+    "role": "logo",
+    "alt": "Publié sur Zankyou Weddings",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f5be67d6beb200f8",
+    "ratio": null,
+    "largeurs": [
+      240
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "badge-zankyou-240.webp"
+    ],
+    "poids": {
+      "badge-zankyou-240.webp": 10926
+    },
+    "media": "c.media({ nom: 'badge-zankyou', alt: \"Publié sur Zankyou Weddings\", sizes: '240px' })"
+  },
+  "chateau-pres": {
+    "nom": "chateau-pres",
+    "source": "recu/vue-chateau-drone.jpg",
+    "role": "section-fond",
+    "alt": "Le domaine de Laforest dans ses prairies, vu de loin par drone",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "9b699efb48a9b45c",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 51%"
+    },
+    "cadrage": "52% 76%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 99.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.65,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 857,
+      "source": [
+        2000,
+        1273
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "chateau-pres-640.webp",
+      "chateau-pres-1280.webp",
+      "chateau-pres-1920.webp",
+      "chateau-pres-mobile-640.webp",
+      "chateau-pres-mobile-1080.webp"
+    ],
+    "poids": {
+      "chateau-pres-640.webp": 29158,
+      "chateau-pres-1280.webp": 90932,
+      "chateau-pres-1920.webp": 160426,
+      "chateau-pres-mobile-640.webp": 77718,
+      "chateau-pres-mobile-1080.webp": 156400
+    },
+    "media": "c.media({ nom: 'chateau-pres', alt: \"Le domaine de Laforest dans ses prairies, vu de loin par drone\", cadrage: '52% 76%', cadrageMobile: '50% 51%', sizes: '100vw' })"
+  },
+  "carte-1898": {
+    "nom": "carte-1898",
+    "source": "recu/emplacement-5.png",
+    "role": "vignette",
+    "alt": "Le château de la Forest en 1898, photographie ancienne (figure 150)",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5670fe7c4947877b",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "47% 62%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 98.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1369
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-1898-640.webp",
+      "carte-1898-1280.webp"
+    ],
+    "poids": {
+      "carte-1898-640.webp": 28606,
+      "carte-1898-1280.webp": 79944
+    },
+    "media": "c.media({ nom: 'carte-1898', alt: \"Le château de la Forest en 1898, photographie ancienne (figure 150)\", cadrage: '47% 62%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "dessin-1898": {
+    "nom": "dessin-1898",
+    "source": "recu/esquisse-20chateau-20de-20laforest.jpg",
+    "role": "vignette",
+    "alt": "Château de la Forest en 1898, dessin de Mathilde Ovize",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7e6378bb5e038932",
+    "ratio": "2:1",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 93.8,
+      "h": 71.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 660,
+      "height": 330,
+      "source": [
+        660,
+        333
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "660 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "dessin-1898-640.webp"
+    ],
+    "poids": {
+      "dessin-1898-640.webp": 48526
+    },
+    "media": "c.media({ nom: 'dessin-1898', alt: \"Château de la Forest en 1898, dessin de Mathilde Ovize\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 1' })"
+  },
+  "carte-postale": {
+    "nom": "carte-postale",
+    "source": "recu/emplacement-3.png",
+    "role": "vignette",
+    "alt": "Carte postale ancienne : Bourg-de-Thizy, château de la Forêt",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1de2bf6979091e1b",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "40% 40%",
+    "sujet": {
+      "x": 3.3,
+      "y": 0,
+      "l": 96.7,
+      "h": 95.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1900,
+      "height": 1425,
+      "source": [
+        2000,
+        1425
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carte-postale-640.webp",
+      "carte-postale-1280.webp"
+    ],
+    "poids": {
+      "carte-postale-640.webp": 46840,
+      "carte-postale-1280.webp": 203738
+    },
+    "media": "c.media({ nom: 'carte-postale', alt: \"Carte postale ancienne : Bourg-de-Thizy, château de la Forêt\", cadrage: '40% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "douve-ancienne": {
+    "nom": "douve-ancienne",
+    "source": "recu/emplacement.png",
+    "role": "portrait",
+    "alt": "Photographie ancienne de la douve longée par un mur de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3630f3f25ef0fe3a",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "douve-ancienne-640.webp",
+      "douve-ancienne-960.webp"
+    ],
+    "poids": {
+      "douve-ancienne-640.webp": 76860,
+      "douve-ancienne-960.webp": 151834
+    },
+    "media": "c.media({ nom: 'douve-ancienne', alt: \"Photographie ancienne de la douve longée par un mur de pierre\", cadrage: '49% 51%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "gravure": {
+    "nom": "gravure",
+    "source": "recu/emplacement-4.jpg",
+    "role": "portrait",
+    "alt": "Gravure ancienne du château derrière les arbres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5e8431190a717139",
+    "ratio": "3:4",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "48% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 3.1,
+      "l": 83.3,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gravure-640.webp"
+    ],
+    "poids": {
+      "gravure-640.webp": 129452
+    },
+    "media": "c.media({ nom: 'gravure', alt: \"Gravure ancienne du château derrière les arbres\", cadrage: '48% 44%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '3 / 4' })"
+  },
+  "bouche-a-feu": {
+    "nom": "bouche-a-feu",
+    "source": "recu/bouche-feu-xve-chateau.jpg",
+    "role": "galerie",
+    "alt": "Une bouche à feu du XVe siècle percée dans un mur de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bc5cca16ee4c06b1",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "49% 53%",
+    "sujet": {
+      "x": 9.4,
+      "y": 33.3,
+      "l": 46.9,
+      "h": 37.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "bouche-a-feu-640.webp",
+      "bouche-a-feu-1280.webp"
+    ],
+    "poids": {
+      "bouche-a-feu-640.webp": 113282,
+      "bouche-a-feu-1280.webp": 338682
+    },
+    "media": "c.media({ nom: 'bouche-a-feu', alt: \"Une bouche à feu du XVe siècle percée dans un mur de pierre\", cadrage: '49% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "fontaine-tour": {
+    "nom": "fontaine-tour",
+    "source": "recu/mariages-evenementiels-6.jpg",
+    "role": "portrait",
+    "alt": "La fontaine du parc, une tour en pierre derrière la haie",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2062c938d9529ac0",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "60% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 40.6,
+      "l": 95.6,
+      "h": 53.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.9,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "fontaine-tour-640.webp",
+      "fontaine-tour-960.webp"
+    ],
+    "poids": {
+      "fontaine-tour-640.webp": 64704,
+      "fontaine-tour-960.webp": 125646
+    },
+    "media": "c.media({ nom: 'fontaine-tour', alt: \"La fontaine du parc, une tour en pierre derrière la haie\", cadrage: '60% 50%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "allee-fontaine": {
+    "nom": "allee-fontaine",
+    "source": "recu/mariages-evenementiels-2.jpg",
+    "role": "portrait",
+    "alt": "L'allée vers la fontaine et la vallée, buis taillés de part et d'autre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e9605547df20aea2",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "53% 48%"
+    },
+    "cadrage": "53% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 3.1,
+      "l": 95.6,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "allee-fontaine-640.webp",
+      "allee-fontaine-960.webp",
+      "allee-fontaine-mobile-640.webp",
+      "allee-fontaine-mobile-1080.webp"
+    ],
+    "poids": {
+      "allee-fontaine-640.webp": 73338,
+      "allee-fontaine-960.webp": 149362,
+      "allee-fontaine-mobile-640.webp": 72828,
+      "allee-fontaine-mobile-1080.webp": 182668
+    },
+    "media": "c.media({ nom: 'allee-fontaine', alt: \"L'allée vers la fontaine et la vallée, buis taillés de part et d'autre\", cadrage: '53% 57%', cadrageMobile: '53% 48%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "arche-ceremonie": {
+    "nom": "arche-ceremonie",
+    "source": "recu/ceremonie-laique-reception-mariage.jpg",
+    "role": "galerie",
+    "alt": "Arche de cérémonie laïque fleurie, voilage blanc, vue sur les bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "0a891eeee01fcb10",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 22.7,
+      "l": 96.9,
+      "h": 72.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1335
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "arche-ceremonie-640.webp",
+      "arche-ceremonie-1280.webp",
+      "arche-ceremonie-1920.webp"
+    ],
+    "poids": {
+      "arche-ceremonie-640.webp": 22134,
+      "arche-ceremonie-1280.webp": 57814,
+      "arche-ceremonie-1920.webp": 95432
+    },
+    "media": "c.media({ nom: 'arche-ceremonie', alt: \"Arche de cérémonie laïque fleurie, voilage blanc, vue sur les bois\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "centre-de-table": {
+    "nom": "centre-de-table",
+    "source": "recu/chateau-laforest-3.jpg",
+    "role": "galerie",
+    "alt": "Centre de table fleuri et bougies sous la charpente",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "7e892361058aa0ef",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 91
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1334
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "centre-de-table-640.webp",
+      "centre-de-table-1280.webp"
+    ],
+    "poids": {
+      "centre-de-table-640.webp": 40002,
+      "centre-de-table-1280.webp": 101820
+    },
+    "media": "c.media({ nom: 'centre-de-table', alt: \"Centre de table fleuri et bougies sous la charpente\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "love-pierre": {
+    "nom": "love-pierre",
+    "source": "recu/mariages-evenements-proximite-lyon.jpg",
+    "role": "galerie",
+    "alt": "Lettres LOVE posées dans une niche du mur de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ed5968b0928877ac",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "52% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "love-pierre-640.webp",
+      "love-pierre-1280.webp"
+    ],
+    "poids": {
+      "love-pierre-640.webp": 92072,
+      "love-pierre-1280.webp": 293488
+    },
+    "media": "c.media({ nom: 'love-pierre', alt: \"Lettres LOVE posées dans une niche du mur de pierre\", cadrage: '52% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "bouquet-fenetre": {
+    "nom": "bouquet-fenetre",
+    "source": "recu/mariages-evenementiels-4.jpg",
+    "role": "portrait",
+    "alt": "Bouquet blanc dans un vase, à contre-jour",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "73b76c72a7e9e6c7",
+    "ratio": "2:3",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "48% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "bouquet-fenetre-640.webp"
+    ],
+    "poids": {
+      "bouquet-fenetre-640.webp": 40280
+    },
+    "media": "c.media({ nom: 'bouquet-fenetre', alt: \"Bouquet blanc dans un vase, à contre-jour\", cadrage: '48% 56%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "alliances": {
+    "nom": "alliances",
+    "source": "recu/mariages-evenementiels-5.jpg",
+    "role": "portrait",
+    "alt": "Les alliances posées près d'un vase de roses",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "82b2e6609f1b2437",
+    "ratio": "2:3",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "53% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "alliances-640.webp"
+    ],
+    "poids": {
+      "alliances-640.webp": 57506
+    },
+    "media": "c.media({ nom: 'alliances', alt: \"Les alliances posées près d'un vase de roses\", cadrage: '53% 53%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "robe-pierre": {
+    "nom": "robe-pierre",
+    "source": "recu/mariages-evenementiels-9.jpg",
+    "role": "portrait",
+    "alt": "Une robe de mariée suspendue contre la pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f199fbd17aa24037",
+    "ratio": "2:3",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "42% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "robe-pierre-640.webp"
+    ],
+    "poids": {
+      "robe-pierre-640.webp": 40476
+    },
+    "media": "c.media({ nom: 'robe-pierre', alt: \"Une robe de mariée suspendue contre la pierre\", cadrage: '42% 49%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "tour-jardin": {
+    "nom": "tour-jardin",
+    "source": "recu/mariages-evenementiels-7.jpg",
+    "role": "portrait",
+    "alt": "Tour en pierre derrière la grille du jardin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6b2b0ba12e6fc9b9",
+    "ratio": "2:3",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "45% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.6,
+      "h": 90.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tour-jardin-640.webp"
+    ],
+    "poids": {
+      "tour-jardin-640.webp": 131252
+    },
+    "media": "c.media({ nom: 'tour-jardin', alt: \"Tour en pierre derrière la grille du jardin\", cadrage: '45% 53%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "tour-aube": {
+    "nom": "tour-aube",
+    "source": "recu/hebergements-haut-gamme-pleine.jpg",
+    "role": "section-fond",
+    "alt": "Une tour au lever du jour, la vapeur du jacuzzi au-dessus de la vallée",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "f2a47a19dfca8ccd",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "30% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "droite",
+    "recadrage": {
+      "left": 0,
+      "top": 245,
+      "width": 2000,
+      "height": 1250,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tour-aube-640.webp",
+      "tour-aube-1280.webp",
+      "tour-aube-1920.webp",
+      "tour-aube-mobile-640.webp",
+      "tour-aube-mobile-1080.webp"
+    ],
+    "poids": {
+      "tour-aube-640.webp": 49984,
+      "tour-aube-1280.webp": 188748,
+      "tour-aube-1920.webp": 287340,
+      "tour-aube-mobile-640.webp": 103720,
+      "tour-aube-mobile-1080.webp": 209384
+    },
+    "media": "c.media({ nom: 'tour-aube', alt: \"Une tour au lever du jour, la vapeur du jacuzzi au-dessus de la vallée\", cadrage: '30% 50%', cadrageMobile: '50% 58%', sizes: '100vw' })"
+  },
+  "jacuzzi-nuit": {
+    "nom": "jacuzzi-nuit",
+    "source": "recu/tour-jalisco-3.jpg",
+    "role": "portrait",
+    "alt": "Le jacuzzi éclairé la nuit au pied de la tour",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "49695c668408aa91",
+    "ratio": "9:16",
+    "largeurs": [
+      480,
+      720
+    ],
+    "mobile": null,
+    "cadrage": "48% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 88.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 357,
+      "width": 924,
+      "height": 1643,
+      "source": [
+        924,
+        2000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "924 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "jacuzzi-nuit-480.webp",
+      "jacuzzi-nuit-720.webp"
+    ],
+    "poids": {
+      "jacuzzi-nuit-480.webp": 31748,
+      "jacuzzi-nuit-720.webp": 50756
+    },
+    "media": "c.media({ nom: 'jacuzzi-nuit', alt: \"Le jacuzzi éclairé la nuit au pied de la tour\", cadrage: '48% 43%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '9 / 16' })"
+  },
+  "interrupteur": {
+    "nom": "interrupteur",
+    "source": "recu/tour-jalisco.jpg",
+    "role": "vignette",
+    "alt": "Interrupteur ancien en porcelaine sur un mur de pierre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3506f05ed1232177",
+    "ratio": "4:3",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "44% 39%",
+    "sujet": {
+      "x": 6.3,
+      "y": 20.8,
+      "l": 93.7,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "interrupteur-640.webp"
+    ],
+    "poids": {
+      "interrupteur-640.webp": 101934
+    },
+    "media": "c.media({ nom: 'interrupteur', alt: \"Interrupteur ancien en porcelaine sur un mur de pierre\", cadrage: '44% 39%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "tour-bois": {
+    "nom": "tour-bois",
+    "source": "recu/tour-chrystal-2.jpg",
+    "role": "portrait",
+    "alt": "Une tour dans le parc, sous les grands arbres",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "314cbfddbf8f37dd",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "51% 45%",
+    "sujet": {
+      "x": 4.4,
+      "y": 12.5,
+      "l": 91,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tour-bois-640.webp",
+      "tour-bois-960.webp",
+      "tour-bois-mobile-640.webp",
+      "tour-bois-mobile-1080.webp"
+    ],
+    "poids": {
+      "tour-bois-640.webp": 95418,
+      "tour-bois-960.webp": 182508,
+      "tour-bois-mobile-640.webp": 105296,
+      "tour-bois-mobile-1080.webp": 236182
+    },
+    "media": "c.media({ nom: 'tour-bois', alt: \"Une tour dans le parc, sous les grands arbres\", cadrage: '51% 45%', cadrageMobile: '50% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "jappeloup-cuisine": {
+    "nom": "jappeloup-cuisine",
+    "source": "recu/cuisine.jpg",
+    "role": "galerie",
+    "alt": "Grande cuisine équipée et table pour une tablée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c7dda6d14e6e165a",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "55% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "jappeloup-cuisine-640.webp",
+      "jappeloup-cuisine-1280.webp"
+    ],
+    "poids": {
+      "jappeloup-cuisine-640.webp": 35200,
+      "jappeloup-cuisine-1280.webp": 182012
+    },
+    "media": "c.media({ nom: 'jappeloup-cuisine', alt: \"Grande cuisine équipée et table pour une tablée\", cadrage: '55% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "quidam-cuisine": {
+    "nom": "quidam-cuisine",
+    "source": "recu/cuisine-quidam.jpg",
+    "role": "galerie",
+    "alt": "La cuisine du Quidam et sa table",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "be5783ebfa9b0e27",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "39% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "quidam-cuisine-640.webp",
+      "quidam-cuisine-1280.webp"
+    ],
+    "poids": {
+      "quidam-cuisine-640.webp": 38448,
+      "quidam-cuisine-1280.webp": 156298
+    },
+    "media": "c.media({ nom: 'quidam-cuisine', alt: \"La cuisine du Quidam et sa table\", cadrage: '39% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "quito-salon": {
+    "nom": "quito-salon",
+    "source": "recu/quito-salon.jpg",
+    "role": "galerie",
+    "alt": "Le salon du Quito, canapé et poutres",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4c3dee2acc68660a",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 192,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "quito-salon-640.webp",
+      "quito-salon-1280.webp"
+    ],
+    "poids": {
+      "quito-salon-640.webp": 21228,
+      "quito-salon-1280.webp": 53672
+    },
+    "media": "c.media({ nom: 'quito-salon', alt: \"Le salon du Quito, canapé et poutres\", cadrage: '50% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "salle-de-douche": {
+    "nom": "salle-de-douche",
+    "source": "recu/3-hebergements-charme-proche.jpg",
+    "role": "galerie",
+    "alt": "Salle de douche lumineuse, carrelage clair",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "2b1231f048a2907f",
+    "ratio": "3:2",
+    "largeurs": [
+      640
+    ],
+    "mobile": null,
+    "cadrage": "54% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 2,
+      "top": 0,
+      "width": 1998,
+      "height": 1332,
+      "source": [
+        2000,
+        1332
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-de-douche-640.webp"
+    ],
+    "poids": {
+      "salle-de-douche-640.webp": 19974
+    },
+    "media": "c.media({ nom: 'salle-de-douche', alt: \"Salle de douche lumineuse, carrelage clair\", cadrage: '54% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "jardin-pergola": {
+    "nom": "jardin-pergola",
+    "source": "recu/hebergements-haut-gamme-pleine-2.jpg",
+    "role": "galerie",
+    "alt": "Un jardin d'hébergement, pergola et bains de soleil",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b6848a879b14eef7",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 79.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "jardin-pergola-640.webp",
+      "jardin-pergola-1280.webp"
+    ],
+    "poids": {
+      "jardin-pergola-640.webp": 103224,
+      "jardin-pergola-1280.webp": 305634
+    },
+    "media": "c.media({ nom: 'jardin-pergola', alt: \"Un jardin d'hébergement, pergola et bains de soleil\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "facade-soleil": {
+    "nom": "facade-soleil",
+    "source": "recu/mariages-evenementiels-3.jpg",
+    "role": "portrait",
+    "alt": "La façade blanche du château et son perron, dans le soleil du soir",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "76a32bc3c4071d89",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "59% 42%"
+    },
+    "cadrage": "59% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.6,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "facade-soleil-640.webp",
+      "facade-soleil-960.webp",
+      "facade-soleil-mobile-640.webp",
+      "facade-soleil-mobile-1080.webp"
+    ],
+    "poids": {
+      "facade-soleil-640.webp": 99498,
+      "facade-soleil-960.webp": 205730,
+      "facade-soleil-mobile-640.webp": 76572,
+      "facade-soleil-mobile-1080.webp": 188020
+    },
+    "media": "c.media({ nom: 'facade-soleil', alt: \"La façade blanche du château et son perron, dans le soleil du soir\", cadrage: '59% 41%', cadrageMobile: '59% 42%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "grok/panier-matin": {
+    "nom": "grok/panier-matin",
+    "source": "recu/grok/panier-matin.jpg",
+    "role": "vignette",
+    "alt": "Panier du petit-déjeuner posé sur une marche de pierre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "fe7a89cf3e3c0487",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 37%",
+    "sujet": {
+      "x": 3.2,
+      "y": 0,
+      "l": 96.8,
+      "h": 63.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 113,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/panier-matin-640.webp",
+      "grok/panier-matin-1280.webp"
+    ],
+    "poids": {
+      "grok/panier-matin-640.webp": 66752,
+      "grok/panier-matin-1280.webp": 182438
+    },
+    "media": "c.media({ nom: 'grok/panier-matin', alt: \"Panier du petit-déjeuner posé sur une marche de pierre\", cadrage: '50% 37%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/sauna-infrarouge": {
+    "nom": "grok/sauna-infrarouge",
+    "source": "recu/grok/sauna-infrarouge.jpg",
+    "role": "vignette",
+    "alt": "Cabine de sauna en bois, lumière chaude",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1f6879734aebac6e",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "47% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/sauna-infrarouge-640.webp",
+      "grok/sauna-infrarouge-1280.webp"
+    ],
+    "poids": {
+      "grok/sauna-infrarouge-640.webp": 29086,
+      "grok/sauna-infrarouge-1280.webp": 94248
+    },
+    "media": "c.media({ nom: 'grok/sauna-infrarouge', alt: \"Cabine de sauna en bois, lumière chaude\", cadrage: '47% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/verre-beaujolais": {
+    "nom": "grok/verre-beaujolais",
+    "source": "recu/grok/verre-beaujolais.jpg",
+    "role": "vignette",
+    "alt": "Verre de vin rouge sur un rebord de pierre au crépuscule",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f4be4d4bef67b504",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 39%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 61,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/verre-beaujolais-640.webp",
+      "grok/verre-beaujolais-1280.webp"
+    ],
+    "poids": {
+      "grok/verre-beaujolais-640.webp": 34570,
+      "grok/verre-beaujolais-1280.webp": 95612
+    },
+    "media": "c.media({ nom: 'grok/verre-beaujolais', alt: \"Verre de vin rouge sur un rebord de pierre au crépuscule\", cadrage: '50% 39%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  }
+}

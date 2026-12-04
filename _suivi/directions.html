@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laforest · trois directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;600&family=Marcellus&family=Jost:wght@400;500&family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE : planche de travail d'un directeur artistique, claire et dense.
+   IDEA : trois échantillons posés côte à côte comme des cartons de nuancier.
+   PICTURE : chaque carton est une mini page d'accueil dans sa palette.
+   COLOUR and TYPE : neutre gris chaud pour la planche, chaque carton porte sa direction.
+   LAYOUT : trois colonnes sur grand écran, une sur téléphone. */
+:root{color-scheme:light;--bg:#ecebe7;--ink:#1a1a18}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{padding:32px max(5vw,16px) 8px}
+header h1{font:600 28px/1.15 "Hanken Grotesk",sans-serif;margin:0 0 6px}
+header p{margin:0;max-width:70ch;color:#4a4943}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:24px max(5vw,16px) 48px}
+@media(max-width:1100px){.grid{grid-template-columns:minmax(0,1fr)}}
+.d{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.06),0 10px 30px -18px rgba(0,0,0,.3);display:flex;flex-direction:column}
+.hero{padding:28px 24px 26px;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px}
+.hero .t{margin:0}
+.hero .s{margin:0;font-size:15px;max-width:34ch}
+.btn{align-self:flex-start;padding:11px 18px;border-radius:999px;font-weight:600;font-size:14px}
+.sw{display:grid;grid-template-columns:repeat(4,1fr)}
+.sw div{padding:10px 8px 9px;font-size:12px;line-height:1.3;min-height:64px}
+.sw b{display:block;font-weight:600}
+.body{padding:18px 22px 22px;font-size:15px;display:grid;gap:12px}
+.body h3{margin:0;font-size:13px;font-weight:600;color:#6b6a63}
+.body p,.body ol{margin:0}
+.body ol{padding-left:20px}
+.moment{border-left:3px solid currentColor;padding:6px 0 6px 12px}
+.reco{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:#1a1a18;color:#fff;margin-bottom:4px}
+.foot{padding:0 max(5vw,16px) 40px;color:#4a4943;max-width:90ch}
+/* A */
+.a .hero{background:#E9E4DA;color:#1B1A17}
+.a .t{font:400 46px/1.02 "Gloock",serif}
+.a .btn{background:#7A2430;color:#fff}
+.a .moment{color:#7A2430}
+/* B */
+.b .hero{background:#0F151E;color:#EEE7DC;background-image:radial-gradient(120% 70% at 70% 110%,rgba(111,214,203,.35),transparent 60%)}
+.b .t{font:400 40px/1.05 "Marcellus",serif;text-transform:uppercase;letter-spacing:.04em}
+.b .btn{background:#6FD6CB;color:#0F151E}
+.b .moment{color:#1d7f76}
+/* C */
+.c .hero{background:#2F4A2C;color:#fff}
+.c .t{font:400 50px/1 "Instrument Serif",serif}
+.c .t em{font-style:italic}
+.c .btn{background:#A8441F;color:#fff}
+.c .hero,.c .body{font-family:"Instrument Sans",sans-serif}
+.c .moment{color:#A8441F}
+.b .body{font-family:"Jost",sans-serif}
+</style>
+</head>
+<body>
+<header>
+<h1>Château de Laforest : trois directions</h1>
+<p>Chaque carton montre la palette (contraste du texte des boutons mesuré), les polices, le plan de l'accueil et le moment de l'accueil. Les trois gardent le même périmètre et le même soin sur les pages intérieures.</p>
+</header>
+<main class="grid">
+
+<article class="d a">
+<div class="hero">
+<span class="reco">Recommandée</span>
+<p class="t">Le Château de Laforest</p>
+<p class="s">Recevoir et dormir dans un domaine de 40 ha du Beaujolais Vert, à 50 minutes de Lyon.</p>
+<span class="btn">Demander une date</span>
+</div>
+<div class="sw">
+<div style="background:#E9E4DA;color:#1B1A17"><b>Pierre</b>#E9E4DA fond</div>
+<div style="background:#1E2B24;color:#E9E4DA"><b>Cèdre</b>#1E2B24 bandes</div>
+<div style="background:#7A2430;color:#fff"><b>Gamay</b>#7A2430 · 9,9:1</div>
+<div style="background:#1B1A17;color:#E9E4DA"><b>Encre</b>#1B1A17 · 13,7:1</div>
+</div>
+<div class="body">
+<h3>A · Les pierres du fort · clair, pierre et cèdre</h3>
+<p>Gloock pour les titres, unis, très grands ; Hanken Grotesk pour le texte. Fond pierre grise et chaude, bandes vert cèdre pour l'ouverture des sections fortes et l'appel final.</p>
+<p class="moment"><b>Moment (recomposition).</b> Le visiteur fait défiler et les pierres de l'ancien château-fort se détachent une à une, au rythme de cinq dates (Xe siècle, 1325, 1498, la place forte détruite, aujourd'hui), pour bâtir les deux tours et leur douve. Il comprend que les tours où l'on dort aujourd'hui, jacuzzi privatif en terrasse, sont faites des pierres du fort. Il peut ensuite choisir sa tour, dès 175 €.</p>
+<p>Téléphone : la même scène en plein écran, les dates sous le dessin. Remplace le bloc « histoire ».</p>
+<h3>Plan de l'accueil</h3>
+<ol><li>Ouverture : vue du château par drone, plein cadre</li><li>Deux portes : recevoir ou dormir</li><li>Le moment : les pierres deviennent les tours</li><li>Les deux tours : jacuzzi, sauna, panier du matin, prix</li><li>Recevoir : cuvage, grande entrée de 12 m, pressoir ; 150 ou 75 invités selon la saison</li><li>Les trois maisons, de 2 à 15 personnes</li><li>Preuves : Wedding Awards 2023 et 2025, 1001 Salles</li><li>Accès dessiné depuis Lyon, Roanne, le lac des Sapins</li><li>Appel final et carte cadeau</li></ol>
+<p>Petites animations : cèdres qui ondulent, douve qui se remplit, panier qui descend au pied de la tour, compteur d'invités qui bascule selon la saison, route qui se trace depuis Lyon. Favorite la plus proche par le niveau : Château Haut-Piquat.</p>
+</div>
+</article>
+
+<article class="d b">
+<div class="hero">
+<span class="reco" style="background:#6FD6CB;color:#0F151E">Contre-pied</span>
+<p class="t">Une nuit à Laforest</p>
+<p class="s">Deux tours du XVIe, un jacuzzi sous les étoiles, un panier au pied de la porte le matin.</p>
+<span class="btn">Réserver une tour</span>
+</div>
+<div class="sw">
+<div style="background:#0F151E;color:#EEE7DC"><b>Nuit</b>#0F151E fond</div>
+<div style="background:#EDE5D8;color:#1B1A17"><b>Pierre</b>#EDE5D8 utiles</div>
+<div style="background:#6FD6CB;color:#0F151E"><b>Eau</b>#6FD6CB · 10,6:1</div>
+<div style="background:#EEE7DC;color:#0F151E"><b>Lune</b>#EEE7DC · 14,9:1</div>
+</div>
+<div class="body">
+<h3>B · Nuit au domaine · sombre, contre-pied des trois dernières</h3>
+<p>Marcellus en capitales gravées pour les titres, Jost pour le texte. Nuit dominante ; tarifs, maisons, accès et contact en sections pierre claire ; la couleur de l'eau éclairée pour les boutons.</p>
+<p class="moment"><b>Moment (matière vivante, WebGL).</b> Le visiteur effleure l'eau du jacuzzi au sommet de la tour : des ronds s'écartent, la vapeur monte sous les étoiles. Il comprend ce qu'offre une nuit dans une tour (jacuzzi privatif 24 h sur 24, sauna Full Spectrum, panier du petit-déjeuner livré au pied de la tour, dès 175 €). Il peut ensuite choisir Jalisco ou Chrystal et sa date.</p>
+<p>Téléphone : l'eau répond au doigt, plein écran. Remplace le bloc « chambres insolites ».</p>
+<h3>Plan de l'accueil</h3>
+<ol><li>Ouverture : le château au crépuscule, grand titre en capitales</li><li>Le moment : l'eau de la tour</li><li>Les deux tours, côte à côte, prix</li><li>Les grandes tablées : la réception et ses saisons (fond pierre)</li><li>Le ciel étoilé du pressoir</li><li>Les maisons (fond pierre)</li><li>Preuves et accès</li><li>Appel final</li></ol>
+<p>Petites animations : étoiles qui s'allument au défilement, lanterne qui suit le pointeur dans le cuvage, vapeur sur les cartes des tours. Favorite la plus proche : Ice Attitude.</p>
+</div>
+</article>
+
+<article class="d c">
+<div class="hero">
+<span class="reco" style="background:#fff;color:#2F4A2C">Outil d'abord</span>
+<p class="t">Votre jour <em>au domaine</em></p>
+<p class="s">40 hectares, un parc clos sous les cèdres, cinq maisons pour loger vos proches.</p>
+<span class="btn">Composer ma date</span>
+</div>
+<div class="sw">
+<div style="background:#fff;color:#1C2A1A"><b>Chaux</b>#FFFFFF fond</div>
+<div style="background:#2F4A2C;color:#fff"><b>Prairie</b>#2F4A2C · 9,8:1</div>
+<div style="background:#A8441F;color:#fff"><b>Tuile</b>#A8441F · 6,0:1</div>
+<div style="background:#1C2A1A;color:#fff"><b>Sous-bois</b>#1C2A1A · 15:1</div>
+</div>
+<div class="body">
+<h3>C · Le domaine en grand · blanc franc et prairie</h3>
+<p>Instrument Serif, romain et italique mêlés sur l'ouverture seulement ; Instrument Sans pour le texte. Blanc franc, sections prairie, la tuile pour les boutons.</p>
+<p class="moment"><b>Moment (l'outil utile).</b> Le visiteur choisit son mois et son nombre d'invités sur un grand plan dessiné du domaine vu du ciel : les espaces ouverts s'allument (fontaine, cuvage, grande entrée, pressoir) et les cinq hébergements se remplissent. Il comprend ce que le domaine offre selon la saison (150 invités de mi-avril à fin octobre, 75 l'hiver, 33 couchages sur place). Il peut ensuite envoyer sa demande, déjà remplie.</p>
+<p>Téléphone : le plan en plein écran, mois et invités dessous. Remplace le bloc « espaces et capacités ».</p>
+<h3>Plan de l'accueil</h3>
+<ol><li>Ouverture : le domaine dessiné, déjà vivant (cèdres, douve)</li><li>Le moment : votre jour au domaine</li><li>Dormir : tours et maisons en grandes cartes</li><li>L'histoire en cinq dates</li><li>Preuves</li><li>Accès et appel final</li></ol>
+<p>Petites animations : invités qui prennent place, tours qui s'éclairent, saisons qui changent la couleur du parc. Favorite la plus proche : Efficience Triathlon (l'outil comme spectacle).</p>
+</div>
+</article>
+
+</main>
+<p class="foot">Périmètre recommandé pour la v1 : accueil, Le Château, Mariages et réception, Hébergements, Carte cadeau (achat simulé), Contact, et la 404. Mentions légales en texte simple dans le pied de page.</p>
+</body>
+</html>

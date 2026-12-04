@@ -1,0 +1,15 @@
+{
+  "nom": "Château de Laforest",
+  "adresse": "https://chateaudelaforest-maquette.vercel.app",
+  "siteActuel": "www.chateaudelaforest.com",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "le-chateau", "mariages-reception", "hebergements", "carte-cadeau", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "demande" },
+  "couleurs": { "fond": "#E9E4DA", "texte": "#1B1A17", "voile": "#1E2B24", "theme": "#E9E4DA", "ouverture": "#1E2B24", "menu": "#1E2B24" },
+  "formeVoile": "rideau",
+  "contact": { "telephone": "06 78 83 19 88", "telephoneLien": "+33678831988", "email": "info@chateaudelaforest.com", "adresse": "Château de Laforest, 69240 Thizy-les-Bourgs" },
+  "polices": ["/assets/polices/gloock-latin-400-normal.woff2", "/assets/polices/hanken-grotesk-latin-400-normal.woff2"],
+  "imagePartage": "accueil-drone-1280.webp",
+  "curseur": false
+}

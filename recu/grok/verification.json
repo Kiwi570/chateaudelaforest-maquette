@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-03T19:23:27.420Z",
+  "plan": "/home/claude/chateaudelaforest-maquette/plan-images.json",
+  "attendus": 3,
+  "recus": 3,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [],
+  "images": [
+    {
+      "nom": "grok/panier-matin",
+      "attendu": "panier-matin.jpg",
+      "fichier": "panier-matin.jpg",
+      "priorite": "conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/sauna-infrarouge",
+      "attendu": "sauna-infrarouge.jpg",
+      "fichier": "sauna-infrarouge.jpg",
+      "priorite": "conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/verre-beaujolais",
+      "attendu": "verre-beaujolais.jpg",
+      "fichier": "verre-beaujolais.jpg",
+      "priorite": "facultative",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

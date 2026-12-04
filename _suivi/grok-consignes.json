@@ -1,0 +1,47 @@
+{
+  "client": "chateaudelaforest",
+  "activite": "hébergement",
+  "direction": "Les pierres du fort",
+  "date": "2026-12-03T19:07:30.030Z",
+  "images": [
+    {
+      "nom": "grok/panier-matin",
+      "fichier": "panier-matin.jpg",
+      "page": "hebergements",
+      "emplacement": "Les tours : le panier du matin",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Close-up still life of a wicker breakfast basket set on an old golden stone doorstep at the foot of a stone tower, containing croissants wrapped in white linen, a small jar of apricot jam, a glass bottle of apple juice and two ceramic cups, dew on the grass beside it, nobody in the frame. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Contemporary editorial hospitality photography, quiet and slow, warm, quiet and timeless mood, palette of warm grey limestone, deep cedar green, burgundy wine red and soft candle gold, soft low morning light with gentle haze, tactile old golden stone, aged oak, linen and wicker, set in a restored country estate in green rolling hills on a mild late-spring morning, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/sauna-infrarouge",
+      "fichier": "sauna-infrarouge.jpg",
+      "page": "hebergements",
+      "emplacement": "Les tours : l'espace bien-être",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Interior of a small empty wooden infrared sauna cabin for two, light cedar wood bench and walls, warm red-amber glow from the heating panels, two folded white towels on the bench, calm and immaculate, nobody in the frame. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Contemporary editorial hospitality photography, quiet and slow, warm, quiet and timeless mood, palette of warm grey limestone, deep cedar green, burgundy wine red and soft candle gold, soft low morning light with gentle haze, tactile old golden stone, aged oak, linen and wicker, set in a restored country estate in green rolling hills on a mild late-spring morning, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/verre-beaujolais",
+      "fichier": "verre-beaujolais.jpg",
+      "page": "hebergements",
+      "emplacement": "Les tours : la carte des boissons",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "facultative",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Close-up still life of a single glass of light red wine and an unlabelled dark bottle on an old stone ledge at dusk, green hills softly out of focus behind, a small candle glowing, calm, nobody in the frame. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Contemporary editorial hospitality photography, quiet and slow, warm, quiet and timeless mood, palette of warm grey limestone, deep cedar green, burgundy wine red and soft candle gold, soft low morning light with gentle haze, tactile old golden stone, aged oak, linen and wicker, set in a restored country estate in green rolling hills on a mild late-spring morning, medium-format look, subtle 35mm film grain, generous negative space, realistic, high detail. No guests, no staff, no bed with someone in it, no famous landmark, no postcard cliché, no room presented as the real establishment, no signage. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

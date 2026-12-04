@@ -1,0 +1,12 @@
+[
+  { "date": "Xe siècle", "texte": { "fr": "Le lieu s'appelle La Foret. C'est un fief du Beaujolais, sur la rive droite de la Trambouze." } },
+  { "date": "1325", "texte": { "fr": "En février, André de la Forest est fait prisonnier à la bataille de Varey." } },
+  { "date": "1498", "texte": { "fr": "Jean Namy acquiert La Forest. Sa famille, originaire de Thizy, la possède pendant plus de deux cents ans." } },
+  { "date": "Siège de Thizy", "texte": { "fr": "Opposé à Henri IV, le sieur Namy de la Forest est enfermé au château." } },
+  { "date": "XVIIe siècle", "texte": { "fr": "L'ancienne place forte est détruite et remplacée par la demeure actuelle. Les deux tours sont bâties avec ses pierres ; une douve les entoure." }, "doc": "douve-ancienne", "legende": { "fr": "La douve et son mur, photographie ancienne" } },
+  { "date": "1700", "texte": { "fr": "Le domaine passe à la famille Beaudesson, puis vers 1750 aux Chesnard de Mauzerand." } },
+  { "date": "1898", "texte": { "fr": "Une photographie montre le château de la Forest au-dessus de sa prairie." }, "doc": "carte-1898", "legende": { "fr": "Bourg-de-Thizy, le château de la Forest en 1898" } },
+  { "date": "Dessins et cartes postales", "texte": { "fr": "Mathilde Ovize le dessine en 1898 ; les cartes postales de Bourg-de-Thizy le montrent sous le nom de château de la Forêt." }, "doc": "dessin-1898", "legende": { "fr": "Château de la Forest en 1898, dessin de Mathilde Ovize" } },
+  { "date": "Quarante ans", "texte": { "fr": "Le château reste inhabité pendant quarante ans." } },
+  { "date": "Aujourd'hui", "texte": { "fr": "Les propriétaires actuels l'acquièrent il y a une quinzaine d'années et le restaurent avec le soutien des Bâtiments de France." } }
+]

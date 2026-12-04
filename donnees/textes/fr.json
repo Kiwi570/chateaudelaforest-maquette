@@ -1,0 +1,490 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Demander une date",
+    "appeler": "Appeler",
+    "sommaire": "Le domaine",
+    "confort": "Nous trouver",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de présentation : formulaires et achats simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Beaujolais Vert · depuis le Xe siècle",
+    "mentions": "Mentions légales et politique de confidentialité : à compléter",
+    "ancv": "Chèques-Vacances ANCV acceptés",
+    "reseaux": "Instagram et Facebook",
+    "credit": "Photographies de mariage : Les Deux Grands"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Château de Laforest : mariages, réceptions et nuits en tour avec jacuzzi, Beaujolais Vert",
+      "description": "Un domaine de 40 hectares près de Lyon : réceptions jusqu'à 150 invités, deux tours avec jacuzzi privatif et sauna, trois maisons de 2 à 15 personnes.",
+      "nav": "Accueil",
+      "partageAlt": "Le château de Laforest vu du ciel, dans les prairies du Beaujolais Vert",
+      "accroche": "Recevoir et dormir au château"
+    },
+    "le-chateau": {
+      "titre": "Le château : dix siècles dans le Beaujolais Vert · Château de Laforest",
+      "description": "Du fief de La Foret au château restauré avec les Bâtiments de France : l'histoire, les tours, la douve et l'emplacement du domaine.",
+      "nav": "Le château",
+      "partageAlt": "Le château de Laforest, ses toits et ses tours dans la prairie",
+      "accroche": "Il était une fois un château"
+    },
+    "mariages-reception": {
+      "titre": "Mariages et réceptions près de Lyon · Château de Laforest",
+      "description": "Jusqu'à 150 invités de mi-avril à fin octobre, 75 l'hiver : cuvage voûté, grande entrée de 12 m, pressoir, parc clos sous les cèdres.",
+      "nav": "Mariages et réception",
+      "partageAlt": "L'allée de la fontaine du château, un jour de mariage",
+      "accroche": "Mariages et réceptions"
+    },
+    "hebergements": {
+      "titre": "Nuits en tour avec jacuzzi et maisons de charme · Château de Laforest",
+      "description": "Deux tours avec jacuzzi privatif et sauna dès 175 €, trois maisons de 2 à 15 personnes dès 79 € la nuit, au cœur d'un domaine de 40 hectares.",
+      "nav": "Hébergements",
+      "partageAlt": "Une tour au lever du jour, la vapeur du jacuzzi au-dessus de la vallée",
+      "accroche": "Dormir au château"
+    },
+    "carte-cadeau": {
+      "titre": "Carte cadeau : une nuit en tour avec jacuzzi · Château de Laforest",
+      "description": "Offrez une expérience avec jacuzzi privatif et sauna : carte de 175 à 300 €, avec votre message.",
+      "nav": "Carte cadeau",
+      "partageAlt": "Le jacuzzi privatif sur la terrasse d'une tour",
+      "accroche": "Offrir une nuit au château"
+    },
+    "contact": {
+      "titre": "Contact et accès · Château de Laforest, Thizy-les-Bourgs",
+      "description": "Une date à demander, une visite, une question : 06 78 83 19 88, info@chateaudelaforest.com, à 50 minutes de Lyon.",
+      "nav": "Contact",
+      "partageAlt": "La façade du château dans le soleil du soir",
+      "accroche": "Nous écrire"
+    },
+    "404": {
+      "titre": "Page introuvable · Château de Laforest",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Égaré dans le parc"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "titre1": "Le Château",
+      "titre2": "de Laforest",
+      "texte": "Recevoir et dormir dans un domaine de 40 hectares du Beaujolais Vert, à 50 minutes de Lyon.",
+      "action": "Demander une date",
+      "action2": "Réserver une nuit",
+      "info": "Réceptions jusqu'à 150 invités · Nuit en tour dès 175 €",
+      "alt": "Le château de Laforest vu du ciel, au milieu des prairies du Beaujolais Vert"
+    },
+    "portes": {
+      "titre": "Recevoir ou dormir",
+      "recevoir": {
+        "titre": "Recevoir",
+        "f1": "Jusqu'à 150 invités, de mi-avril à fin octobre",
+        "f2": "Cuvage voûté, grande entrée de 12 m sous charpente",
+        "f3": "Un parc clos de murs, sous les cèdres",
+        "lien": "Mariages et réception",
+        "alt": "Tables rondes dressées pour un mariage sous la charpente et les murs de pierre"
+      },
+      "dormir": {
+        "titre": "Dormir",
+        "f1": "Deux tours avec jacuzzi privatif, jour et nuit",
+        "f2": "Trois maisons, de 2 à 15 personnes",
+        "f3": "Dès 79 € la nuit, ouvert toute l'année",
+        "lien": "Les hébergements",
+        "alt": "Le jacuzzi privatif sur la terrasse dallée, au pied d'une tour en pierre"
+      }
+    },
+    "pierres": {
+      "titre": "Les pierres demeurent",
+      "lien": "Toute l'histoire du château",
+      "e0": {
+        "date": "Xe siècle",
+        "texte": "Le lieu s'appelle La Foret : un fief du Beaujolais, sur la rive droite de la Trambouze."
+      },
+      "e1": {
+        "date": "1325",
+        "texte": "André de la Forest est fait prisonnier à la bataille de Varey."
+      },
+      "e2": {
+        "date": "1498",
+        "texte": "Jean Namy acquiert La Forest. Sa famille, venue de Thizy, la garde plus de deux cents ans."
+      },
+      "e3": {
+        "date": "XVIIe siècle",
+        "texte": "L'ancienne place forte est détruite. La demeure d'aujourd'hui prend sa place."
+      },
+      "e4": {
+        "date": "Deux tours",
+        "texte": "Les deux tours sont bâties avec les pierres de l'ancien château-fort. Une douve les entoure : on y faisait du bateau."
+      },
+      "e5": {
+        "date": "Aujourd'hui",
+        "texte": "Inhabité pendant quarante ans, le château est restauré depuis une quinzaine d'années avec le soutien des Bâtiments de France."
+      }
+    },
+    "tours": {
+      "titre": "Deux tours, une nuit à part",
+      "texte": "Deux chambres d'hôtes dans des tours du XVIe siècle, Jalisco et Chrystal : pierre, chêne et charpentes anciennes, réservées aux adultes et ouvertes toute l'année.",
+      "p1": "Jacuzzi privatif sur la terrasse, en accès libre jour et nuit",
+      "p2": "Sauna Full Spectrum dans l'espace bien-être",
+      "p3": "Un triplex : salon et cuisinette, salle de bains, chambre au dernier niveau avec lit de 180",
+      "p4": "Petit-déjeuner inclus, livré dans un panier au pied de la tour",
+      "prix": "À partir de 175 €",
+      "prixNote": "pour deux personnes",
+      "resa": "Réserver en direct",
+      "lien": "Les tours en détail",
+      "panier": "Le panier du matin arrive au pied de la tour, à l'heure que vous choisissez.",
+      "altChrystal": "La tour Chrystal, pierre blonde et toit pointu, entourée de verdure",
+      "altJalisco": "La tour Jalisco seule dans le parc, face aux collines"
+    },
+    "recevoir": {
+      "titre": "Recevoir sous les voûtes et la charpente",
+      "texte": "L'ancien bâtiment viticole accueille mariages, anniversaires et événements d'entreprise. Il est entièrement accessible aux personnes à mobilité réduite.",
+      "choix": "Choisir la saison",
+      "haute": "Mi-avril à fin octobre",
+      "basse": "Novembre à mi-avril",
+      "invites": "invités au plus",
+      "detailHaute": "Tous les espaces intérieurs et extérieurs ; l'ancien cuvage accueille le vin d'honneur s'il pleut.",
+      "detailBasse": "L'ancien cuvage, la grande entrée, l'espace devant le bâtiment viticole et les extérieurs.",
+      "cuvage": "L'ancien cuvage.",
+      "cuvageTexte": "Des murs voûtés en pierre, pour le vin d'honneur ou le dîner.",
+      "entree": "La grande entrée.",
+      "entreeTexte": "Un escalier, une mezzanine et 12 mètres sous charpente.",
+      "pressoir": "L'ancien pressoir.",
+      "pressoirTexte": "À l'étage, la charpente, les pierres apparentes et un ciel étoilé intérieur.",
+      "plus": "Deux espaces enfants, un espace make-up éclairé comme un studio, et une liste de prestataires de confiance remise à la réservation.",
+      "lien": "Mariages et réception",
+      "altCuvage": "L'ancien cuvage aux voûtes de pierre, éclairé pour une réception",
+      "altEntree": "La grande entrée, son escalier et sa mezzanine sous la charpente",
+      "altCharpente": "Centre de table fleuri et bougies sous la charpente"
+    },
+    "maisons": {
+      "titre": "Trois maisons pour vos proches",
+      "texte": "Clés en main, pour une ou deux nuits : cuisine équipée, lits faits à l'arrivée, linge fourni, parking et wifi gratuits.",
+      "resa": "Réserver une maison",
+      "lien": "Les maisons en détail"
+    },
+    "preuves": {
+      "titre": "Ils nous recommandent"
+    },
+    "acces": {
+      "titre": "Au cœur du Beaujolais Vert",
+      "texte": "À Bourg-de-Thizy, sur la commune de Thizy-les-Bourgs, entre la route des vins du Beaujolais et la Côte Roannaise.",
+      "itineraire": "Ouvrir l'itinéraire"
+    },
+    "appel": {
+      "titre": "Votre date au château",
+      "texte": "Un mariage, un anniversaire, un séminaire ou une nuit à deux : dites-nous ce que vous imaginez.",
+      "action": "Demander une date",
+      "cadeau": "Offrir une nuit",
+      "tel": "Ou appelez-nous :",
+      "alt": "Feu d'artifice au-dessus du château, un soir de fête"
+    }
+  },
+  "introuvable": {
+    "titre": "Égaré dans le parc ?",
+    "texte": "Cette page n'existe pas ou plus. Les quarante hectares du domaine réservent ce genre de surprise : revenez sur l'allée, on vous attend.",
+    "retour": "Revenir à l'accueil",
+    "tours": "Voir les tours",
+    "info": "Château de Laforest · 06 78 83 19 88",
+    "alt": "Une tour dans le parc, sous les grands arbres"
+  },
+  "chateau": {
+    "titre": "Il était une fois un château dans le Beaujolais Vert",
+    "texte": "Dix siècles sur la rive droite de la Trambouze, à Bourg-de-Thizy : un fief, une place forte, deux tours bâties de ses pierres, puis quarante ans de silence avant la restauration.",
+    "action": "Recevoir au château",
+    "action2": "Son histoire",
+    "info": "40 hectares · 50 min de Lyon · 15 min de Roanne",
+    "alt": "Le domaine de Laforest dans ses prairies, vu de loin par drone",
+    "histoire": {
+      "titre": "Son histoire",
+      "texte": "Dix siècles en quelques dates, du fief de La Foret au château restauré.",
+      "agrandir": "Agrandir le document",
+      "visionneuse": "Document ancien agrandi"
+    },
+    "citation": {
+      "texte": "« Le vieux château occupait l'emplacement du jardin actuel. »",
+      "source": "M. de la Rochette, cité dans Thizy-Bourg-de-Thizy (Robert Mauger et Robert Dubuis)"
+    },
+    "tours": {
+      "titre": "Les tours, la douve, la bouche à feu",
+      "texte1": "Les deux tours ont été bâties avec les pierres de l'ancien château-fort. Une douve les entoure : on pouvait autrefois y faire du bateau.",
+      "texte2": "Dans un mur, une bouche à feu du XVe siècle rappelle la place forte. La restauration se fait avec le soutien des Bâtiments de France.",
+      "lien": "Dormir dans une tour",
+      "altFontaine": "La fontaine du parc, une tour en pierre derrière la haie",
+      "altBouche": "Une bouche à feu du XVe siècle percée dans un mur de pierre",
+      "bouche": "Bouche à feu du XVe siècle."
+    },
+    "emplacement": {
+      "titre": "L'emplacement",
+      "texte": "Le château se trouve à Bourg-de-Thizy, sur la commune de Thizy-les-Bourgs (69240), au cœur du Beaujolais Vert.",
+      "p1": "Un domaine de 40 hectares de prairies et de forêts, aux arbres bicentenaires",
+      "p2": "Un parc clos de murs de plus d'un hectare, sous les cèdres, avec vue sur la vallée",
+      "p3": "À 50 minutes de Lyon, 15 à 20 minutes de Roanne, 10 minutes du lac des Sapins",
+      "p4": "Entre la route des vins du Beaujolais et la Côte Roannaise",
+      "legendeDomaine": "40 hectares"
+    },
+    "fin": {
+      "titre": "Le château se vit aussi le temps d'une fête ou d'une nuit.",
+      "recevoir": "Recevoir au château",
+      "dormir": "Dormir dans une tour"
+    }
+  },
+  "mariages": {
+    "titre": "Mariages et réceptions près de Lyon",
+    "texte": "Le Château de Laforest, niché dans un écrin de verdure : 40 hectares de prairies et de forêts aux arbres bicentenaires, pour un mariage, un anniversaire ou un événement d'entreprise.",
+    "action": "Demander une date",
+    "action2": "Voir les espaces",
+    "info": "Jusqu'à 150 invités de mi-avril à fin octobre",
+    "alt": "L'allée vers la fontaine et la vallée, buis taillés de part et d'autre",
+    "saisons": {
+      "titre": "Deux saisons, deux formats",
+      "texte": "La capacité dépend de la saison : choisissez la vôtre, la salle se remplit.",
+      "h1": "Tous les espaces intérieurs et extérieurs",
+      "h2": "L'ancien cuvage accueille le vin d'honneur s'il pleut",
+      "h3": "La fontaine et le parc pour le vin d'honneur, le brunch ou une cérémonie laïque",
+      "b1": "L'ancien cuvage et la grande entrée",
+      "b2": "L'espace devant le bâtiment viticole",
+      "b3": "Les espaces extérieurs",
+      "legende": "Un point par invité."
+    },
+    "espaces": {
+      "titre": "L'ancien bâtiment viticole",
+      "cuvage": {
+        "titre": "L'ancien cuvage",
+        "texte": "Des murs voûtés en pierre et toute la hauteur sous voûte : le cadre du vin d'honneur quand le temps se gâte, ou du dîner.",
+        "alt": "L'ancien cuvage aux voûtes de pierre, éclairé pour une réception"
+      },
+      "entree": {
+        "titre": "La grande entrée",
+        "texte": "Un escalier qui mêle l'ancien et le moderne, une mezzanine, et 12 mètres de hauteur sous la charpente.",
+        "alt": "La grande entrée, son escalier et sa mezzanine sous la charpente"
+      },
+      "pressoir": {
+        "titre": "L'ancien pressoir",
+        "texte": "À l'étage, une charpente imposante, des pierres apparentes et un ciel étoilé intérieur.",
+        "alt": "Tables rondes dressées pour un mariage sous la charpente et les murs de pierre"
+      }
+    },
+    "dehors": {
+      "titre": "Dehors, sous les cèdres",
+      "texte": "Le domaine s'étend dans un parc clos de murs de plus d'un hectare, avec vue sur la vallée.",
+      "p1": "La fontaine, pour le vin d'honneur, le brunch ou une cérémonie laïque",
+      "p2": "Les cèdres et les arbres bicentenaires pour l'ombre de l'été",
+      "p3": "Un grand parking sur place pour vos invités",
+      "alt": "Arche de cérémonie laïque fleurie, voilage blanc, vue sur les bois"
+    },
+    "prevu": {
+      "titre": "Ce qui est prévu",
+      "texte": "Pour que la journée se passe bien, du premier invité au dernier.",
+      "c1": {
+        "titre": "Deux espaces enfants",
+        "texte": "Pour que les plus jeunes aient leur coin à eux."
+      },
+      "c2": {
+        "titre": "Un espace make-up",
+        "texte": "Deux postes éclairés comme dans un studio professionnel."
+      },
+      "c3": {
+        "titre": "Accessible à tous",
+        "texte": "Le bâtiment de réception est entièrement accessible aux personnes à mobilité réduite."
+      },
+      "c4": {
+        "titre": "Des prestataires de confiance",
+        "texte": "Une liste pour organiser le mariage de A à Z, remise à la réservation."
+      },
+      "c5": {
+        "titre": "Vos invités dorment sur place",
+        "texte": "Cinq hébergements clés en main, pour une ou deux nuits."
+      },
+      "c6": {
+        "titre": "Pour les professionnels aussi",
+        "texte": "Entreprises, collectivités, associations et agences : séminaires et événements."
+      }
+    },
+    "details": {
+      "titre": "Des jours de fête au château",
+      "texte": "Quelques images de mariages célébrés au domaine. Photographies : Les Deux Grands."
+    },
+    "fin": {
+      "titre": "Une date en tête ? De mi-avril à fin octobre, jusqu'à 150 invités ; de novembre à mi-avril, jusqu'à 75."
+    }
+  },
+  "heb": {
+    "titre": "Dormir en pleine verdure",
+    "texte": "Deux chambres d'hôtes dans des tours, avec jacuzzi privatif et sauna, et trois maisons de 2 à 15 personnes, au milieu des 40 hectares du domaine.",
+    "action": "Réserver une tour",
+    "action2": "Les maisons",
+    "info": "Tours dès 175 € · Maisons dès 79 € la nuit",
+    "alt": "Une tour au lever du jour, la vapeur du jacuzzi au-dessus de la vallée",
+    "tours": {
+      "titre": "Jalisco et Chrystal, deux tours en triplex",
+      "texte": "Deux chambres d'hôtes insolites dans des tours du XVIe siècle, pour deux adultes. La même disposition sur trois niveaux, et la terrasse.",
+      "prixNote": "pour deux personnes, petit-déjeuner inclus",
+      "n4": {
+        "titre": "La terrasse",
+        "texte": "Le jacuzzi privatif, en accès libre jour et nuit, et des bains de soleil."
+      },
+      "n3": {
+        "titre": "La chambre",
+        "texte": "Au dernier niveau, sous la charpente : un lit de 180."
+      },
+      "n2": {
+        "titre": "La salle de bains",
+        "texte": "Au premier étage, avec baignoire-douche."
+      },
+      "n1": {
+        "titre": "Le salon",
+        "texte": "Au rez-de-chaussée, avec le coin cuisine, la climatisation, Netflix et Molotov."
+      }
+    },
+    "be": {
+      "titre": "Jacuzzi et sauna, rien que pour vous",
+      "texte": "Dans les tours, le bien-être est privatif : personne d'autre que vous dans l'eau ni dans le sauna.",
+      "p1": "Jacuzzi privatif sur la terrasse, en accès libre 24 h sur 24",
+      "p2": "Sauna Full Spectrum (infrarouge) dans l'espace bien-être",
+      "p3": "Hébergement réservé aux adultes, ouvert toute l'année",
+      "p4": "Chèques-Vacances ANCV acceptés",
+      "altNuit": "Le jacuzzi éclairé la nuit au pied de la tour",
+      "altSauna": "Cabine de sauna en bois, lumière chaude"
+    },
+    "matin": {
+      "titre": "Le matin, un panier",
+      "texte": "Le petit-déjeuner est inclus : il est livré au pied de la tour dans un panier, à l'heure que vous souhaitez, avec des produits locaux et bio, et des thés et infusions biologiques de FBKT dans leur coffret en bois.",
+      "alt": "Panier du petit-déjeuner posé sur une marche de pierre"
+    },
+    "soir": {
+      "titre": "Le soir, une planche",
+      "texte": "Une carte des boissons (blancs, rosés, champagne, rouges du domaine familial en Beaujolais, bières bio de la Brasserie de la Loire), des planches d'un artisan boucher-charcutier local à réserver 48 h à l'avance, et des bocaux des Bocaux du Bocage, de l'entrée au dessert.",
+      "lien": "Réserver une planche",
+      "alt": "Verre de vin rouge sur un rebord de pierre au crépuscule"
+    },
+    "maisons": {
+      "titre": "Trois maisons de charme",
+      "texte": "Pour une famille, une bande d'amis ou les invités d'un mariage : des maisons clés en main, de 2 à 15 personnes."
+    },
+    "fourni": {
+      "titre": "Ce qui vous attend à l'arrivée",
+      "f1": {
+        "titre": "Les lits faits",
+        "texte": "Linge de lit, de toilette et de cuisine fourni, canapés-lits compris."
+      },
+      "f2": {
+        "titre": "Une cuisine équipée",
+        "texte": "Ustensiles, vaisselle, dosettes de café, thés et infusions bio."
+      },
+      "f3": {
+        "titre": "Le parking",
+        "texte": "Gratuit, sur place."
+      },
+      "f4": {
+        "titre": "Le wifi",
+        "texte": "Gratuit, dans tous les hébergements."
+      },
+      "f5": {
+        "titre": "Les vins du domaine",
+        "texte": "Des rouges du domaine familial en Beaujolais, à la carte."
+      },
+      "f6": {
+        "titre": "Les Chèques-Vacances",
+        "texte": "ANCV acceptés."
+      }
+    },
+    "fin": {
+      "titre": "Une nuit en tour se réserve en direct, ou s'offre.",
+      "cadeau": "Offrir une nuit",
+      "question": "Poser une question"
+    }
+  },
+  "cadeau": {
+    "titre": "Offrir une nuit au château",
+    "texte": "Une expérience avec jacuzzi privatif et sauna, dans une tour du domaine. Choisissez le montant, ajoutez votre mot : la carte se compose sous vos yeux.",
+    "composer": "Composer la carte",
+    "info": "De 175 à 300 € · un mot personnalisé",
+    "montant": "Montant",
+    "quantite": "Nombre de cartes",
+    "moins": "Une carte de moins",
+    "plus": "Une carte de plus",
+    "pour": "Pour",
+    "de": "De la part de",
+    "prenom": "Prénom",
+    "votrePrenom": "Votre prénom",
+    "mot": "Un petit mot",
+    "facultatif": "facultatif",
+    "caracteres": "caractères au plus",
+    "total": "Total",
+    "offrir": "Offrir cette carte",
+    "reprendre": "Composer une autre carte",
+    "note": "Démonstration : l'achat est simulé, rien n'est débité. La fiche explicative du bon cadeau accompagne chaque carte.",
+    "offre": {
+      "titre": "Ce que la carte offre",
+      "texte": "Le bon cadeau du château décrit par exemple une nuitée dans la tour Chrystal ou la tour Jalisco, pour deux personnes, un vendredi soir.",
+      "p1": "Le jacuzzi privatif sur la terrasse et le sauna",
+      "p2": "Le petit-déjeuner inclus, livré au pied de la tour",
+      "p3": "Une tour du XVIe siècle en triplex, réservée aux adultes",
+      "p4": "Un message personnalisé joint à la carte",
+      "alt": "Le jacuzzi privatif sur la terrasse d'une tour"
+    },
+    "mode": {
+      "titre": "Comment l'utiliser",
+      "e1": {
+        "titre": "Choisir sa date et sa tour",
+        "texte": "Consultez les disponibilités de Chrystal et de Jalisco sur le site de réservation des chambres."
+      },
+      "e2": {
+        "titre": "Nous prévenir",
+        "texte": "Par SMS ou par e-mail, avec le numéro du bon cadeau, la date et la tour choisies, votre nom, votre e-mail et votre numéro de portable."
+      },
+      "e3": {
+        "titre": "Nous réservons pour vous",
+        "texte": "Le château enregistre votre séjour : il ne reste qu'à venir."
+      },
+      "dispos": "Voir les disponibilités",
+      "question": "Une question sur un bon cadeau"
+    }
+  },
+  "contact": {
+    "titre": "Une date, une question, une visite ?",
+    "texte": "Mariage, événement d'entreprise, anniversaire, séjour ou carte cadeau : appelez, écrivez, ou remplissez la demande ci-dessous.",
+    "versDemande": "Faire une demande en trois étapes",
+    "alt": "La façade blanche du château et son perron, dans le soleil du soir",
+    "demande": {
+      "titre": "Votre demande",
+      "texte": "Trois étapes : votre projet, vos coordonnées, votre message. Le château vous répond par e-mail ou par téléphone.",
+      "e1": "Votre projet",
+      "e2": "Vos coordonnées",
+      "e3": "Votre message",
+      "sujet": "Vous nous écrivez pour",
+      "sujets": {
+        "mariage": "Un mariage",
+        "pro": "Un événement d'entreprise",
+        "fete": "Un anniversaire ou une fête",
+        "sejour": "Un séjour en tour ou en maison",
+        "cadeau": "Une carte cadeau",
+        "autre": "Autre chose"
+      },
+      "date": "Date envisagée",
+      "dateExemple": "Par exemple : juin 2027",
+      "invites": "Nombre d'invités",
+      "nom": "Nom et prénom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "message": "Votre message",
+      "suivant": "Continuer",
+      "precedent": "Retour",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.",
+      "recap": "Récapitulatif"
+    },
+    "acces": {
+      "titre": "Venir au château",
+      "reseaux": "Suivre le château :"
+    }
+  }
+}

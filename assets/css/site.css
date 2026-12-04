@@ -1,0 +1,513 @@
+/* Château de Laforest · direction « Les pierres du fort ».
+   Fond pierre, bandes vert cèdre, accent rouge gamay. Gloock pour les titres, Hanken Grotesk pour le texte. */
+@font-face { font-family: 'Gloock'; src: url('/assets/polices/gloock-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('/assets/polices/hanken-grotesk-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('/assets/polices/hanken-grotesk-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('/assets/polices/hanken-grotesk-latin-600-normal.woff2') format('woff2'); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: 'Gloock secours'; src: local('Georgia'); size-adjust: 104%; ascent-override: 92%; descent-override: 24%; }
+@font-face { font-family: 'Hanken secours'; src: local('Arial'); size-adjust: 97%; }
+
+:root {
+  --pierre: #E9E4DA; --pierre-2: #DCD4C5; --encre: #1B1A17; --cedre: #1E2B24; --gamay: #7A2430; --or: #9A8249; --or-clair: #D2BC8A;
+  --accent: var(--gamay);
+  --police-titres: 'Gloock', 'Gloock secours', Georgia, serif;
+  --police-texte: 'Hanken Grotesk', 'Hanken secours', system-ui, sans-serif;
+  --rayon: 4px;
+  --texte-doux: #4A463F; --ligne: #C9C0AF;
+}
+.sombre { --fond: var(--cedre); --texte: var(--pierre); --texte-doux: #C9C3B6; --ligne: #3B4A41; --accent: var(--or-clair); background: var(--fond); color: var(--texte); }
+.sombre .bouton:not(.bouton--clair) { background: var(--pierre); color: var(--cedre); }
+
+body { font-size: clamp(1rem, .97rem + .18vw, 1.125rem); }
+h1, h2, h3 { font-weight: 400; letter-spacing: -.005em; }
+h2 { font-size: clamp(2.1rem, 1.3rem + 3.2vw, 4.4rem); line-height: 1.05; }
+h3 { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.9rem); line-height: 1.1; }
+.bouton { color: #FBF8F2; background: var(--gamay); letter-spacing: .01em; transition: background-color .25s, color .25s; }
+.bouton:hover { background: #5E1A24; }
+.bouton--clair { background: var(--pierre); color: var(--encre); }
+.bouton--clair:hover { background: #fff; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 8px; }
+.lien-fleche { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; font-weight: 600; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 calc(100% - 8px) / 100% 1.5px no-repeat; }
+.lien-fleche::after { content: '→'; transition: transform .3s var(--courbe); }
+.lien-fleche:hover::after { transform: translateX(4px); }
+.liste-points { list-style: none; padding: 0; margin: 0 0 1.2em; display: grid; gap: 10px; }
+.liste-points li { position: relative; padding-left: 1.4em; }
+.liste-points li::before { content: ''; position: absolute; left: 0; top: .62em; width: .55em; height: .55em; background: var(--or); transform: rotate(45deg); }
+.sombre .liste-points li::before { background: var(--or-clair); }
+
+/* En-tête. */
+[data-entete] { background: var(--pierre); border-bottom-color: #CFC6B5; }
+.entete-logo img { width: auto; height: 46px; }
+[data-nav] a { font-weight: 500; }
+[data-menu] { color: var(--pierre); }
+[data-menu] .menu-lien[aria-current] { color: var(--or-clair); }
+[data-menu] .bouton { background: var(--pierre); color: var(--cedre); }
+@media (max-width: 420px) { .entete-logo img { height: 38px; } }
+
+/* Intro : fond cèdre, blason doré, nom, une ligne. */
+.ouverture-panneau { gap: 14px; padding: var(--gouttiere); color: var(--pierre); }
+.ouverture-logo { width: 84px; height: auto; }
+.ouverture-nom { margin: 0; font-family: var(--police-titres); font-size: clamp(2.4rem, min(8vw, 11vh), 6rem); line-height: 1.05; }
+.ouverture-trait { display: block; width: min(280px, 60vw); height: 1.5px; background: var(--or-clair); transform-origin: 50% 50%; transform: scaleX(0); }
+.ouverture-ligne { margin: 0; font-size: .95rem; letter-spacing: .08em; color: #D9D2C3; }
+.voile-contenu img { width: 56px; height: auto; }
+[data-voile] { color: var(--pierre); }
+
+/* 1. Ouverture de l'accueil : la photo du drone en plein cadre. */
+.ouverture-accueil { position: relative; justify-content: flex-end; color: #FBF8F2; background: #22301F; isolation: isolate; overflow: hidden; }
+.ouverture-accueil .ouverture-photo { position: absolute; inset: 0; z-index: -2; border-radius: 0; }
+.ouverture-accueil::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(20, 28, 22, .25) 0%, rgba(20, 28, 22, 0) 22%, rgba(20, 28, 22, .2) 48%, rgba(16, 22, 18, .82) 100%), linear-gradient(90deg, rgba(16, 22, 18, .55), rgba(16, 22, 18, 0) 62%); }
+.brume { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.brume span { position: absolute; top: 22%; left: -20%; width: 80%; height: 40%; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(244, 240, 232, .5), rgba(244, 240, 232, 0)); will-change: transform; }
+.brume span + span { top: 40%; left: 45%; width: 65%; height: 30%; background: radial-gradient(closest-side, rgba(244, 240, 232, .42), rgba(244, 240, 232, 0)); }
+.ouverture-texte { position: relative; display: grid; justify-items: start; gap: 0; padding-bottom: clamp(8px, 3vh, 36px); }
+.ouverture-blason { width: clamp(64px, 5vw, 72px); height: auto; margin-bottom: 14px; filter: drop-shadow(0 2px 8px rgba(0, 0, 0, .35)); }
+.ouverture-titre { margin: 0 0 .25em; font-size: clamp(3rem, min(8.4vw, 13vh), 8.6rem); line-height: .98; letter-spacing: -.015em; }
+.ot-ligne { display: block; }
+.ouverture-intro { max-width: 32em; margin: 0 0 1.1em; font-size: clamp(1.05rem, 1rem + .35vw, 1.3rem); text-shadow: 0 1px 12px rgba(0, 0, 0, .35); }
+.ouverture-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.ouverture-info { margin: 18px 0 0; padding: 8px 14px; border-radius: 999px; background: rgba(16, 22, 18, .82); font-weight: 500; font-size: .98rem; }
+html.js[data-arrivee="intro"]:not(.secours) :is(.ouverture-titre .ot-ligne, .ouverture-intro, .ouverture-actions, .ouverture-info),
+html.js[data-arrivee="voile"]:not(.secours) :is(.ouverture-titre .ot-ligne, .ouverture-intro, .ouverture-actions, .ouverture-info) { opacity: 0; transform: translate3d(0, 28px, 0); }
+@media (max-width: 760px) {
+  .ouverture-accueil::before { background: linear-gradient(180deg, rgba(16, 22, 18, .2) 0%, rgba(16, 22, 18, .35) 30%, rgba(16, 22, 18, .88) 62%, rgba(16, 22, 18, .94) 100%); }
+  .ouverture-titre { font-size: clamp(2.8rem, 15vw, 4.6rem); }
+  .ouverture-info { font-size: .92rem; border-radius: 14px; }
+}
+@media (max-height: 820px) and (min-width: 761px) { .ouverture-titre { font-size: clamp(3rem, min(9vw, 14vh), 7rem); } }
+@media (max-height: 500px) { .ouverture-titre { font-size: clamp(2.2rem, 11vh, 3.4rem); } .ouverture-blason { display: none; } .ouverture-info { margin-top: 8px; padding: 4px 10px; } }
+
+/* 2. Deux portes. */
+.portes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: min(92svh, 900px); background: var(--cedre); }
+.porte { position: relative; overflow: hidden; display: flex; align-items: flex-end; padding: clamp(16px, 3vw, 40px); isolation: isolate; min-height: 560px; }
+.porte-photo { position: absolute; inset: 0; z-index: -2; border-radius: 0; }
+.battants { position: absolute; inset: 0; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; pointer-events: none; }
+.battants span { background: var(--cedre); transform-origin: 0 50%; transition: transform 1.3s cubic-bezier(.77, 0, .18, 1); }
+.battants span + span { transform-origin: 100% 50%; border-left: 1px solid #33453A; }
+.porte--dormir .battants span { transition-delay: .18s; }
+.portes.ouvertes .battants span { transform: scaleX(0); }
+html:not(.js) .battants, html.secours .battants, html[data-arrivee="retour"] .battants { display: none; }
+.porte-carte { position: relative; z-index: 2; width: min(100%, 430px); padding: clamp(18px, 2.4vw, 30px); background: var(--cedre); color: var(--pierre); border-radius: var(--rayon); }
+.porte-carte h2 { font-size: clamp(2rem, 1.4rem + 2vw, 3.2rem); margin-bottom: .3em; }
+.porte-carte ul { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
+.porte-carte li { padding-left: 1.2em; position: relative; }
+.porte-carte li::before { content: ''; position: absolute; left: 0; top: .6em; width: .5em; height: .5em; background: var(--or-clair); transform: rotate(45deg); }
+@media (max-width: 760px) { .portes { grid-template-columns: minmax(0, 1fr); } .porte { min-height: 78svh; } }
+
+/* 3. LE MOMENT : les pierres du fort (scène collante). */
+.pierres { --fond: var(--cedre); --texte: var(--pierre); background: var(--cedre); color: var(--pierre); position: relative; }
+html.js:not(.secours) .pierres { height: 420svh; }
+@media (max-width: 760px) { html.js:not(.secours) .pierres { height: 330svh; } }
+.pierres-cadre { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, .62fr) minmax(0, 1.6fr); align-items: center; gap: clamp(16px, 3vw, 48px); padding: clamp(16px, 3vh, 40px) var(--gouttiere) 0; }
+.pierres-texte { align-self: center; padding-bottom: 12vh; position: relative; z-index: 1; }
+.pierres-titre { font-size: clamp(2.2rem, min(4.4vw, 8vh), 4.4rem); margin-bottom: .45em; }
+.pierres-etapes { list-style: none; margin: 0; padding: 0; display: grid; }
+.pierres-etape { grid-area: 1 / 1; visibility: hidden; }
+.pierres-etape.actif { visibility: visible; }
+.pierres-date { font-family: var(--police-titres); font-size: clamp(2.6rem, min(5.6vw, 10vh), 5.6rem); line-height: 1.05; margin: 0 0 .2em; color: var(--or-clair); font-variant-numeric: tabular-nums; }
+.pierres-etape p:last-child { max-width: 30em; margin: 0; font-size: clamp(1.02rem, .98rem + .3vw, 1.25rem); }
+.pierres-rail { display: flex; gap: 8px; margin: 26px 0 8px; }
+.pierres-rail span { width: 34px; height: 3px; background: #3E4F45; transition: background-color .3s; }
+.pierres-rail span.fait { background: var(--or-clair); }
+.pierres-suite { margin: 12px 0 0; }
+.pierres-scene { align-self: stretch; display: flex; align-items: flex-end; min-height: 0; margin-bottom: -2px; }
+.pierres-dessin { width: 100%; height: 100%; max-height: 94svh; overflow: visible; }
+.pierres-eau { fill: #2C4A45; opacity: var(--eau, 0); }
+.pierres-ciel circle { fill: #E9E4DA; opacity: .55; }
+.pierres-ciel .pierres-lune { fill: #E8DDBE; opacity: .9; }
+.pierres-cedres path { fill: #2A3B31; }
+.pierres-etroit { display: none; }
+@media (max-width: 760px) { html.js:not(.secours) .pierres-etroit { display: inline; } html.js:not(.secours) .pierres-large { display: none; } }
+.pierres-sol { fill: #16201A; }
+.pierres-douve { fill: none; stroke: #7FB0A6; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.pierres-drapeau rect, .pierres-drapeau path { fill: #B9473F; }
+.pierres-drapeau { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--drapeau, 0)); }
+.pierre { stroke: rgba(30, 24, 16, .45); stroke-width: 1.5; }
+.pierres-toits path { fill: #6A4636; stroke: #4B3126; stroke-width: 3; transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(var(--toits, 0)); }
+.pierres-fenetres rect { fill: #F1C673; opacity: var(--lumiere, 0); }
+:is(html:not(.js), html.secours, html[data-arrivee="retour"]) .pierres-etape { grid-area: auto; visibility: visible; margin-bottom: 18px; }
+:is(html:not(.js), html.secours) .pierres-cadre { position: relative; height: auto; }
+:is(html:not(.js), html.secours) .pierres-rail { display: none; }
+@media (max-width: 900px) {
+  .pierres-cadre { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; align-items: stretch; gap: 8px; padding-top: 16px; padding-bottom: calc(var(--barres-h) + 14px); }
+  .pierres-cadre { grid-template-rows: auto minmax(0, 1fr); padding-top: calc(var(--entete-h) * 0 + 22px); }
+  .pierres-scene { align-items: flex-end; justify-content: center; }
+  .pierres-dessin { max-height: none; height: auto; }
+  .pierres-texte { padding-bottom: 0; }
+  .pierres-titre { font-size: 1.7rem; margin-bottom: .2em; }
+  .pierres-date { font-size: clamp(2rem, 9vw, 2.8rem); }
+  .pierres-etape p:last-child { font-size: 1rem; }
+  .pierres-rail { margin: 12px 0 0; }
+  .pierres-suite { margin: 4px 0 0; }
+}
+@media (max-height: 500px) { .pierres-titre { display: none; } .pierres-date { font-size: 2rem; } .pierres-suite { display: none; } }
+
+/* 4. Les tours. */
+.tours { padding-block: clamp(72px, 10vw, 140px); overflow: hidden; }
+.tours-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.prix-ligne { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 12px; }
+[data-prix] { font-family: var(--police-titres); font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); white-space: nowrap; }
+.prix-note { color: var(--texte-doux); }
+.tours-photos { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 28px); align-items: start; padding-bottom: 84px; }
+.tour-fig { margin: 0; }
+.tour-fig--b { margin-top: clamp(60px, 9vw, 130px); }
+.tour-photo { aspect-ratio: 2 / 3; }
+.tour-fig figcaption { margin-top: 10px; font-family: var(--police-titres); font-size: 1.35rem; }
+.panier { position: absolute; left: 50%; top: 0; width: 86px; margin-left: -43px; display: grid; justify-items: center; z-index: 2; pointer-events: none; }
+.panier-corde { display: block; width: 2px; height: var(--corde, 120px); background: #6b4f2e; }
+.panier svg { filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .2)); }
+.panier-legende { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 10px 14px; max-width: 26em; font-size: .98rem; color: var(--texte-doux); border-left: 3px solid var(--or); background: var(--pierre); }
+@media (max-width: 760px) { .tours-grille { grid-template-columns: minmax(0, 1fr); } .tours-photos { padding-bottom: 96px; } }
+
+/* 5. Recevoir (fond cèdre). */
+.recevoir { padding-block: clamp(72px, 10vw, 140px); }
+.recevoir-tete { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 12px clamp(24px, 5vw, 72px); align-items: end; margin-bottom: clamp(24px, 4vw, 48px); }
+.recevoir-tete p { color: var(--texte-doux); margin: 0; }
+.saisons { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 12px 28px; padding: clamp(18px, 2.6vw, 30px); margin-bottom: clamp(28px, 4vw, 56px); border: 1px solid var(--ligne); border-radius: var(--rayon); }
+.saisons-choix { grid-row: span 2; display: grid; gap: 8px; }
+.saisons-choix button { min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--or-clair); background: transparent; color: var(--pierre); font-weight: 600; text-align: left; transition: background-color .25s, color .25s; }
+.saisons-choix button[aria-pressed="true"] { background: var(--or-clair); color: var(--cedre); }
+.saisons-chiffre { margin: 0 0 12px; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.saisons-nombre { display: inline-block; min-width: 3.1ch; font-family: var(--police-titres); font-size: clamp(3.4rem, 2.4rem + 4vw, 6.4rem); line-height: 1.2; font-variant-numeric: tabular-nums; color: var(--or-clair); }
+.saisons-detail { margin: 0; color: var(--texte-doux); }
+.espaces { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .9fr) minmax(0, 1fr); gap: clamp(14px, 2vw, 28px); align-items: start; }
+.espace { margin: 0; }
+.espace .media { aspect-ratio: 4 / 5; }
+.espace--entree { margin-top: clamp(40px, 7vw, 110px); }
+.espace--charpente { margin-top: clamp(14px, 2.4vw, 36px); }
+.espace figcaption { margin-top: 12px; color: var(--texte-doux); font-size: .98rem; }
+.espace figcaption strong { color: var(--texte); font-family: var(--police-titres); font-weight: 400; font-size: 1.3rem; display: block; }
+.espace-cadre { position: relative; }
+.cote { position: absolute; top: 0; bottom: 0; right: -16px; width: 2px; z-index: 2; }
+.cote-trait { position: absolute; inset: 0; background: var(--or-clair); transform-origin: 50% 100%; transform: scaleY(var(--cote, 1)); }
+.cote-trait::before, .cote-trait::after { content: ''; position: absolute; left: -7px; width: 16px; height: 2px; background: var(--or-clair); }
+.cote-trait::before { top: 0; } .cote-trait::after { bottom: 0; }
+.cote-valeur { position: absolute; top: 50%; right: 10px; transform: translateY(-50%); padding: 4px 10px; background: var(--cedre); color: var(--or-clair); font-family: var(--police-titres); font-size: 1.4rem; white-space: nowrap; }
+.recevoir-plus { max-width: 44em; margin: clamp(24px, 4vw, 48px) 0 18px; color: var(--texte-doux); }
+@media (max-width: 760px) {
+  .recevoir-tete, .espaces { grid-template-columns: minmax(0, 1fr); }
+  .saisons { grid-template-columns: minmax(0, 1fr); }
+  .saisons-choix { grid-row: auto; }
+  .espace--entree, .espace--charpente { margin-top: 0; }
+  .cote { right: 12px; }
+}
+
+/* 6. Les maisons. */
+.maisons { padding-block: clamp(72px, 10vw, 140px); }
+.maisons-tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px clamp(24px, 5vw, 72px); align-items: end; margin-bottom: clamp(24px, 4vw, 48px); }
+.maisons-tete p { margin: 0; color: var(--texte-doux); }
+.maisons-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 32px); margin-bottom: 28px; }
+.maison { display: grid; align-content: start; }
+.maison-photo { aspect-ratio: 4 / 3; margin-bottom: 16px; }
+.maison h3 { margin: 0 0 .2em; }
+.maison-capacite { margin: 0 0 10px; color: var(--texte-doux); }
+.maison-prix { font-size: 1.35rem; margin: 0; }
+.lits { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 12px; min-height: 14px; }
+.lits span { width: 14px; height: 14px; border-radius: 3px 3px 1px 1px; background: var(--gamay); }
+html.js:not(.secours):not([data-arrivee="retour"]) .lits span { transform: scale(0); transition: transform .45s cubic-bezier(.34, 1.56, .64, 1) calc(var(--i) * 55ms); }
+html.js:not(.secours):not([data-arrivee="retour"]) .maisons-grille.remplie .lits span { transform: none; }
+@media (max-width: 900px) { .maisons-grille, .maisons-tete { grid-template-columns: minmax(0, 1fr); } }
+
+/* 7. Preuves (bande cèdre). */
+.preuves { padding-block: clamp(48px, 7vw, 96px); overflow: hidden; overflow: clip; }
+.preuves-grille { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 2fr); gap: 24px clamp(24px, 4vw, 56px); align-items: center; }
+.preuves-titre { font-size: clamp(1.9rem, 1.3rem + 2vw, 3.2rem); margin: 0; }
+.sceaux { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
+.sceaux li { display: grid; justify-items: center; gap: 10px; text-align: center; font-size: .95rem; color: var(--texte-doux); }
+.sceau { display: grid; place-items: center; width: clamp(92px, 9vw, 124px); aspect-ratio: 1; border-radius: 50%; background: #F7F4EE; padding: 14px; box-shadow: 0 0 0 4px #2E3D34, 0 0 0 5px var(--or-clair); }
+.sceau img { width: 100%; height: 100%; object-fit: contain; }
+html.js:not(.secours):not([data-arrivee="retour"]) .sceaux li { opacity: 0; transform: scale(1.5) rotate(-12deg); }
+html.js:not(.secours):not([data-arrivee="retour"]) .sceaux.poses li { opacity: 1; transform: none; transition: opacity .3s calc(var(--i) * 120ms), transform .55s cubic-bezier(.3, 1.6, .5, 1) calc(var(--i) * 120ms); }
+@media (max-width: 900px) { .preuves-grille { grid-template-columns: minmax(0, 1fr); } .sceaux { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); } }
+
+/* 8. Accès : carte dessinée. */
+.acces { padding-block: clamp(72px, 10vw, 140px); }
+.acces-grille { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 72px); align-items: center; }
+.carte-acces { background: var(--pierre-2); border-radius: var(--rayon); padding: clamp(8px, 2vw, 24px); }
+.carte-acces svg { width: 100%; height: auto; overflow: visible; }
+.carte-riviere { fill: none; stroke: #7FA39C; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: var(--riviere, 0); }
+.carte-route { fill: none; stroke: var(--gamay); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: var(--route, 0); }
+.carte-ville circle { fill: var(--encre); }
+.carte-ville text { font: 600 25px var(--police-texte); fill: var(--encre); }
+.carte-ville .carte-duree { font: 400 20px var(--police-texte); fill: #4A463F; }
+.carte-chateau circle { fill: var(--gamay); }
+.carte-chateau .carte-onde { fill: none; stroke: var(--gamay); stroke-width: 3; transform-box: fill-box; transform-origin: 50% 50%; }
+.carte-chateau text { font: 400 34px var(--police-titres); fill: var(--encre); }
+@media (max-width: 760px) { .acces-grille { grid-template-columns: minmax(0, 1fr); } }
+
+/* 9. Grand appel final. */
+.appel { position: relative; min-height: min(100svh, 920px); display: flex; align-items: flex-end; padding-block: clamp(80px, 12vw, 160px) clamp(48px, 8vw, 110px); color: #FBF8F2; background: #12100E; isolation: isolate; overflow: hidden; }
+.appel-photo { position: absolute; inset: 0; z-index: -2; border-radius: 0; }
+.appel::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(14, 12, 10, .86) 0%, rgba(14, 12, 10, .55) 46%, rgba(14, 12, 10, 0) 80%), linear-gradient(0deg, rgba(14, 12, 10, .7), rgba(14, 12, 10, 0) 50%); pointer-events: none; }
+.appel-texte h2 { font-size: clamp(2.8rem, 1.6rem + 5vw, 6.6rem); max-width: 9em; }
+.appel-texte p { max-width: 30em; }
+.appel-tel { margin-top: 22px; }
+.appel-tel a { font-weight: 600; }
+.etincelles { position: absolute; right: 22%; top: 22%; width: 0; height: 0; z-index: -1; pointer-events: none; }
+.etincelles span { position: absolute; left: -3px; top: -3px; width: 6px; height: 6px; border-radius: 50%; background: #FFD98A; box-shadow: 0 0 10px 3px rgba(255, 200, 110, .7); opacity: 0; transform: rotate(var(--a)) translateX(0) scale(.4); }
+.etincelles.eclate { animation: monte 2.4s ease-out forwards; }
+.etincelles.eclate span { animation: eclat 1.8s cubic-bezier(.15, .7, .3, 1) forwards; }
+@keyframes monte { from { transform: translateY(30px); } to { transform: translateY(0); } }
+@keyframes eclat { 0% { opacity: 0; transform: rotate(var(--a)) translateX(0) scale(.4); } 15% { opacity: 1; } 100% { opacity: 0; transform: rotate(var(--a)) translateX(var(--d)) translateY(26px) scale(1); } }
+@media (max-width: 760px) { .appel::before { background: linear-gradient(0deg, rgba(14, 12, 10, .9) 0%, rgba(14, 12, 10, .5) 60%, rgba(14, 12, 10, .2) 100%); } .etincelles { right: 30%; top: 18%; } }
+
+/* Pied de page. */
+.pied { border-top: 0; }
+.pied-marque img { width: 220px; height: auto; margin-bottom: 14px; }
+.pied a { text-decoration: none; }
+.pied a:hover { text-decoration: underline; }
+.pied-ancv { margin-top: 12px; color: var(--texte-doux); }
+.pied-bas { color: var(--texte-doux); }
+.pied-bas p { margin: 0; }
+
+/* Ouvertures des pages intérieures : état de départ posé en CSS (intro et voile). */
+html.js[data-arrivee="intro"]:not(.secours) [data-arrivee-page], html.js[data-arrivee="voile"]:not(.secours) [data-arrivee-page] { opacity: 0; transform: translate3d(0, 28px, 0); }
+.bouton--contour { background: transparent; color: var(--texte); box-shadow: inset 0 0 0 2px currentColor; }
+.bouton--contour:hover { background: var(--pierre-2); }
+
+/* ---------- Pages intérieures : composants communs ---------- */
+.titre-page { font-size: clamp(2.6rem, min(6.4vw, 10vh), 6rem); line-height: 1.02; margin-bottom: .35em; }
+.titre-geant { font-size: clamp(2.8rem, min(7.4vw, 12vh), 7.6rem); line-height: 1; margin: 0; }
+.info-pastille { display: inline-block; margin: 16px 0 0; padding: 8px 14px; border-radius: 999px; background: var(--cedre); color: var(--pierre); font-weight: 500; font-size: .98rem; }
+.info-pastille--sombre { background: rgba(16, 22, 18, .86); }
+.fin-courte { padding-block: clamp(48px, 7vw, 88px); border-top: 1px solid var(--ligne); }
+.fin-courte-grille { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; }
+.fin-courte-titre { font-family: var(--police-titres); font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.6rem); line-height: 1.15; max-width: 22em; margin: 0; }
+
+/* ---------- Le château ---------- */
+.chateau-ouverture { padding-top: calc(var(--entete-h) + clamp(24px, 5vh, 64px)); }
+.chateau-tete { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 20px clamp(24px, 5vw, 72px); align-items: end; padding-bottom: clamp(24px, 4vh, 48px); }
+.chateau-tete-cote p { margin-bottom: 14px; }
+.bandeau { position: relative; overflow: hidden; clip-path: inset(0 var(--ouvre, 0%) 0 var(--ouvre, 0%)); }
+.bandeau-photo { aspect-ratio: 21 / 8; border-radius: 0; }
+@media (max-width: 760px) { .chateau-tete { grid-template-columns: minmax(0, 1fr); } .bandeau-photo { aspect-ratio: 4 / 5; } }
+@media (max-height: 820px) and (min-width: 761px) { .bandeau-photo { aspect-ratio: 21 / 6; } .titre-geant { font-size: clamp(2.6rem, min(6vw, 10vh), 5.6rem); } }
+@media (max-height: 500px) { .titre-geant { font-size: 2.2rem; } .chateau-tete-cote > p:first-child { display: none; } }
+.frise-section { padding-block: clamp(72px, 10vw, 140px) clamp(48px, 6vw, 96px); }
+.frise-tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 48px; align-items: end; margin-bottom: clamp(32px, 5vw, 72px); }
+.frise-tete p { margin: 0; color: var(--texte-doux); }
+.frise { position: relative; padding-left: clamp(36px, 6vw, 96px); }
+.frise-fil { position: absolute; left: clamp(10px, 2vw, 32px); top: 0; bottom: 0; width: 2px; background: var(--or); transform-origin: 50% 0; transform: scaleY(var(--fil, 1)); }
+.frise-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(28px, 4vw, 56px); }
+.frise-date { position: relative; display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) auto; gap: 8px clamp(18px, 3vw, 48px); align-items: start; }
+.frise-date::before { content: ''; position: absolute; left: calc(-1 * clamp(36px, 6vw, 96px) + clamp(10px, 2vw, 32px) - 6px); top: .7em; width: 14px; height: 14px; background: var(--pierre); border: 2px solid var(--or); transform: rotate(45deg); }
+.frise-annee { font-family: var(--police-titres); font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.5rem); line-height: 1.1; margin: 0; color: var(--gamay); }
+.frise-date > p:nth-child(2) { margin: .3em 0 0; max-width: 34em; }
+.frise-doc { display: grid; gap: 8px; width: clamp(180px, 20vw, 280px); padding: 0; border: 0; background: none; text-align: left; cursor: zoom-in; }
+.frise-vignette { aspect-ratio: 4 / 3; box-shadow: 0 12px 26px -14px rgba(0, 0, 0, .45); transition: transform .4s var(--courbe); }
+.frise-doc:hover .frise-vignette { transform: rotate(-1.5deg) scale(1.02); }
+.frise-doc-legende { font-size: .9rem; color: var(--texte-doux); }
+html.js:not(.secours):not([data-arrivee="retour"]) .frise-date { opacity: 0; transform: translate3d(0, 24px, 0); transition: opacity .7s var(--courbe), transform .8s var(--courbe); }
+html.js:not(.secours):not([data-arrivee="retour"]) .frise-date.allume { opacity: 1; transform: none; }
+@media (max-width: 900px) { .frise-date { grid-template-columns: minmax(0, 1fr); } .frise-tete { grid-template-columns: minmax(0, 1fr); } }
+.citation { margin: clamp(56px, 8vw, 110px) auto 0; text-align: center; }
+.citation blockquote { margin: 0; }
+.citation blockquote p { font-family: var(--police-titres); font-size: clamp(1.7rem, 1.2rem + 2.2vw, 3.2rem); line-height: 1.15; max-width: 22em; margin: 0 auto .6em; }
+.citation figcaption { color: var(--texte-doux); font-size: .95rem; }
+.tours-douve { padding-block: clamp(72px, 10vw, 140px); }
+.tours-douve-grille { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr) minmax(0, .7fr); gap: clamp(18px, 3vw, 44px); align-items: end; }
+.tours-douve-grille p { color: var(--texte-doux); }
+.td-grande { aspect-ratio: 2 / 3; }
+.td-bouche { margin: 0 0 40px; }
+.td-bouche .media { aspect-ratio: 1; }
+.td-bouche figcaption { margin-top: 10px; font-size: .95rem; color: var(--texte-doux); }
+@media (max-width: 900px) { .tours-douve-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .tours-douve-grille > div:first-child { grid-column: 1 / -1; } .td-bouche { margin: 0; } }
+.emplacement { padding-block: clamp(72px, 10vw, 140px); }
+.emplacement-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(24px, 5vw, 72px); align-items: center; }
+.trambouze { background: var(--pierre-2); border-radius: var(--rayon); padding: clamp(10px, 2vw, 24px); }
+.trambouze svg { width: 100%; height: auto; overflow: visible; }
+.tr-domaine { fill: #CBD3BC; stroke: #8E9C7C; stroke-width: 2; stroke-dasharray: 1; stroke-dashoffset: var(--domaine, 0); }
+.tr-riviere { fill: none; stroke: #6E9A92; stroke-width: 9; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: var(--riviere, 0); }
+.tr-parc { fill: none; stroke: var(--gamay); stroke-width: 2.5; stroke-dasharray: 6 5; }
+.tr-arbres circle { fill: #7E9070; }
+.tr-chateau rect { fill: var(--gamay); }
+.tr-chateau text, .tr-legende { font: 600 20px var(--police-texte); fill: var(--encre); }
+.tr-legende--eau { fill: #3D6A63; }
+@media (max-width: 760px) { .emplacement-grille { grid-template-columns: minmax(0, 1fr); } }
+.visionneuse { position: fixed; inset: 0; z-index: 950; display: grid; place-items: center; padding: 64px var(--gouttiere) 24px; background: rgba(14, 18, 15, .94); }
+.visionneuse[hidden] { display: none; }
+.visionneuse figure { margin: 0; display: grid; gap: 12px; justify-items: center; max-width: min(1100px, 100%); min-width: 0; }
+.visionneuse img { max-height: 78svh; width: auto; max-width: 100%; height: auto; border-radius: 4px; }
+.visionneuse figcaption { color: var(--pierre); text-align: center; }
+.visionneuse-fermer { position: absolute; top: 14px; right: var(--gouttiere); min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--pierre); color: var(--encre); font-weight: 600; }
+
+/* ---------- Mariages et réception ---------- */
+.mariage-ouverture { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); min-height: 100svh; }
+.mariage-ouverture-texte { align-self: center; padding: calc(var(--entete-h) + 32px) clamp(20px, 5vw, 72px) 40px max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); }
+.mariage-ouverture-photo { position: relative; overflow: hidden; clip-path: inset(var(--arche-h, 0%) 0 0 0 round 50% 50% 0 0 / var(--arche-r, 0px) var(--arche-r, 0px) 0 0); }
+.mo-photo { position: absolute; inset: 0; border-radius: 0; }
+@media (max-width: 760px) { .mariage-ouverture { grid-template-columns: minmax(0, 1fr); min-height: 0; } .mariage-ouverture-texte { padding: calc(var(--entete-h) + 20px) var(--gouttiere) 24px; } .mariage-ouverture-photo { height: 56svh; } }
+@media (max-height: 500px) { .mariage-ouverture-texte > p:nth-of-type(1) { display: none; } .titre-page { font-size: 2.2rem; } }
+.invites { padding-block: clamp(72px, 10vw, 140px); }
+.invites-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.saisons-choix--ligne { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.chaises { display: grid; grid-template-columns: repeat(15, minmax(0, 1fr)); gap: clamp(5px, .8vw, 10px); padding: clamp(16px, 2.6vw, 32px); border: 1px solid var(--ligne); border-radius: var(--rayon); }
+.chaises span { aspect-ratio: 1; border-radius: 50%; background: var(--or-clair); transition: background-color .4s, transform .4s; }
+html.js:not(.secours):not([data-arrivee="retour"]) .chaises span { transform: scale(0); transition: transform .4s cubic-bezier(.34, 1.56, .64, 1) calc(var(--i) * 6ms), background-color .4s; }
+html.js:not(.secours):not([data-arrivee="retour"]) .chaises.assis span { transform: none; }
+.chaises.basse span:nth-child(n + 76) { background: #3B4A41; }
+.salle-legende { margin: 10px 0 0; font-size: .92rem; color: var(--texte-doux); }
+@media (max-width: 760px) { .invites-grille { grid-template-columns: minmax(0, 1fr); } .chaises { grid-template-columns: repeat(10, minmax(0, 1fr)); } }
+.espaces-page { padding-block: clamp(72px, 10vw, 140px); }
+.espaces-titre { margin-bottom: clamp(32px, 5vw, 72px); }
+.espace-ligne { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 64px); align-items: center; margin-bottom: clamp(48px, 7vw, 100px); }
+.espace-ligne--inverse .espace-ligne-photo { order: 2; }
+.espace-ligne-photo { aspect-ratio: 3 / 2; }
+.espace-numero { font-family: var(--police-titres); font-size: clamp(3rem, 5vw, 5rem); line-height: 1; color: #7A6532; margin: 0 0 .1em; }
+@media (max-width: 760px) { .espace-ligne { grid-template-columns: minmax(0, 1fr); } .espace-ligne--inverse .espace-ligne-photo { order: 0; } }
+.dehors { position: relative; min-height: min(110svh, 1000px); display: flex; align-items: flex-end; padding-block: 120px 56px; isolation: isolate; overflow: hidden; background: var(--cedre); }
+.dehors-photo { position: absolute; inset: 0; z-index: -1; border-radius: 0; }
+.dehors-carte { width: min(100%, 520px); padding: clamp(20px, 3vw, 36px); background: var(--pierre); border-radius: var(--rayon); }
+.prevu { padding-block: clamp(72px, 10vw, 140px); }
+.prevu-tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 48px; align-items: end; margin-bottom: clamp(28px, 4vw, 56px); }
+.prevu-tete p { margin: 0; color: var(--texte-doux); }
+.prevu-grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+.prevu-carte { position: relative; padding: clamp(20px, 2.4vw, 32px); background: #F3EFE7; border-radius: var(--rayon); border-top: 3px solid var(--or); }
+.prevu-carte h3 { font-size: clamp(1.3rem, 1.1rem + .6vw, 1.7rem); }
+.prevu-carte p { margin: 0; color: var(--texte-doux); }
+@media (max-width: 900px) { .prevu-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .prevu-tete { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .prevu-grille { grid-template-columns: minmax(0, 1fr); } }
+.details { padding-block: clamp(72px, 10vw, 140px); overflow: hidden; }
+.details-tete { margin-bottom: clamp(28px, 4vw, 56px); }
+.details-tete p { color: var(--texte-doux); max-width: 40em; }
+.details-rangee { display: flex; gap: clamp(12px, 2vw, 28px); padding-inline: var(--gouttiere); width: max-content; }
+.detail-photo { position: relative; flex: 0 0 auto; width: clamp(220px, 24vw, 360px); aspect-ratio: 2 / 3; }
+.detail-photo:nth-child(even) { margin-top: 48px; }
+
+/* ---------- Hébergements ---------- */
+.heb-ouverture { position: relative; justify-content: flex-end; color: #FBF8F2; background: #2A3330; isolation: isolate; overflow: hidden; }
+.heb-photo { position: absolute; inset: 0; z-index: -2; border-radius: 0; }
+.heb-ouverture::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(0deg, rgba(14, 20, 17, .9) 0%, rgba(14, 20, 17, .45) 40%, rgba(14, 20, 17, 0) 70%); }
+.heb-texte { padding-bottom: clamp(8px, 3vh, 32px); }
+.heb-texte > p:not([class*="info"]) { max-width: 34em; }
+.vapeur { position: absolute; left: 14%; top: 26%; width: 30%; height: 40%; z-index: -1; pointer-events: none; }
+.vapeur span { position: absolute; left: 30%; bottom: 0; width: 60%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 255, 255, .5), rgba(255, 255, 255, 0)); will-change: transform, opacity; }
+@media (max-width: 760px) { .vapeur { left: 6%; top: 22%; width: 60%; } .heb-ouverture::before { background: linear-gradient(0deg, rgba(14, 20, 17, .94) 0%, rgba(14, 20, 17, .7) 48%, rgba(14, 20, 17, .1) 80%); } }
+.triplex { padding-block: clamp(72px, 10vw, 140px); }
+.triplex-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.niveaux { list-style: none; margin: 20px 0; padding: 0; display: grid; gap: 4px; }
+.niveau { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-top: 1px solid var(--ligne); transition: color .3s; color: #6B665C; }
+.niveau.allume { color: var(--encre); }
+.niveau h3 { font-size: 1.3rem; margin: 0 0 .15em; }
+.niveau p { margin: 0; }
+.niveau-num { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid currentColor; font-weight: 600; }
+.niveau.allume .niveau-num { background: var(--gamay); border-color: var(--gamay); color: #FBF8F2; }
+.triplex-visuel { position: sticky; top: calc(var(--entete-h) + 24px); display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: 18px; align-items: end; }
+.tour-coupe { width: 100%; height: auto; max-height: 70svh; }
+.tc-toit { fill: #6A4636; }
+.tc-mur { fill: #CDB894; stroke: #A88F68; stroke-width: 3; }
+.tc-niveau { fill: #E9DFCB; stroke: #B49B72; stroke-width: 2; transition: fill .4s; }
+.tc-niveau.allume { fill: #F1C673; }
+.tc-eau ellipse { fill: #7FB0A6; opacity: var(--eau-tour, 0); }
+.tc-sol { fill: #9DAE8A; }
+.triplex-photos { display: grid; gap: 14px; }
+.triplex-photos .media { aspect-ratio: 2 / 3; }
+@media (max-width: 760px) { .triplex-grille { grid-template-columns: minmax(0, 1fr); } .triplex-visuel { position: relative; top: auto; order: -1; } .tour-coupe { max-height: 46svh; } }
+.bien-etre { padding-block: clamp(72px, 10vw, 140px); }
+.be-grille { display: grid; grid-template-columns: minmax(0, .55fr) minmax(0, 1fr) minmax(0, .9fr); gap: clamp(20px, 4vw, 56px); align-items: center; }
+.be-nuit { aspect-ratio: 9 / 16; max-height: 70svh; }
+.be-sauna { aspect-ratio: 4 / 5; }
+.be-texte p { color: var(--texte-doux); }
+@media (max-width: 900px) { .be-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .be-texte { grid-column: 1 / -1; order: -1; } }
+.matin { padding-block: clamp(72px, 10vw, 140px); }
+.matin-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); align-items: start; }
+.matin-bloc--soir { margin-top: clamp(40px, 8vw, 120px); }
+.matin-photo { aspect-ratio: 4 / 3; margin-bottom: 22px; }
+.matin-bloc h2 { font-size: clamp(1.9rem, 1.3rem + 2vw, 3.2rem); }
+@media (max-width: 760px) { .matin-grille { grid-template-columns: minmax(0, 1fr); } .matin-bloc--soir { margin-top: 0; } }
+.maisons-page { padding-block: clamp(72px, 10vw, 140px); }
+.maison-detail { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); align-items: center; margin-bottom: clamp(48px, 7vw, 96px); }
+.maison-detail--inverse .md-photos { order: 2; }
+.md-photos { position: relative; padding-bottom: 60px; }
+.md-grande { aspect-ratio: 4 / 3; }
+.md-petite { position: absolute; right: -4%; bottom: 0; width: 42%; aspect-ratio: 4 / 3; box-shadow: 0 0 0 6px var(--pierre); }
+.md-capacite { color: var(--texte-doux); }
+.md-prix { margin: 0; }
+@media (max-width: 760px) { .maison-detail { grid-template-columns: minmax(0, 1fr); } .maison-detail--inverse .md-photos { order: 0; } .md-petite { right: 0; } }
+.fourni { padding-block: clamp(64px, 9vw, 120px); }
+.fourni-grille { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--ligne); }
+.fourni-grille li { display: grid; gap: 4px; padding: 22px 22px 22px 0; border-bottom: 1px solid var(--ligne); }
+.fourni-grille strong { font-family: var(--police-titres); font-weight: 400; font-size: 1.4rem; }
+.fourni-grille span { color: var(--texte-doux); }
+@media (max-width: 760px) { .fourni-grille { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Carte cadeau ---------- */
+.cadeau-ouverture { padding-top: calc(var(--entete-h) + 32px); padding-bottom: clamp(48px, 7vw, 96px); }
+.cadeau-ouverture .ccq__tete h1 { margin-bottom: .3em; }
+.ccq__logo img { width: 62%; height: auto; }
+.cadeau-offre { padding-block: clamp(72px, 10vw, 140px); }
+.cadeau-offre-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); align-items: center; }
+.cadeau-photo { aspect-ratio: 4 / 3; }
+.cadeau-offre p { color: var(--texte-doux); }
+@media (max-width: 760px) { .cadeau-offre-grille { grid-template-columns: minmax(0, 1fr); } }
+.mode-emploi { padding-block: clamp(72px, 10vw, 140px); }
+.etapes-cadeau { list-style: none; margin: 32px 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 40px); position: relative; }
+.etapes-cadeau::before { content: ''; position: absolute; left: 22px; right: 22px; top: 22px; height: 2px; background: var(--or); transform-origin: 0 50%; transform: scaleX(var(--fil-etapes, 1)); }
+.etapes-cadeau li { position: relative; }
+.etape-num { position: relative; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--gamay); color: #FBF8F2; font-weight: 600; margin-bottom: 16px; }
+.etapes-cadeau p { color: var(--texte-doux); }
+@media (max-width: 760px) { .etapes-cadeau { grid-template-columns: minmax(0, 1fr); } .etapes-cadeau::before { left: 22px; right: auto; top: 22px; bottom: 22px; width: 2px; height: auto; transform-origin: 50% 0; transform: scaleY(var(--fil-etapes, 1)); } .etapes-cadeau li { padding-left: 64px; } .etape-num { position: absolute; left: 0; top: 0; } }
+
+/* ---------- Contact ---------- */
+.contact-ouverture { padding-top: calc(var(--entete-h) + clamp(24px, 5vh, 64px)); padding-bottom: clamp(40px, 6vw, 80px); }
+.contact-ouverture-grille { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .8fr); gap: clamp(24px, 5vw, 72px); align-items: center; }
+.numero-geant { margin: 0 0 6px; }
+.numero-geant a { font-family: var(--police-titres); font-size: clamp(2.6rem, 1.4rem + 5.4vw, 7rem); line-height: 1.05; text-decoration: none; white-space: nowrap; color: var(--gamay); }
+.contact-mail { margin: 0 0 16px; font-size: 1.15rem; font-weight: 600; }
+.contact-mail a { text-decoration-thickness: 1.5px; text-underline-offset: .2em; }
+.contact-photo { aspect-ratio: 4 / 5; max-height: 74svh; }
+@media (max-width: 760px) { .contact-ouverture-grille { grid-template-columns: minmax(0, 1fr); } .contact-photo { aspect-ratio: 16 / 11; } .numero-geant a { font-size: clamp(2.2rem, 11.5vw, 3.4rem); } }
+.demande { padding-block: clamp(72px, 10vw, 140px); }
+.demande-grille { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.demande-tete p { color: var(--texte-doux); }
+.demande-etapes { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 10px; }
+.demande-etapes li { display: flex; align-items: center; gap: 12px; color: var(--texte-doux); }
+.demande-etapes li::before { content: attr(data-pastille); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--or-clair); color: var(--pierre); font-weight: 600; }
+.demande-etapes li.actif { color: var(--pierre); }
+.demande-etapes li.actif::before { background: var(--or-clair); color: var(--cedre); }
+.formulaire-etapes { padding: clamp(20px, 3vw, 40px); background: #26352D; border-radius: var(--rayon); }
+.formulaire-etapes .etape { border: 0; margin: 0; padding: 0; min-width: 0; }
+.formulaire-etapes legend { font-family: var(--police-titres); font-size: 1.6rem; margin-bottom: 16px; padding: 0; }
+.formulaire-etapes .champ input, .formulaire-etapes .champ select, .formulaire-etapes .champ textarea { background: var(--pierre); color: var(--encre); border-color: #8C9A90; }
+.champ-ligne { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 16px; }
+.etape-nav { display: flex; flex-wrap: wrap; gap: 10px; }
+.formulaire-etapes .bouton--contour { color: var(--pierre); }
+html.js .formulaire-etapes[data-etapes] .etape:not(.courante) { display: none; }
+.recap { padding: 12px 14px; border-left: 3px solid var(--or-clair); background: #1E2B24; color: var(--pierre); }
+.recap:empty { display: none; }
+.formulaire-etapes .mention-donnees { color: #C9C3B6; }
+.formulaire-etapes [data-message-envoi] { background: var(--pierre); color: var(--encre); margin-top: 16px; }
+.formulaire-etapes .champ-erreur { color: #FFB4A8; }
+@media (max-width: 760px) { .demande-grille, .champ-ligne { grid-template-columns: minmax(0, 1fr); } }
+.acces-contact { padding-block: clamp(72px, 10vw, 140px); }
+.carte-chateau .carte-onde--2 { opacity: 0; }
+.contact-reseaux a { font-weight: 600; }
+
+/* ---------- 404 ---------- */
+.introuvable { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); min-height: 100svh; }
+.introuvable-photo { border-radius: 0; height: 100%; min-height: 60svh; }
+.introuvable-texte { align-self: center; padding: calc(var(--entete-h) + 24px) var(--gouttiere) 40px; max-width: 640px; }
+.introuvable-code { font-family: var(--police-titres); font-size: clamp(3.4rem, min(9vw, 14vh), 8rem); line-height: 1.2; color: #7A6532; margin: 0 0 .1em; }
+@media (max-height: 820px) { .introuvable-texte > p:nth-of-type(2) { display: none; } }
+@media (max-height: 500px) { .introuvable-code { display: none; } .introuvable h1 { font-size: 2rem; } .introuvable-texte { padding-top: calc(var(--entete-h) + 8px); padding-bottom: 8px; } }
+.introuvable-info { color: var(--texte-doux); }
+@media (max-width: 760px) { .introuvable { grid-template-columns: minmax(0, 1fr); } .introuvable-photo { min-height: 0; height: 30svh; order: 2; } }
+
+.ccq__scene { translate: 0 calc(var(--flotte, 0) * 1px); }
+.tour-coupe { translate: 0 calc(var(--tc-y, 0) * 1px); }
+
+.mention-ia { font-size: 13px; }
+.contact-mail a { display: inline-flex; align-items: center; min-height: 44px; }
+.numero-geant a { display: inline-flex; align-items: center; }
+@media (max-width: 760px) and (max-height: 700px) {
+  .titre-geant, .titre-page { font-size: clamp(2.1rem, 10.5vw, 2.6rem); }
+  .chateau-ouverture, .contact-ouverture { padding-top: calc(var(--entete-h) + 14px); }
+  .info-pastille { margin-top: 8px; padding: 5px 12px; font-size: .9rem; }
+  .cadeau-ouverture .ccq__tete > p:not([class]) { display: none; }
+}
+@media (max-width: 1180px) { .preuves-grille { grid-template-columns: minmax(0, 1fr); } }
+@media (max-height: 620px) { .introuvable-texte { align-self: start; padding-top: calc(var(--entete-h) + 12px); } .introuvable-code { display: none; } }
+section.cadeau-ouverture.ccq { padding-top: calc(var(--entete-h) + 32px); }
+.numero-geant a { min-height: 48px; }

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et accès · Château de Laforest, Thizy-les-Bourgs</title>
+<meta name="description" content="Une date à demander, une visite, une question : 06 78 83 19 88, info@chateaudelaforest.com, à 50 minutes de Lyon.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://chateaudelaforest-maquette.vercel.app/contact">
+<style>:root{--fond:#E9E4DA;--texte:#1B1A17;--voile-fond:#1E2B24;--ouverture-fond:#1E2B24;--menu-fond:#1E2B24}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#E9E4DA">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Château de Laforest">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et accès · Château de Laforest, Thizy-les-Bourgs">
+<meta property="og:description" content="Une date à demander, une visite, une question : 06 78 83 19 88, info@chateaudelaforest.com, à 50 minutes de Lyon.">
+<meta property="og:url" content="https://chateaudelaforest-maquette.vercel.app/contact">
+<meta property="og:image" content="https://chateaudelaforest-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La façade du château dans le soleil du soir">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/blason.png" alt="" width="56" height="64"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/blason.png" alt="" width="223" height="256" data-ouverture-objet>
+  <p class="ouverture-nom">Château de Laforest</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Beaujolais Vert · depuis le Xe siècle</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Château de Laforest" data-libelle="Accueil">
+      <img src="/assets/images/logo-entete.png" alt="" width="412" height="120">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/mariages-reception" data-libelle="Mariages et réception">Mariages et réception</a></li><li><a href="/hebergements" data-libelle="Hébergements">Hébergements</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une date</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/le-chateau" class="menu-lien" data-libelle="Le château">Le château</a></li><li style="--i:2"><a href="/mariages-reception" class="menu-lien" data-libelle="Mariages et réception">Mariages et réception</a></li><li style="--i:3"><a href="/hebergements" class="menu-lien" data-libelle="Hébergements">Hébergements</a></li><li style="--i:4"><a href="/carte-cadeau" class="menu-lien" data-libelle="Carte cadeau">Carte cadeau</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33678831988">Appeler 06 78 83 19 88</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="contact-ouverture" id="debut">
+  <div class="conteneur contact-ouverture-grille">
+    <div>
+      <h1 class="titre-page" data-arrivee-page>Une date, une question, une visite ?</h1>
+      <p class="numero-geant" data-arrivee-page><a class="lien-tel" href="tel:+33678831988" data-action-principale>06 78 83 19 88</a></p>
+      <p class="contact-mail" data-info-cle data-arrivee-page><a class="lien-mail" href="mailto:info@chateaudelaforest.com">info@chateaudelaforest.com</a></p>
+      <p class="masque-ecran-bas" data-arrivee-page>Mariage, événement d&#39;entreprise, anniversaire, séjour ou carte cadeau : appelez, écrivez, ou remplissez la demande ci-dessous.</p>
+      <p data-arrivee-page><a href="/contact#demande" class="lien-fleche" data-libelle="Contact">Faire une demande en trois étapes</a></p>
+    </div>
+    <figure class="media contact-photo" data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:59% 41%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/facade-soleil-mobile-640.webp 640w, /assets/images/facade-soleil-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 38vw">
+    <img src="/assets/images/facade-soleil-960.webp" srcset="/assets/images/facade-soleil-640.webp 640w, /assets/images/facade-soleil-960.webp 960w" sizes="(max-width: 760px) 100vw, 38vw" alt="La façade blanche du château et son perron, dans le soleil du soir" width="960" height="1440" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="demande sombre" id="demande">
+  <div class="conteneur demande-grille">
+    <div class="demande-tete">
+      <h2 data-anime="lignes">Votre demande</h2>
+      <p data-anime>Trois étapes : votre projet, vos coordonnées, votre message. Le château vous répond par e-mail ou par téléphone.</p>
+      <ol class="demande-etapes" aria-hidden="true"><li data-pastille="1">Votre projet</li><li data-pastille="2">Vos coordonnées</li><li data-pastille="3">Votre message</li></ol>
+    </div>
+    <form class="formulaire formulaire-etapes" data-formulaire data-etapes action="#" novalidate>
+      <fieldset class="etape" data-etape="1">
+        <legend>Votre projet</legend>
+        <div class="champ"><label for="f-sujet">Vous nous écrivez pour</label>
+          <select id="f-sujet" name="sujet"><option value="mariage">Un mariage</option><option value="pro">Un événement d&#39;entreprise</option><option value="fete">Un anniversaire ou une fête</option><option value="sejour">Un séjour en tour ou en maison</option><option value="cadeau">Une carte cadeau</option><option value="autre">Autre chose</option></select></div>
+        <div class="champ-ligne">
+          <div class="champ"><label for="f-date">Date envisagée</label><input id="f-date" name="date" type="text" placeholder="Par exemple : juin 2027"></div>
+          <div class="champ"><label for="f-invites">Nombre d&#39;invités</label><input id="f-invites" name="invites" type="number" min="1" max="150" inputmode="numeric"></div>
+        </div>
+        <button type="button" class="bouton bouton--clair" data-suivant>Continuer</button>
+      </fieldset>
+      <fieldset class="etape" data-etape="2">
+        <legend>Vos coordonnées</legend>
+        <div class="champ"><label for="f-nom">Nom et prénom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+        <div class="champ-ligne">
+          <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="etape-nav"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button><button type="button" class="bouton bouton--clair" data-suivant>Continuer</button></div>
+      </fieldset>
+      <fieldset class="etape" data-etape="3">
+        <legend>Votre message</legend>
+        <div class="champ"><label for="f-message">Votre message</label><textarea id="f-message" name="message" rows="4" required></textarea></div>
+        <p class="recap" data-recap aria-live="polite"></p>
+        <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+        <div class="etape-nav"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button><button type="submit" class="bouton bouton--clair">Envoyer la demande</button></div>
+      </fieldset>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="acces-contact" id="acces">
+  <div class="conteneur acces-grille">
+    <div>
+      <h2 data-anime="lignes">Venir au château</h2>
+      <p data-anime>Château de Laforest, 69240 Thizy-les-Bourgs</p>
+      <ul class="liste-points" data-anime="cascade"><li><strong>50 min</strong> de Lyon</li><li><strong>55 min</strong> de Saint-Étienne</li><li><strong>15 min</strong> de Roanne</li><li><strong>10 min</strong> du lac des Sapins, à Cublize</li></ul>
+      <p data-anime><a class="bouton" href="https://www.google.fr/maps/place/Ch%C3%A2teau+de+Laforest/@46.0442157,4.2828045,15z/data=!4m8!3m7!1s0x47f4734788b97473:0x5bc368c6fe8c3f48!5m2!4m1!1i2!8m2!3d46.0444317!4d4.2911623" target="_blank" rel="noopener">Ouvrir l&#39;itinéraire</a></p>
+      <p class="contact-reseaux" data-anime>Suivre le château : <a href="https://www.facebook.com/chateaudelaforest" target="_blank" rel="noopener">Facebook</a> · <a href="https://linktr.ee/chateaudelaforest" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+    <div class="carte-acces carte-acces--contact" data-visuel>
+      <svg viewBox="0 0 900 680" aria-hidden="true" focusable="false">
+        <path class="carte-riviere" d="M300 120 C 360 200, 380 230, 430 262 S 520 330, 560 420" pathLength="1"/>
+        <path class="carte-route" d="M800 520 C 700 470, 560 330, 430 262" pathLength="1"/><path class="carte-route" d="M380 620 C 360 500, 400 360, 430 262" pathLength="1"/><path class="carte-route" d="M130 210 C 230 200, 330 250, 430 262" pathLength="1"/><path class="carte-route" d="M640 210 C 560 215, 490 240, 430 262" pathLength="1"/>
+        <g class="carte-ville" transform="translate(800 520)"><circle r="7"/><text x="0" y="34" text-anchor="middle">Lyon</text><text class="carte-duree" x="0" y="66" text-anchor="middle">50 min</text></g><g class="carte-ville" transform="translate(380 620)"><circle r="7"/><text x="16" y="-52" text-anchor="start">Saint-Étienne</text><text class="carte-duree" x="16" y="-20" text-anchor="start">55 min</text></g><g class="carte-ville" transform="translate(130 210)"><circle r="7"/><text x="0" y="-52" text-anchor="middle">Roanne</text><text class="carte-duree" x="0" y="-20" text-anchor="middle">15 min</text></g><g class="carte-ville" transform="translate(640 210)"><circle r="7"/><text x="0" y="-52" text-anchor="middle">Lac des Sapins</text><text class="carte-duree" x="0" y="-20" text-anchor="middle">10 min</text></g>
+        <g class="carte-chateau" transform="translate(430 262)"><circle class="carte-onde" data-effet="onde-du-point" r="16"/><circle class="carte-onde carte-onde--2" r="16"/><circle r="11"/><text x="0" y="-34" text-anchor="middle">Laforest</text></g>
+      </svg>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied sombre" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-entete-clair.png" alt="Château de Laforest" width="412" height="120" loading="lazy">
+      <p>Château de Laforest, 69240 Thizy-les-Bourgs<br><a href="tel:+33678831988">06 78 83 19 88</a><br><a href="mailto:info@chateaudelaforest.com">info@chateaudelaforest.com</a></p>
+    </div>
+    <nav aria-label="Le domaine">
+      <p><strong>Le domaine</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/le-chateau" data-libelle="Le château">Le château</a></li><li><a href="/mariages-reception" data-libelle="Mariages et réception">Mariages et réception</a></li><li><a href="/hebergements" data-libelle="Hébergements">Hébergements</a></li><li><a href="/carte-cadeau" data-libelle="Carte cadeau">Carte cadeau</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Nous trouver</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/chateaudelaforest" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://linktr.ee/chateaudelaforest" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+      <p class="pied-ancv">Chèques-Vacances ANCV acceptés</p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Photographies de mariage : Les Deux Grands</p><p>Maquette de présentation : formulaires et achats simulés, rien n&#39;est envoyé.</p><p>© Château de Laforest</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33678831988">Appeler</a>
+  <a class="bouton" href="/contact#demande" data-libelle="Contact">Demander une date</a>
+</div>
+</body>
+</html>

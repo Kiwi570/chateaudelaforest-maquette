@@ -1,0 +1,14 @@
+[
+  { "id": "jappeloup", "nom": "Maison Jappeloup", "image": "maison-jappeloup", "cadrage": "60% 45%", "alt": { "fr": "Façade de pierre et terrasse d'un hébergement de charme" }, "image2": "jappeloup-cuisine", "alt2": { "fr": "Grande cuisine équipée et table pour une tablée" },
+    "capacite": { "fr": "Jusqu'à 15 personnes · 4 chambres" },
+    "points": { "fr": ["Une chambre en duplex (lit de 160 et deux lits de 90, coin salon selon le nombre d'occupants)", "Trois chambres avec lit de 160 et canapé-lit de 160", "Trois salles de douche et trois WC", "Cuisine entièrement équipée, extérieur et barbecue"] },
+    "prix": { "fr": "À partir de 350 € la nuit" } },
+  { "id": "quidam", "nom": "Quidam", "image": "maison-quidam", "cadrage": "51% 47%", "alt": { "fr": "La terrasse du Quidam dans le jardin, sous une voile d'ombrage" }, "image2": "quidam-cuisine", "alt2": { "fr": "La cuisine du Quidam et sa table" },
+    "capacite": { "fr": "8 à 10 personnes" },
+    "points": { "fr": ["Une chambre avec lit de 160 et canapé-lit de 160", "Une chambre avec deux lits de 90, douche à l'italienne et WC séparé", "Un salon fermé avec canapé-lit de 160, une entrée avec canapé-lit de 140", "Cuisine équipée, poêle à granulés, jardin, terrasse et barbecue"] },
+    "prix": { "fr": "À partir de 180 € la nuit" } },
+  { "id": "quito", "nom": "Quito", "image": "maison-quito", "cadrage": "59% 45%", "alt": { "fr": "La terrasse en bois du Quito, salon de jardin face au pré" }, "image2": "quito-salon", "alt2": { "fr": "Le salon du Quito, canapé et poutres" },
+    "capacite": { "fr": "2 à 4 personnes" },
+    "points": { "fr": ["Une chambre avec lit de 160, un canapé-lit dans le salon", "Salle de bains avec baignoire et douche", "Cuisine équipée et poêle à granulés", "Jardin avec terrasse et barbecue"] },
+    "prix": { "fr": "À partir de 79 € la nuit" } }
+]

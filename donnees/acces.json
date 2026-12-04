@@ -1,0 +1,54 @@
+[
+ {
+  "ville": "Lyon",
+  "depuis": {
+   "fr": "de Lyon"
+  },
+  "duree": "50 min",
+  "x": 800,
+  "y": 520,
+  "tx": 0,
+  "ty": 34,
+  "ancre": "middle",
+  "trace": "M800 520 C 700 470, 560 330, 430 262"
+ },
+ {
+  "ville": "Saint-Étienne",
+  "depuis": {
+   "fr": "de Saint-Étienne"
+  },
+  "duree": "55 min",
+  "x": 380,
+  "y": 620,
+  "tx": 16,
+  "ty": -52,
+  "ancre": "start",
+  "trace": "M380 620 C 360 500, 400 360, 430 262"
+ },
+ {
+  "ville": "Roanne",
+  "depuis": {
+   "fr": "de Roanne"
+  },
+  "duree": "15 min",
+  "x": 130,
+  "y": 210,
+  "tx": 0,
+  "ty": -52,
+  "ancre": "middle",
+  "trace": "M130 210 C 230 200, 330 250, 430 262"
+ },
+ {
+  "ville": "Lac des Sapins",
+  "depuis": {
+   "fr": "du lac des Sapins, à Cublize"
+  },
+  "duree": "10 min",
+  "x": 640,
+  "y": 210,
+  "tx": 0,
+  "ty": -52,
+  "ancre": "middle",
+  "trace": "M640 210 C 560 215, 490 240, 430 262"
+ }
+]
